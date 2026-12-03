@@ -1,7 +1,7 @@
 {
   "report_date": "Friday, 4 December 2026",
-  "generated_at": "04 Dec 2026 05:07 HKT",
-  "generated_iso": "2026-12-04T05:07:41.563346+08:00",
+  "generated_at": "04 Dec 2026 05:37 HKT",
+  "generated_iso": "2026-12-04T05:37:04.911697+08:00",
   "build": {
     "method": "rss-only",
     "log": [
@@ -10,44 +10,44 @@
       "[work] 明報 國際: HTTP 403 Forbidden",
       "[work] 明報 即時經濟: HTTP 403 Forbidden",
       "[work] Fintech News HK: HTTP 403 Forbidden",
-      "[work] 188 items after filtering",
+      "[work] 191 items after filtering",
       "[smalltalk_hk] 明報 經濟: HTTP 403 Forbidden",
       "[smalltalk_hk] 明報 國際: HTTP 403 Forbidden",
       "[smalltalk_hk] 51 items after filtering",
       "[smalltalk_sg] Workers' Party: HTTP 404 Not Found",
-      "[smalltalk_sg] 29 items after filtering",
+      "[smalltalk_sg] 28 items after filtering",
       "[personal_hk] 明報 港聞: HTTP 403 Forbidden",
       "[personal_hk] 明報 娛樂: HTTP 403 Forbidden",
       "[personal_hk] 明報 副刊: HTTP 403 Forbidden",
       "[personal_hk] 明報 即時港聞: HTTP 403 Forbidden",
-      "[personal_hk] 206 items after filtering",
+      "[personal_hk] 217 items after filtering",
       "[personal_sg] Workers' Party: HTTP 404 Not Found",
       "[personal_sg] 32 items after filtering",
       "[juicy_hk] 明報 港聞: HTTP 403 Forbidden",
       "[juicy_hk] 明報 娛樂: HTTP 403 Forbidden",
       "[juicy_hk] 明報 副刊: HTTP 403 Forbidden",
       "[juicy_hk] 明報 即時港聞: HTTP 403 Forbidden",
-      "[juicy_hk] 504 items after filtering",
-      "[juicy_sg] 198 items after filtering",
+      "[juicy_hk] 524 items after filtering",
+      "[juicy_sg] 197 items after filtering",
       "HKMA liquidity: 100 sessions through 2026-12-03",
       "HIBOR fixing: 6 sessions through 2026-11-30",
       "USD/HKD: HKMA through 2026-11-30",
-      "HKMA history: backfilled 1 sessions, 114 stored, latest 2026-12-03",
+      "HKMA history: already current through 2026-12-03",
       "Candidates sent: work=12, smalltalk_hk=12, smalltalk_sg=12, personal_hk=12, personal_sg=12, juicy_hk=12, juicy_sg=12",
-      "Prompt size: 59,303 characters",
+      "Prompt size: 59,505 characters",
       "Models available (v1beta): gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, gemini-3.1-flash-tts-preview",
       "Model gemini-3.8-flash failed: HTTP Error 503: Service Unavailable",
       "Model gemini-3.7-flash failed: HTTP Error 503: Service Unavailable",
       "Model gemini-3.6-flash failed: HTTP Error 503: Service Unavailable",
       "Model gemini-3.5-flash failed: HTTP Error 503: Service Unavailable",
       "Model step skipped or failed (All candidate models failed; last error: HTTP Error 503: Service Unavailable) — using RSS summaries",
-      "[work] kept 8 of 158 keyword-ranked stories",
+      "[work] kept 8 of 160 keyword-ranked stories",
       "[smalltalk_hk] kept 8 of 50 keyword-ranked stories",
       "[smalltalk_sg] kept 8 of 23 keyword-ranked stories",
-      "[personal_hk] kept 8 of 203 keyword-ranked stories",
-      "[personal_sg] kept 8 of 31 keyword-ranked stories",
-      "[juicy_hk] kept 8 of 495 keyword-ranked stories",
-      "[juicy_sg] kept 8 of 195 keyword-ranked stories",
+      "[personal_hk] kept 8 of 212 keyword-ranked stories",
+      "[personal_sg] kept 8 of 30 keyword-ranked stories",
+      "[juicy_hk] kept 8 of 513 keyword-ranked stories",
+      "[juicy_sg] kept 8 of 194 keyword-ranked stories",
       "Talking points: headline-only (no model)",
       "4 of 13 banks were not readable — shown as not checked, no number"
     ]
@@ -62,7 +62,7 @@
       },
       {
         "k": "",
-        "v": "空氣質素 一般 4–5（中）／路邊 4（中）；預測 今日上午、今日下午 低至中"
+        "v": "空氣質素 一般及路邊 4（中）；預測 今日上午、今日下午 低至中"
       },
       {
         "k": "提示",
@@ -81,7 +81,7 @@
     "warnings": [],
     "uv": null,
     "uv_desc": null,
-    "aqhi": "一般 4–5（中）／路邊 4（中）；預測 今日上午、今日下午 低至中",
+    "aqhi": "一般及路邊 4（中）；預測 今日上午、今日下午 低至中",
     "tip": "天氣大致適合戶外跑。",
     "weekend_label": "今個週末",
     "weekend": "12月5日（六）24–27°C，大致多雲，初時有一兩陣雨；12月6日（日）24–28°C，部分時間有陽光",
@@ -447,18 +447,6 @@
             ]
           },
           {
-            "point": "定存優惠︱星展推高息存款優惠 港元活期年利率最高6厘 (15:40) - 20261202 - 即時財經新聞",
-            "title": "定存優惠︱星展推高息存款優惠 港元活期年利率最高6厘 (15:40) - 20261202 - 即時財經新聞",
-            "so_what": "",
-            "headline_only": true,
-            "sources": [
-              {
-                "name": "明報財經網",
-                "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNTVFBS1dvMVh6cEwwYm1DWlFDWTF5TDNoZjlMdUlkcUFUTDNuQklNUTJmckFVZDJRSTJSay1mOWRsQkU1OVUwWXdhS2VIUHRJYkpCczFqRkl1dGMxTXl0eTA5Wlc0T1ZaM3k5dTlYWEFGTmZQVWdEV1hfMVlKY3dpUWZkWXJtLVZqX2NqeE1jVlJYSmZlSWsxcUwxNWRSUkRBbGhFUWRobDhDWG82LXJVTjBtUE1sTWI0ZXFOanFIMnpkTHJFdkpNdmpQZlg5azcxTzV6azVMZHhkaVl2UmtmZVRCZVpUMmRxWUlhaFBfcVZtSlRZckNnaVhzNDVTcy1rREVKY0JYdGNZeHIxRjh5Z3ktbGhiaEZYR1ozdVYzZzhtLUEtdVY2Vk5xb0g3UFQ0Y0gyeFhTa3c2clpNNUlFSHpwcEl5VDJNTzU3S3RCZzNHWmdONWFjZnlPNUM1bEFVeGFfUWRpdjhaSWZZaXBHaHhPZU1nZVl1TmluWU5xUEl1S0lPYkJTZFVn?oc=5"
-              }
-            ]
-          },
-          {
             "point": "金管局：年初至今接獲18宗銀行客戶資料外洩相關事故通報",
             "title": "金管局：年初至今接獲18宗銀行客戶資料外洩相關事故通報",
             "so_what": "",
@@ -467,6 +455,18 @@
               {
                 "name": "香港電台新聞網",
                 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZbkNsQjVSTVRDS2NmcjdfN2xHNWpldmYzTEd0dVpBblJVdGpQbHpOU2VfMGNoR1FWWUdSNGFjZlRhNmhUcVNxVENNMG9Ib3Z2ZzluSXVScW02U3VLU21ReWdWWHB2YmRMVjk4MzdlZw?oc=5"
+              }
+            ]
+          },
+          {
+            "point": "HK stocks retreat as interest rate hike looms large",
+            "title": "HK stocks retreat as interest rate hike looms large",
+            "so_what": "",
+            "headline_only": true,
+            "sources": [
+              {
+                "name": "RTHK finance",
+                "url": "https://news.rthk.hk/rthk/en/component/k2/1880197-20261203.htm"
               }
             ]
           }
@@ -807,25 +807,6 @@
       {
         "sources": [
           {
-            "name": "明報新聞網",
-            "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNNUVuTVFOZGozT1N6WlM3MjQxQlVxLWV4cmgxcjFMWC02U0tORHVIZ3NLNkprX2xpYWNjQmc5bXE2VllxTWRQbzFvdTU2WnI1WFcxUVh6aU9UWlNDcGYyZGFEb1FaSV8xM0lXMWxZcUU1Z3FCQ2RKZEJ2VVRxM2d5NGVWQXF1N01fUGF6YkZVTi1DWEVYX0FEa0NnQ0NOS3RYaUdFRFQ3cXNILVgzTHNLNzBUT3hhMmhPd3UtaHlrYktReEhCZXBHaDVKZFozOEYtMncwUDd2dTJSSzF1cjgzY1pvMVZad2pwTDBBSUNSeTQxYzRQc2VWZVBhOGVBVzZrR1BZMWRJdFZ2dGRBdk5ua3E1UC10YU55d285VHM5VmN3WHJlQ25DZk1LWlhveUJzMGNlT0tWODRYakUxQTRhRUp5cUkzU3RMOFZVdXV2YnFOQQ?oc=5"
-          },
-          {
-            "name": "明報財經網",
-            "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQMW9yNHV1NUo3WlYxTTlmZ3hzXzg4Z2FieHBjRGc2MHRZU1V3MWpidmVwMGdCd1NYeFR3cEhuNUFfRmV5ckVMVTFPdXBHSUk3aTJwQUlic0pDaWhZTGNHckc3WVMxZ1NISXlxcU5rR1l4elRCeXl6ck9YQUZWQVhpa2ZFaFloMk4xdFp2VWpTUmNtNUdURWV2bmEzdGVwR1IyUFNGZ3NId3pJWWpIUndjaXc1TVBhVmo1YWJJNVdkcmFDd3pPOEh1WWoyTG1wQ21GUnpRajZSTXgwZUllNXMtUVlRclNVU3NmS196UHVha29qa1dBQ2tXSDhINVpuM2hJOEI1WVdOamlJbFZ2N0Jmcl9KdXNpSDN1SzI5TTVOSmZrX1hJQU5nQVRYWG9KTTVr?oc=5"
-          }
-        ],
-        "title": "金管局：銀行加強監察 增核實交易情景 - 20261203 - 經濟",
-        "zh": [
-          "金管局：銀行加強監察 增核實交易情景 - 20261203 - 經濟",
-          "（只有標題，未有內文）",
-          ""
-        ],
-        "en": "Headline only - this feed carried no article text."
-      },
-      {
-        "sources": [
-          {
             "name": "信報網站",
             "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxONUhzQ1dtWEdZVkpRSkdQcFRQRno1ZmlQZTBEV0NtTVpyalBjQXFSVGpfNmNZSHFqaWl6UFk1OFBVTzU2WExWcWdaejRZODFteTh0eGM2WFhnOEU5YWw5U0hKdFdVMlktVDBDRjhYWDJBRzI4MzlDNGdKLVdubU5KOTdnSTR2RzlNRW5yWjNPVXRGaWZWOElkS0NuTGFrcHl1d044dnVpVU9vZHlKWlJhOU1IWHc1SmhnQnVZUmJMMmVQeWNORkZlTUFFVjVrWTEwdTBrdUphV0s2Ujh5SlNHRTNJZ2NwNHV5N29VNEFGZ1VsV1ZfR05PdExkdDh6TWxnSjdXUURackVpZ0pDak1VVkZhd25fcWFfYkhRVWdNOFp6MDF1RUlmLU9BVm1oY3JJcXJ0VUpTUjQ0aXJFWVR2M25YSlJ6bWV1a2NoTmtBZEstenM1T1NlQVdreDUyWElXOEM1ekIwOHJ1aEd4WHZRSDlvYmgyMmNoa1RLZmhkeHhrTkk1Nm5fOUNrTWZzQ3c?oc=5"
           }
@@ -860,6 +841,21 @@
       {
         "sources": [
           {
+            "name": "香港經濟日報HKET",
+            "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxPcnNhYjBpWldQRDZONzNZd0UxUmFmTlE5M0JmNGwyWDNoZWtXQnJic215OHQtZnkyYTJhVmtRMmNHSW1kb3FPektfMVFyOU14U3p1N015ZUhKSk9oRVBVd0lPVm1sQ0JBS0JSeVN0QTdiNTNiWG1WUXlyTzMzUEpzY0psMkxMOUFBVkJ2WEFDXzJpYXhpbVBEVUZWV3FlS25QZzRfR0V4clJpbjBmamZJQWtnRFZhM2d4b01Ta0h0OXQxMkh6eGpOZldNNHNzdjk3WTJoaHZzbjJkRk82Z1B0YmVCV2RBdFRvTG04QjZ5Mkx1WWZxMk9vQmFpaHBTYmhfYlZReUg1VHl2dVNETmtvYW1tY19Vek9tOFBFQWpiS1dRZ0FBSFZPSl9ELUxzal8wZ1lGUnpabFNnSkV4ZXNkbmRua2tuUXY4N1J3NGJ2MWNULUFCT190ZWhaVEZkZ1hZYmFOOHIzZVd4czBSeEZIbTJLWjhHYUhGWmdiQlV1dENXME41R1dLWEZIVmRqdGNLdHktRWdGWlhHNFF5ZzRaSGwxb0lJTjRKcGVzVkhCMXFueUJURHdvVXV3RXdmSllwSVRmZk1MU3hnYnVGSHRxbjVCMVZKWUxVaHpQVWNLcG9hOE83aU95Vm1rcEhERk95a29nMDRVWkRJdDNRMFdqS0RzekNyM3pVTkFjbVVkLS1uUXlKVkpmcFB4M1hWVGtXX0ZHWGZIaG02VW51RGFYZlBqemJwT2Z6aFN4Z1pzdkpNaGhT?oc=5"
+          }
+        ],
+        "title": "最佳來港人才財富管理：招商永隆銀行 以金融溫度承接人才流動 招商永隆銀行助力新港人發展",
+        "zh": [
+          "最佳來港人才財富管理：招商永隆銀行 以金融溫度承接人才流動 招商永隆",
+          "（只有標題，未有內文）",
+          ""
+        ],
+        "en": "Headline only - this feed carried no article text."
+      },
+      {
+        "sources": [
+          {
             "name": "銀行新聞 GN1",
             "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU05aUWFYU0dHdDlyUFdBNkJ4S0Fnbm9uSmRsUWdlZjNxX0FHNmV1OUpuMy1EQUVOTDduazRXUV9MRXRWZjU4Y2JNQXE3b2x2LXY4Y25Vd0lUNEFXN0hyUWpvMEI5NGgzdmxGNXNGNkJqNWxEOUNoLU5uaEU1SVhZazlsV2ZaZUhnSzI0LWtiV0c3NHJIRm1LVk0xRE1DWm4tMS1ySTNZUTYtOTRYNThZNTA3U3ZkR3VtV1hiTWVDOUJrUW5WT3VrdXdpNDRxdWF5UFQ5TW9B?oc=5"
           }
@@ -875,13 +871,13 @@
       {
         "sources": [
           {
-            "name": "銀行新聞 GN1",
-            "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNM0JSRlp1b2lCY1g3TkFmekpKN3lzMzJiQjdST0RKMGphdXh0LUcybDRLWXREbUduSEp3VUdNQUtIaHdDVGNHbVVJeGU5S2J1ZGZ1dXpwVHZtVkxpalgweHA4R1NrRFhNX2RxX0NxMjlLZWpDVy1nLS1ER19WV204eU1HZlNwV2hoQ1I5eExQdlJMVjhOWVY4Z2tlTEg3WFFDM1NTSmJQbERWT3JCTkpZN1VGQTZCRm1EaGVGcTlOZ3RXVWxVQ3pteWo2ZXIxNVVzVjdZRzhYVzdNNG5BZ1BTZjdxbFZQT05KUjhlX1dWTDAza0xVcTEtWTZDZ1JCM0ZmYzluRUp0Ry15Qm1nTlRvZ09sSWFpNmlxdEYwblQ4eFV1X183Y2M4ZXVEMVA4M0tySXlzMG1FaXdqM1FYUnF3eE9oVjVKOWFjZmFSOThzVXpNWmh1Vm4zbzlCdGlKM2ZiX0F2eXhfR083NzYzN0hsTmZXdGVZZzZ4TUpKZndmWi1rR2hFdF9PQkg1dWF2Rnc4MVVQRkVKSFlzLUtPS1Y2czBQMXV2V05mX2RyZEhBLTA?oc=5"
+            "name": "明報新聞網",
+            "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNNUVuTVFOZGozT1N6WlM3MjQxQlVxLWV4cmgxcjFMWC02U0tORHVIZ3NLNkprX2xpYWNjQmc5bXE2VllxTWRQbzFvdTU2WnI1WFcxUVh6aU9UWlNDcGYyZGFEb1FaSV8xM0lXMWxZcUU1Z3FCQ2RKZEJ2VVRxM2d5NGVWQXF1N01fUGF6YkZVTi1DWEVYX0FEa0NnQ0NOS3RYaUdFRFQ3cXNILVgzTHNLNzBUT3hhMmhPd3UtaHlrYktReEhCZXBHaDVKZFozOEYtMncwUDd2dTJSSzF1cjgzY1pvMVZad2pwTDBBSUNSeTQxYzRQc2VWZVBhOGVBVzZrR1BZMWRJdFZ2dGRBdk5ua3E1UC10YU55d285VHM5VmN3WHJlQ25DZk1LWlhveUJzMGNlT0tWODRYakUxQTRhRUp5cUkzU3RMOFZVdXV2YnFOQQ?oc=5"
           }
         ],
-        "title": "高息儲蓄存款",
+        "title": "金管局：銀行加強監察 增核實交易情景 - 20261203 - 經濟",
         "zh": [
-          "高息儲蓄存款",
+          "金管局：銀行加強監察 增核實交易情景 - 20261203 - 經濟",
           "（只有標題，未有內文）",
           ""
         ],
@@ -958,23 +954,23 @@
       {
         "sources": [
           {
-            "name": "商業新聞 GN1",
-            "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNQzViRzRLMnFKaGNCX3NIOUFpYUZwdkNibFRsbzk0NFM4NmpOWFlpcFZ6bEhEOWw2OU1BTkFkNzVZZl8xX3lLeGdWdzdzRjdrZlhIN1ZIRlhWTnNZNS1TY0pfd2t0WGozelp0UEdBeWV6cFVPVGljZm1Dd1k3a2tlSmxKQm5TN3otWWU1UDcwS256ZEl6YThRN0tISHVoczl4Q1QwbFJfM09fMVNKMVNqc0xNdnh3blZSREdCdFRHMXpfcTBaeG9vOEZtUG1mdGtuWlBtVzcwNEw0Rm4tZGRYNS1rbWpzY01uTjViYWtDOVo5eVdXdXZkajB0a09mSkNYZkhvRVhfLXZlYUV5S2lKN3AxRDVsc3dhYm1nall3SUZVaDk3eXhFSnRMS0tiel9aLXdrQW5sal9rZERUM3ViUkZmT0lSV01jM0dsUFpWY2JVQXpTUFNza0Q4NG9WRVRtaEZfUHVQbjJGc3c4SmNuelhJSVlJN1NIdXgybmRBdDg?oc=5"
-          }
-        ],
-        "title": "美股業績",
-        "headline": "美股業績",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
             "name": "AAstocks",
             "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUHFsWkp0eE1pUnlfU1lBSlZ6elVuT0h5b0ZUUUwxazluZUNZVmNILUtpLUM0YUFNUkgzOVVvNThVbjV0SEFZNUl2NDN6Y09sZTlhSE5lRTNmMnp2OTdnN3k5TmFiQTlKcmI5bWlTTTdzR2hxY0lPWmhUUTdYWUdNUEI3bnlLbXpCY2c?oc=5"
           }
         ],
         "title": "美股異動丨Netskope盤前大漲19% Q3業績全面超預期 2027財年指引再獲上調",
         "headline": "美股異動丨Netskope盤前大漲19% Q3業績全面超預期 2027財年指引再獲上調",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "商業新聞 GN1",
+            "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNQzViRzRLMnFKaGNCX3NIOUFpYUZwdkNibFRsbzk0NFM4NmpOWFlpcFZ6bEhEOWw2OU1BTkFkNzVZZl8xX3lLeGdWdzdzRjdrZlhIN1ZIRlhWTnNZNS1TY0pfd2t0WGozelp0UEdBeWV6cFVPVGljZm1Dd1k3a2tlSmxKQm5TN3otWWU1UDcwS256ZEl6YThRN0tISHVoczl4Q1QwbFJfM09fMVNKMVNqc0xNdnh3blZSREdCdFRHMXpfcTBaeG9vOEZtUG1mdGtuWlBtVzcwNEw0Rm4tZGRYNS1rbWpzY01uTjViYWtDOVo5eVdXdXZkajB0a09mSkNYZkhvRVhfLXZlYUV5S2lKN3AxRDVsc3dhYm1nall3SUZVaDk3eXhFSnRMS0tiel9aLXdrQW5sal9rZERUM3ViUkZmT0lSV01jM0dsUFpWY2JVQXpTUFNza0Q4NG9WRVRtaEZfUHVQbjJGc3c4SmNuelhJSVlJN1NIdXgybmRBdDg?oc=5"
+          }
+        ],
+        "title": "美股業績",
+        "headline": "美股業績",
         "body": ""
       }
     ],
@@ -1042,21 +1038,6 @@
       {
         "sources": [
           {
-            "name": "BusinessToday Malaysia",
-            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTUpyaGVkZXpDMlBnUFBTbjViSExRazJySGs3ZXdUeV9BbmRKTGFRaTRJTHdvblVBc1U4Qko3NVRwZGgtTk0wT3RuUDVVT0hzQVdKbUs5aU5oZVV5VERLWENwVjR1LVh4WUNON0xWNGpXelBLQXl4Y05tVDYtVFA4XzFCMDFUT3d4SHdFTTFnS2tMRG9KMGdVY1JiTm45d2pZbHVjdU40alRZWFFYeldvVGtSNjI2aXFoQmhGSUYycTg2YjhlVV92RXp2ZU5QNHRWb3FyWjgtVm54UUJGc3c?oc=5"
-          },
-          {
-            "name": "CNA",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVFic2VBNUlXc1AtYU5kZ0d0dHo1VFZyQm9VRWdvUzVFYTVtc1QzdlYwbHZVRVY2NDlJd3ZvWXYzZUxpbzFYczU4TTI5WGtObV9MdXVWTE1EUXVGUnlMb01LSFdGYTgyQW5yUkdiS0hXSXRIb285eVQwX1l5SUZSaTZuRFVldWxuN0w0M2dUeW05VlBxQ2t1MmcxQlQydTdBZFlYbUxwQThOczMzdWc?oc=5"
-          }
-        ],
-        "title": "UOB Kay Hian, Azalea Say Customers Assets Safe After Cybersecurity Incident, MAS Confirms Data Exposed",
-        "headline": "UOB Kay Hian, Azalea Say Customers Assets Safe After Cybersecurity Incident, MAS Confirms Data Exposed",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
             "name": "The Independent SG",
             "url": "https://theindependent.sg/sg-police-unlicensed-moneylenders-harass-singapore-debtors-at-their-homes-88-persons-provided-atm-cards-pin-codes-to-loan-sharks"
           }
@@ -1086,6 +1067,17 @@
         "title": "Two TikTok shoppers scammed out of nearly S$20,000 after entering bank card details on fake website",
         "headline": "Two TikTok shoppers scammed out of nearly S$20,000 after entering bank card details on fake website",
         "body": "SINGAPORE: Two TikTok Shop customers lost a combined S$19, 322.90 after entering their bank card details on an unfamili"
+      },
+      {
+        "sources": [
+          {
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/no-beef-but-more-criticism-indonesian-ex-minister-takes-aim-at-singapore-again"
+          }
+        ],
+        "title": "‘No beef’ but more criticism: Indonesian ex-minister takes aim at Singapore again",
+        "headline": "‘No beef’ but more criticism: Indonesian ex-minister takes aim at Singapore again",
+        "body": "SINGAPORE: Former Indonesian Trade Minister Muhammad Lutfi c riticised Singapore in a social media post on Tuesday (Dec 1"
       }
     ],
     "personal_hk": [
@@ -1204,16 +1196,16 @@
       {
         "sources": [
           {
-            "name": "Nhan Dan Online",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR01Rck9xeWtrNTFhTms3dFhmWVVnZ0J5eDRwX054dlNyaVBzZXBZcUtsUC1CRFJmNlBHYVl1Rk9RUEs2dFh5b3lKbzNtc0t6b1U4d09tS3U2TkhtNjlucTNVRUx0ZzM0SnRtbk5YU3RTTk5pdXo0VTVGb0pVT2lzaDBqOXNWNVN2VjhSQjAzTWpNZXZlcjdNbWs0V0llYnJCVHdLY3NBb1k?oc=5"
+            "name": "Vietnam.vn",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lZDIzTWt0SHRUUzZnMDhYZmE0bFgtbFExRGw0SXNvdmgwd19yYUhDWTBpX0F4eFdWbEFLSjZITHgwUEh5S1JrVjVTUjAwRV90ZUp4dkI5emMzS0N3RGlnSWR3RElhMmsyZHFpd184WTBHdHBqMnJaZW9jTQ?oc=5"
           },
           {
-            "name": "Vietnam.vn",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXlvMEFKZEZGa2JtN1lJa0NuQzVjbVY5Y0s3anJMT2k1UzJtbXI1M3J0c0JISF9MTkFlUW1KUE1vakFENUsxLWRNWFhUNnBSbXR6N2FnS3JLNnhXSUNTZDRhXzRFUVRFNXVxd2ZmY3IzaUFxeF9VbVQ1WlR2dXRHTGVxTWQ0MTBkUGc?oc=5"
+            "name": "Nhan Dan Online",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR01Rck9xeWtrNTFhTms3dFhmWVVnZ0J5eDRwX054dlNyaVBzZXBZcUtsUC1CRFJmNlBHYVl1Rk9RUEs2dFh5b3lKbzNtc0t6b1U4d09tS3U2TkhtNjlucTNVRUx0ZzM0SnRtbk5YU3RTTk5pdXo0VTVGb0pVT2lzaDBqOXNWNVN2VjhSQjAzTWpNZXZlcjdNbWs0V0llYnJCVHdLY3NBb1k?oc=5"
           }
         ],
-        "title": "Speaker of Singaporean Parliament to pay official visit to Viet Nam",
-        "headline": "Speaker of Singaporean Parliament to pay official visit to Viet Nam",
+        "title": "The Speaker of the Singapore Parliament will soon visit Vietnam.",
+        "headline": "The Speaker of the Singapore Parliament will soon visit Vietnam.",
         "body": ""
       },
       {
@@ -1276,6 +1268,25 @@
       {
         "sources": [
           {
+            "name": "Now 新聞",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6clNmTzZjdkNkNE1KaDhjUUxuaFFNdHdPY04zMUN1SGpzR0lST21kQkFvTHNPX3ptOVNOUWtndE56SFRBMEJnbzBGTnNvME5mbWZpU1l1NDdiMGNGVzNFSGN3?oc=5"
+          },
+          {
+            "name": "www.news.gov.hk",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVVNBN0o3eDlESk45QXdLS01DS1ItTTB2N2FOcHdzWmFKdmhkTU55eEhuazNwaEYyemxZM2hjQW5SMzc2SUMtbzM1TWZNMFRaTGc5WGtyc21fZFFnM0NHZ3RjOXJxWGFrQk1KOUtjdGZTeWMwSDJhYU40VWQ1UVlMSTFfZ1pYT3ZI?oc=5"
+          },
+          {
+            "name": "www.hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrR1lSSjk2YlQyV1RwNDg3VkZiME52eHlET1RycHpVSUt1OGx5LTFFbTd1ekZvNVFLRHpqd29Nc3RoQmlvMUZJVURBaE5YdXk0SklxYTV0cDJod2E3OU8xa0RuS1pybmNLVzJhTVJqRQ?oc=5"
+          }
+        ],
+        "title": "國際刑警組織全體大會閉幕",
+        "headline": "國際刑警組織全體大會閉幕",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
             "name": "庭刊",
             "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRFdIUmJMUWFuT0ZUYTd4WDJBckNRbkNpOTdZeG9fZVZXWjZZdlYzOFV5RlR3dFhWbjN6aTBfcktPNGNXcVRscndEUzdYVmpNa2Y1bkFxd1pmSUN4WGlIY190MHhvSmhiQWFac0JiaGNZQUdJM01NYmJMblJ0WF9YdXQ0RHp5ZndTeXQxeDZZS0pqdTlfR3hUb2I0dFR6cklHX29VaktKSlE0TGw2TmoyUVE1MDI3RmVsUHoyV3hRMXRlQ3ZXMHllWWJUVnFPQQ?oc=5"
           }
@@ -1320,16 +1331,12 @@
       {
         "sources": [
           {
-            "name": "Now 新聞",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6clNmTzZjdkNkNE1KaDhjUUxuaFFNdHdPY04zMUN1SGpzR0lST21kQkFvTHNPX3ptOVNOUWtndE56SFRBMEJnbzBGTnNvME5mbWZpU1l1NDdiMGNGVzNFSGN3?oc=5"
-          },
-          {
-            "name": "www.news.gov.hk",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVVNBN0o3eDlESk45QXdLS01DS1ItTTB2N2FOcHdzWmFKdmhkTU55eEhuazNwaEYyemxZM2hjQW5SMzc2SUMtbzM1TWZNMFRaTGc5WGtyc21fZFFnM0NHZ3RjOXJxWGFrQk1KOUtjdGZTeWMwSDJhYU40VWQ1UVlMSTFfZ1pYT3ZI?oc=5"
+            "name": "香港電台新聞網",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qTWtkVnpYdEdCSXJiNUhpa2I4b096ZjZzVzAydEMxQWZrR2ZmdmpMbkVFMEMyUkNDbk1tQ09tbXJYaXFjM3UtS3pVRjhtMXUyOHlkZUhnRVo2MTl4SFpsUFZUaGZma0NlLVRCUThTVQ?oc=5"
           }
         ],
-        "title": "國際刑警組織全體大會閉幕",
-        "headline": "國際刑警組織全體大會閉幕",
+        "title": "日股高收近2% 連升6個交易日",
+        "headline": "日股高收近2% 連升6個交易日",
         "body": ""
       },
       {
@@ -1356,21 +1363,6 @@
         ],
         "title": "慶香港回歸祖國30周年魯青獎港澳賽區將揭幕- 香港",
         "headline": "慶香港回歸祖國30周年魯青獎港澳賽區將揭幕- 香港",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NM19ZbTVtZ1RiMzRDWDNoclpJNjAyWmpZbmQwZVl6QWN4QVAzQk1TdkFnbGRZdUliY0Z0d3NyLVpJa3BaMmpxXzktNjJneDhlUGpITlBTRjBCc2p5cWZOclZNMkV4dzBValI5djEtSVJBdmlxTnJZ?oc=5"
-          },
-          {
-            "name": "大公文匯網",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JTE9VMHFhRDEyaVMwQ3JHSnJVTlpWZmNRVS00VlNiVlktajhnX19jTkc0Z0M2UHVzZUR0WjZCb1hPaWxwVFNsQXNCa25VUDZQdnFCZzRETWM2a3BBbHRwUFVGaHhjVU40YThVZWxjWi1GMkFK?oc=5"
-          }
-        ],
-        "title": "體育爭議解決峰會昨在港舉行 逾200名國際專家參與 亞洲體育律師協會落戶 助港建設爭議解決中心",
-        "headline": "體育爭議解決峰會昨在港舉行 逾200名國際專家參與 亞洲體育律師協會落戶 助港建設爭議解決中心",
         "body": ""
       }
     ],
