@@ -1,15 +1,32 @@
 {
   "sofr": [
     {
-      "date": "2026-12-01",
-      "average30day": 3.93302
-    },
-    {
       "date": "2026-12-02",
       "average30day": 3.93536
+    },
+    {
+      "date": "2026-12-03",
+      "average30day": 3.9367
     }
   ],
   "liquidity": [
+    {
+      "end_of_date": "2026-12-03",
+      "closing_balance": 54036,
+      "opening_balance": 54036,
+      "disc_win_base_rate": 4.25,
+      "hibor_overnight": 2.69,
+      "hibor_fixing_1m": 3.53,
+      "cu_weakside": 7.85,
+      "cu_strongside": 7.75,
+      "market_activities": "+0",
+      "interest_payment": "+0",
+      "discount_window_reversal": "-0",
+      "discount_window_activities": "+0",
+      "forex_trans_t1": "+0",
+      "forex_trans_t2": "+0",
+      "forex_trans_t3": "+0"
+    },
     {
       "end_of_date": "2026-12-02",
       "closing_balance": 54036,
@@ -1692,131 +1709,89 @@
       "forex_trans_t1": "+0",
       "forex_trans_t2": "+0",
       "forex_trans_t3": "+0"
-    },
-    {
-      "end_of_date": "2026-07-14",
-      "closing_balance": 54027,
-      "opening_balance": 54027,
-      "disc_win_base_rate": 4,
-      "hibor_overnight": 2.63,
-      "hibor_fixing_1m": 2.73792,
-      "cu_weakside": 7.85,
-      "cu_strongside": 7.75,
-      "market_activities": "+0",
-      "interest_payment": "+0",
-      "discount_window_reversal": "-0",
-      "discount_window_activities": "+0",
-      "forex_trans_t1": "+0",
-      "forex_trans_t2": "+0",
-      "forex_trans_t3": "+0"
     }
   ],
   "hibor": [
     {
-      "end_of_day": "2026-10-30",
-      "ir_overnight": 2.77464,
-      "ir_1w": 2.66923,
-      "ir_1m": 2.70923,
-      "ir_3m": 3.21256,
-      "ir_6m": 3.45732,
-      "ir_12m": 3.94095
+      "end_of_day": "2026-11-30",
+      "ir_overnight": 4.20214,
+      "ir_1w": 3.57417,
+      "ir_1m": 3.27441,
+      "ir_3m": 3.5,
+      "ir_6m": 3.61964,
+      "ir_12m": 4.08649
     },
     {
-      "end_of_day": "2026-10-29",
-      "ir_overnight": 2.5,
-      "ir_1w": 2.67732,
-      "ir_1m": 2.71494,
-      "ir_3m": 3.21399,
-      "ir_6m": 3.47369,
-      "ir_12m": 3.95661
+      "end_of_day": "2026-11-27",
+      "ir_overnight": 3.82179,
+      "ir_1w": 3.43131,
+      "ir_1m": 3.13214,
+      "ir_3m": 3.46196,
+      "ir_6m": 3.60113,
+      "ir_12m": 4.06018
     },
     {
-      "end_of_day": "2026-10-28",
-      "ir_overnight": 2.53911,
-      "ir_1w": 2.67661,
-      "ir_1m": 2.71351,
-      "ir_3m": 3.21613,
-      "ir_6m": 3.47155,
-      "ir_12m": 3.95589
+      "end_of_day": "2026-11-26",
+      "ir_overnight": 3.83691,
+      "ir_1w": 2.96601,
+      "ir_1m": 2.93506,
+      "ir_3m": 3.43625,
+      "ir_6m": 3.57679,
+      "ir_12m": 4.05071
     },
     {
-      "end_of_day": "2026-10-27",
-      "ir_overnight": 2.47893,
-      "ir_1w": 2.60476,
-      "ir_1m": 2.7,
-      "ir_3m": 3.24054,
-      "ir_6m": 3.48363,
-      "ir_12m": 3.97512
+      "end_of_day": "2026-11-25",
+      "ir_overnight": 2.7625,
+      "ir_1w": 2.9275,
+      "ir_1m": 2.87893,
+      "ir_3m": 3.4,
+      "ir_6m": 3.56893,
+      "ir_12m": 4.03482
     },
     {
-      "end_of_day": "2026-10-26",
-      "ir_overnight": 2.5225,
-      "ir_1w": 2.70643,
-      "ir_1m": 2.75,
-      "ir_3m": 3.25167,
-      "ir_6m": 3.50143,
-      "ir_12m": 3.97441
+      "end_of_day": "2026-11-24",
+      "ir_overnight": 2.74,
+      "ir_1w": 2.78083,
+      "ir_1m": 2.81566,
+      "ir_3m": 3.38863,
+      "ir_6m": 3.54643,
+      "ir_12m": 4.03268
     },
     {
-      "end_of_day": "2026-10-23",
-      "ir_overnight": 2.72417,
-      "ir_1w": 2.71208,
-      "ir_1m": 2.77893,
-      "ir_3m": 3.25333,
-      "ir_6m": 3.47583,
-      "ir_12m": 3.96018
+      "end_of_day": "2026-11-23",
+      "ir_overnight": 2.61714,
+      "ir_1w": 2.58863,
+      "ir_1m": 2.77089,
+      "ir_3m": 3.38863,
+      "ir_6m": 3.53792,
+      "ir_12m": 4.03339
     }
   ],
   "fx": [
     {
-      "end_of_day": "2026-11-19",
-      "usd": 7.8456,
-      "vendor": "ECB"
+      "end_of_day": "2026-11-30",
+      "usd": 7.8309999999999995,
+      "vendor": "HKMA"
     },
     {
-      "end_of_day": "2026-11-20",
-      "usd": 7.8389,
-      "vendor": "ECB"
-    },
-    {
-      "end_of_day": "2026-11-23",
-      "usd": 7.8409,
-      "vendor": "ECB"
-    },
-    {
-      "end_of_day": "2026-11-24",
-      "usd": 7.8418,
-      "vendor": "ECB"
-    },
-    {
-      "end_of_day": "2026-11-25",
-      "usd": 7.838,
-      "vendor": "ECB"
-    },
-    {
-      "end_of_day": "2026-11-26",
-      "usd": 7.8374,
-      "vendor": "ECB"
+      "end_of_day": "2026-11-28",
+      "usd": 7.833500000000001,
+      "vendor": "HKMA"
     },
     {
       "end_of_day": "2026-11-27",
-      "usd": 7.8282,
-      "vendor": "ECB"
+      "usd": 7.83,
+      "vendor": "HKMA"
     },
     {
-      "end_of_day": "2026-11-30",
-      "usd": 7.8324,
-      "vendor": "ECB"
+      "end_of_day": "2026-11-26",
+      "usd": 7.839,
+      "vendor": "HKMA"
     },
     {
-      "end_of_day": "2026-12-01",
-      "usd": 7.8377,
-      "vendor": "ECB"
-    },
-    {
-      "end_of_day": "2026-12-02",
-      "usd": 7.8364,
-      "vendor": "ECB"
+      "end_of_day": "2026-11-25",
+      "usd": 7.840999999999999,
+      "vendor": "HKMA"
     }
   ]
 }

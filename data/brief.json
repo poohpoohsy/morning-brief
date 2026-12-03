@@ -1,7 +1,7 @@
 {
-  "report_date": "Thursday, 3 December 2026",
-  "generated_at": "03 Dec 2026 05:41 HKT",
-  "generated_iso": "2026-12-03T05:41:41.199561+08:00",
+  "report_date": "Friday, 4 December 2026",
+  "generated_at": "04 Dec 2026 05:07 HKT",
+  "generated_iso": "2026-12-04T05:07:41.563346+08:00",
   "build": {
     "method": "rss-only",
     "log": [
@@ -10,45 +10,44 @@
       "[work] 明報 國際: HTTP 403 Forbidden",
       "[work] 明報 即時經濟: HTTP 403 Forbidden",
       "[work] Fintech News HK: HTTP 403 Forbidden",
-      "[work] 160 items after filtering",
+      "[work] 188 items after filtering",
       "[smalltalk_hk] 明報 經濟: HTTP 403 Forbidden",
       "[smalltalk_hk] 明報 國際: HTTP 403 Forbidden",
-      "[smalltalk_hk] 76 items after filtering",
+      "[smalltalk_hk] 51 items after filtering",
       "[smalltalk_sg] Workers' Party: HTTP 404 Not Found",
-      "[smalltalk_sg] 26 items after filtering",
+      "[smalltalk_sg] 29 items after filtering",
       "[personal_hk] 明報 港聞: HTTP 403 Forbidden",
       "[personal_hk] 明報 娛樂: HTTP 403 Forbidden",
       "[personal_hk] 明報 副刊: HTTP 403 Forbidden",
       "[personal_hk] 明報 即時港聞: HTTP 403 Forbidden",
-      "[personal_hk] 220 items after filtering",
+      "[personal_hk] 206 items after filtering",
       "[personal_sg] Workers' Party: HTTP 404 Not Found",
-      "[personal_sg] 23 items after filtering",
+      "[personal_sg] 32 items after filtering",
       "[juicy_hk] 明報 港聞: HTTP 403 Forbidden",
       "[juicy_hk] 明報 娛樂: HTTP 403 Forbidden",
       "[juicy_hk] 明報 副刊: HTTP 403 Forbidden",
       "[juicy_hk] 明報 即時港聞: HTTP 403 Forbidden",
-      "[juicy_hk] 511 items after filtering",
-      "[juicy_sg] 229 items after filtering",
-      "HKMA liquidity: 100 sessions through 2026-12-02",
-      "HIBOR fixing looked old (2026-10-30); trying another query",
-      "HIBOR fixing looked old (2026-10-30); trying another query",
-      "USD/HKD: HKMA series ends 2026-10-31; using the ECB reference rate through 2026-12-02",
-      "HKMA history: already current through 2026-12-02",
+      "[juicy_hk] 504 items after filtering",
+      "[juicy_sg] 198 items after filtering",
+      "HKMA liquidity: 100 sessions through 2026-12-03",
+      "HIBOR fixing: 6 sessions through 2026-11-30",
+      "USD/HKD: HKMA through 2026-11-30",
+      "HKMA history: backfilled 1 sessions, 114 stored, latest 2026-12-03",
       "Candidates sent: work=12, smalltalk_hk=12, smalltalk_sg=12, personal_hk=12, personal_sg=12, juicy_hk=12, juicy_sg=12",
-      "Prompt size: 63,678 characters",
+      "Prompt size: 59,303 characters",
       "Models available (v1beta): gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, gemini-3.1-flash-tts-preview",
       "Model gemini-3.8-flash failed: HTTP Error 503: Service Unavailable",
       "Model gemini-3.7-flash failed: HTTP Error 503: Service Unavailable",
       "Model gemini-3.6-flash failed: HTTP Error 503: Service Unavailable",
       "Model gemini-3.5-flash failed: HTTP Error 503: Service Unavailable",
       "Model step skipped or failed (All candidate models failed; last error: HTTP Error 503: Service Unavailable) — using RSS summaries",
-      "[work] kept 8 of 146 keyword-ranked stories",
-      "[smalltalk_hk] kept 8 of 73 keyword-ranked stories",
-      "[smalltalk_sg] kept 8 of 26 keyword-ranked stories",
-      "[personal_hk] kept 8 of 215 keyword-ranked stories",
-      "[personal_sg] kept 8 of 23 keyword-ranked stories",
-      "[juicy_hk] kept 8 of 492 keyword-ranked stories",
-      "[juicy_sg] kept 8 of 224 keyword-ranked stories",
+      "[work] kept 8 of 158 keyword-ranked stories",
+      "[smalltalk_hk] kept 8 of 50 keyword-ranked stories",
+      "[smalltalk_sg] kept 8 of 23 keyword-ranked stories",
+      "[personal_hk] kept 8 of 203 keyword-ranked stories",
+      "[personal_sg] kept 8 of 31 keyword-ranked stories",
+      "[juicy_hk] kept 8 of 495 keyword-ranked stories",
+      "[juicy_sg] kept 8 of 195 keyword-ranked stories",
       "Talking points: headline-only (no model)",
       "4 of 13 banks were not readable — shown as not checked, no number"
     ]
@@ -59,11 +58,11 @@
     "lines": [
       {
         "k": "跑步天氣",
-        "v": "今日 23–28°C（現時 23°C） · 降雨機會低 · 早晚部分時間多雲。日間大致天晴及炎熱"
+        "v": "今日 23–26°C（現時 24°C） · 降雨機會低 · 大致多雲。日間短暫時間有陽光。早晚有一兩陣微雨"
       },
       {
         "k": "",
-        "v": "空氣質素 一般 2–4（低至中）／路邊 3（低）；預測 今日上午、今日下午 低至中"
+        "v": "空氣質素 一般 4–5（中）／路邊 4（中）；預測 今日上午、今日下午 低至中"
       },
       {
         "k": "提示",
@@ -71,42 +70,37 @@
       },
       {
         "k": "今個週末",
-        "v": "12月5日（六）23–26°C，大致多雲，有一兩陣雨；12月6日（日）25–28°C，大致多雲"
+        "v": "12月5日（六）24–27°C，大致多雲，初時有一兩陣雨；12月6日（日）24–28°C，部分時間有陽光"
       }
     ],
     "tmin": 23,
-    "tmax": 28,
-    "current_temp": 23,
+    "tmax": 26,
+    "current_temp": 24,
     "rain_chance": "低",
-    "today_text": "早晚部分時間多雲。日間大致天晴及炎熱",
+    "today_text": "大致多雲。日間短暫時間有陽光。早晚有一兩陣微雨",
     "warnings": [],
     "uv": null,
     "uv_desc": null,
-    "aqhi": "一般 2–4（低至中）／路邊 3（低）；預測 今日上午、今日下午 低至中",
+    "aqhi": "一般 4–5（中）／路邊 4（中）；預測 今日上午、今日下午 低至中",
     "tip": "天氣大致適合戶外跑。",
     "weekend_label": "今個週末",
-    "weekend": "12月5日（六）23–26°C，大致多雲，有一兩陣雨；12月6日（日）25–28°C，大致多雲",
-    "desc": "早晚部分時間多雲。日間大致天晴及炎熱",
-    "hmin": 55,
+    "weekend": "12月5日（六）24–27°C，大致多雲，初時有一兩陣雨；12月6日（日）24–28°C，部分時間有陽光",
+    "desc": "大致多雲。日間短暫時間有陽光。早晚有一兩陣微雨",
+    "hmin": 65,
     "hmax": 90
   },
   "hkma": {
     "available": true,
     "stale": false,
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "balance_hkdm": 54036.0,
-    "change": -78.0,
-    "flat_sessions": 1,
-    "hibor_1m": 3.51423,
-    "hibor_on": 2.65,
+    "change": 0.0,
+    "flat_sessions": 2,
+    "hibor_1m": 3.53,
+    "hibor_on": 2.69,
     "base_rate": 4.25
   },
   "hkma_bars": [
-    {
-      "year": "10-13",
-      "value": 54111.0,
-      "date": "2026-10-13"
-    },
     {
       "year": "10-14",
       "value": 54143.0,
@@ -281,110 +275,110 @@
       "year": "12-02",
       "value": 54036.0,
       "date": "2026-12-02"
+    },
+    {
+      "year": "12-03",
+      "value": 54036.0,
+      "date": "2026-12-03"
     }
   ],
   "treasury": {
     "balance": {
       "available": true,
       "stale": false,
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "value_hkdm": 54036.0,
-      "change_hkdm": -78.0,
-      "flat_sessions": 1,
+      "change_hkdm": 0.0,
+      "flat_sessions": 2,
       "base_rate": 4.25,
       "base_rate_change_bp": 0.0,
-      "components": [
-        {
-          "label": "EFBN interest / issuance",
-          "hkdm": -79.0
-        }
-      ],
+      "components": [],
       "source": "HKMA daily figures of interbank liquidity",
-      "history_through": "2026-12-02",
-      "window_change_hkdm": -75.0
+      "history_through": "2026-12-03",
+      "window_change_hkdm": -107.0
     },
     "hibor": {
       "available": true,
       "stale": false,
       "partial": false,
-      "as_of": "2026-10-30",
-      "prev_date": "2026-10-29",
+      "as_of": "2026-11-30",
+      "prev_date": "2026-11-27",
       "tenors": [
         {
           "code": "ON",
           "label": "Overnight",
-          "rate": 2.65,
-          "change_bp": -9.0,
-          "as_of": "2026-12-02"
+          "rate": 2.69,
+          "change_bp": 4.0,
+          "as_of": "2026-12-03"
         },
         {
           "code": "1W",
           "label": "1-week",
-          "rate": 2.66923,
-          "change_bp": -0.8,
-          "as_of": "2026-10-30"
+          "rate": 3.57417,
+          "change_bp": 14.3,
+          "as_of": "2026-11-30"
         },
         {
           "code": "1M",
           "label": "1-month",
-          "rate": 3.51423,
-          "change_bp": -3.4,
-          "as_of": "2026-12-02"
+          "rate": 3.53,
+          "change_bp": 1.6,
+          "as_of": "2026-12-03"
         },
         {
           "code": "3M",
           "label": "3-month",
-          "rate": 3.21256,
-          "change_bp": -0.1,
-          "as_of": "2026-10-30"
+          "rate": 3.5,
+          "change_bp": 3.8,
+          "as_of": "2026-11-30"
         },
         {
           "code": "6M",
           "label": "6-month",
-          "rate": 3.45732,
-          "change_bp": -1.6,
-          "as_of": "2026-10-30"
+          "rate": 3.61964,
+          "change_bp": 1.9,
+          "as_of": "2026-11-30"
         },
         {
           "code": "12M",
           "label": "12-month",
-          "rate": 3.94095,
-          "change_bp": -1.6,
-          "as_of": "2026-10-30"
+          "rate": 4.08649,
+          "change_bp": 2.6,
+          "as_of": "2026-11-30"
         }
       ],
       "source": "HKMA, HKAB HIBOR fixing",
       "mixed_dates": true,
-      "daily_as_of": "2026-12-02",
-      "curve_as_of": "2026-10-30"
+      "daily_as_of": "2026-12-03",
+      "curve_as_of": "2026-11-30"
     },
     "fx": {
       "available": true,
       "stale": false,
-      "as_of": "2026-12-02",
-      "prev_date": "2026-12-01",
-      "spot": 7.8364,
-      "change_pips": -13,
+      "as_of": "2026-11-30",
+      "prev_date": "2026-11-28",
+      "spot": 7.831,
+      "change_pips": -25,
       "strong": 7.75,
       "weak": 7.85,
-      "pct_through_band": 86.40000000000056,
-      "pips_to_weak": 136,
-      "pips_to_strong": 864,
+      "pct_through_band": 81.0000000000007,
+      "pips_to_weak": 190,
+      "pips_to_strong": 810,
       "market_activities": [],
       "fx_forecast": [],
       "sessions_checked": 10,
-      "source": "ECB reference rate via Frankfurter, HKD per US dollar"
+      "source": "HKMA daily exchange rates, HKD per US dollar"
     },
     "spread": {
       "available": true,
       "stale": false,
       "label": "1M HIBOR − 30-day average SOFR",
-      "hibor_1m": 3.51423,
-      "hibor_as_of": "2026-12-02",
-      "usd_rate": 3.93536,
+      "hibor_1m": 3.53,
+      "hibor_as_of": "2026-12-03",
+      "usd_rate": 3.9367,
       "usd_label": "30-day average SOFR",
-      "usd_as_of": "2026-12-02",
-      "spread_bp": -42.1,
+      "usd_as_of": "2026-12-03",
+      "spread_bp": -40.7,
       "note": "US leg is the New York Fed 30-day compounded SOFR average, not CME Term SOFR.",
       "source": "HKMA; Federal Reserve Bank of New York"
     }
@@ -398,14 +392,14 @@
         "blurb": "Strategy, regulation, competition, virtual banks, HKMA and SFC, stablecoins and digital assets.",
         "items": [
           {
-            "point": "政府動議二讀虛擬資產服務法例修訂條例草案 完善及擴展監管制度",
-            "title": "政府動議二讀虛擬資產服務法例修訂條例草案 完善及擴展監管制度",
+            "point": "HKMA Warns of Fake HSBC and HKDAP Tokens Amid Stablecoin Rollout",
+            "title": "HKMA Warns of Fake HSBC and HKDAP Tokens Amid Stablecoin Rollout",
             "so_what": "",
             "headline_only": true,
             "sources": [
               {
-                "name": "RTHK 財經",
-                "url": "https://news.rthk.hk/rthk/ch/component/k2/1880081-20261202.htm"
+                "name": "CoinMarketCap",
+                "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUJDdW4xT2h1Q0I2dG1kOEprTmpDVkZpRXZuV3RKcWJfamllY080WENwa3k1UmR2Y2w5Yjc5Q3RDTlpaNGI3cFpMN3dUX1l3eW1JMTczWTYwbVJSYWxrWnM1dDFEaG5VZWNFNjZXVE1sbFRxYmtTSmlhNGhWUG51VWxSVktnRVlQS2hWTXdEWlBiRlVUUHQ0UTE1ZDdKNnJ5X2pqV1pYdjlPUQ?oc=5"
               }
             ]
           },
@@ -422,14 +416,14 @@
             ]
           },
           {
-            "point": "金管局：年初至今接獲18宗銀行客戶資料外洩相關事故通報",
-            "title": "金管局：年初至今接獲18宗銀行客戶資料外洩相關事故通報",
+            "point": "金管局阮國恒：年初至今沒有接獲本港銀行電腦系統遭成功入侵通報- 股票",
+            "title": "金管局阮國恒：年初至今沒有接獲本港銀行電腦系統遭成功入侵通報- 股票",
             "so_what": "",
             "headline_only": true,
             "sources": [
               {
-                "name": "RTHK 財經",
-                "url": "https://news.rthk.hk/rthk/ch/component/k2/1880096-20261202.htm"
+                "name": "etnet 經濟通",
+                "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT0tCd3JSTy16dE53bUdnY1pFanFXOTM1eHo2QmlMVzJxOEFic1oxdy1pT21jelFhOHM2MU9XZnU2M0U2bWFRODJvdXRwLU5LUnk1dTZFeVVpT1RzaUgyLXlOSzhVU0I1Y1dhOU44UE1leGduNlk0ZmpZSjd5b1RzYU91eVBRNXRPcGl6QjhaM0ZpRXh1ak4xckFaRWFyOFN4a1BaVkdORG8wWlBzZE03R2JQaHFLUEtzVHc?oc=5"
               }
             ]
           }
@@ -441,26 +435,14 @@
         "blurb": "Product, customer and market moves by competitors.",
         "items": [
           {
-            "point": "港交所於Core Climate完成碳信用代幣化試點計劃",
-            "title": "港交所於Core Climate完成碳信用代幣化試點計劃",
-            "so_what": "",
-            "headline_only": true,
-            "sources": [
-              {
-                "name": "RTHK 財經",
-                "url": "https://news.rthk.hk/rthk/ch/component/k2/1880067-20261202.htm"
-              }
-            ]
-          },
-          {
-            "point": "高息收息攻略 滙豐中銀最穩",
-            "title": "高息收息攻略 滙豐中銀最穩",
+            "point": "高息儲蓄存款",
+            "title": "高息儲蓄存款",
             "so_what": "",
             "headline_only": true,
             "sources": [
               {
                 "name": "銀行新聞 GN1",
-                "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRWNDbUwwUmFGaXc5dWZFbjVWZ1N4QW9Kd29rZ3ZYR2xSLUxlaXYyZDdEbElyVS0zd0pxZF9GenhlUUo1d212SVd3NXRabUt1M1ItcFR2NEVUN1VRNC1ieWpJdFoyVHR6ZlVHQTVXVEk0U0EwR1ljVkE1MXhlUWZFUlYwTHJTT1V3Q0hxTDQ3UHRMMXp6NE5HbmdldkVGelN5UnV3bkF2SGh2ZG5PVEkyWHhsV0hUQkZUZDNWcHhyWjIxUkhKenBvZHJfYjNveHF2VUZLNEduVzMwMkNqeVIzZHVEZXlfdw?oc=5"
+                "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNM0JSRlp1b2lCY1g3TkFmekpKN3lzMzJiQjdST0RKMGphdXh0LUcybDRLWXREbUduSEp3VUdNQUtIaHdDVGNHbVVJeGU5S2J1ZGZ1dXpwVHZtVkxpalgweHA4R1NrRFhNX2RxX0NxMjlLZWpDVy1nLS1ER19WV204eU1HZlNwV2hoQ1I5eExQdlJMVjhOWVY4Z2tlTEg3WFFDM1NTSmJQbERWT3JCTkpZN1VGQTZCRm1EaGVGcTlOZ3RXVWxVQ3pteWo2ZXIxNVVzVjdZRzhYVzdNNG5BZ1BTZjdxbFZQT05KUjhlX1dWTDAza0xVcTEtWTZDZ1JCM0ZmYzluRUp0Ry15Qm1nTlRvZ09sSWFpNmlxdEYwblQ4eFV1X183Y2M4ZXVEMVA4M0tySXlzMG1FaXdqM1FYUnF3eE9oVjVKOWFjZmFSOThzVXpNWmh1Vm4zbzlCdGlKM2ZiX0F2eXhfR083NzYzN0hsTmZXdGVZZzZ4TUpKZndmWi1rR2hFdF9PQkg1dWF2Rnc4MVVQRkVKSFlzLUtPS1Y2czBQMXV2V05mX2RyZEhBLTA?oc=5"
               }
             ]
           },
@@ -475,6 +457,18 @@
                 "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNTVFBS1dvMVh6cEwwYm1DWlFDWTF5TDNoZjlMdUlkcUFUTDNuQklNUTJmckFVZDJRSTJSay1mOWRsQkU1OVUwWXdhS2VIUHRJYkpCczFqRkl1dGMxTXl0eTA5Wlc0T1ZaM3k5dTlYWEFGTmZQVWdEV1hfMVlKY3dpUWZkWXJtLVZqX2NqeE1jVlJYSmZlSWsxcUwxNWRSUkRBbGhFUWRobDhDWG82LXJVTjBtUE1sTWI0ZXFOanFIMnpkTHJFdkpNdmpQZlg5azcxTzV6azVMZHhkaVl2UmtmZVRCZVpUMmRxWUlhaFBfcVZtSlRZckNnaVhzNDVTcy1rREVKY0JYdGNZeHIxRjh5Z3ktbGhiaEZYR1ozdVYzZzhtLUEtdVY2Vk5xb0g3UFQ0Y0gyeFhTa3c2clpNNUlFSHpwcEl5VDJNTzU3S3RCZzNHWmdONWFjZnlPNUM1bEFVeGFfUWRpdjhaSWZZaXBHaHhPZU1nZVl1TmluWU5xUEl1S0lPYkJTZFVn?oc=5"
               }
             ]
+          },
+          {
+            "point": "金管局：年初至今接獲18宗銀行客戶資料外洩相關事故通報",
+            "title": "金管局：年初至今接獲18宗銀行客戶資料外洩相關事故通報",
+            "so_what": "",
+            "headline_only": true,
+            "sources": [
+              {
+                "name": "香港電台新聞網",
+                "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZbkNsQjVSTVRDS2NmcjdfN2xHNWpldmYzTEd0dVpBblJVdGpQbHpOU2VfMGNoR1FWWUdSNGFjZlRhNmhUcVNxVENNMG9Ib3Z2ZzluSXVScW02U3VLU21ReWdWWHB2YmRMVjk4MzdlZw?oc=5"
+              }
+            ]
           }
         ]
       },
@@ -484,6 +478,18 @@
         "blurb": "Rate moves, liquidity, deposit competition and promo trends.",
         "items": [
           {
+            "point": "《HIBOR》最新香港銀行同業拆息",
+            "title": "《HIBOR》最新香港銀行同業拆息",
+            "so_what": "",
+            "headline_only": true,
+            "sources": [
+              {
+                "name": "AAstocks",
+                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XR2xhenFHNm9sX0VIcDZVYVB0eDRwNjBMUm5GV0d0aVhsb0tDMnFOMF8wWnI2NE1LeE5uVUVrUG11ZFlJSnBjUzRHRXJnampfZmJsTkxEeFVUZ1ZrQjJ4bThBdkFfb0xlZk9lMVlqUTQ?oc=5"
+              }
+            ]
+          },
+          {
             "point": "港元定期存款利率比較2026年12月│銀行最高25厘利息優惠/存款門檻",
             "title": "港元定期存款利率比較2026年12月│銀行最高25厘利息優惠/存款門檻",
             "so_what": "",
@@ -491,7 +497,7 @@
             "sources": [
               {
                 "name": "香港01",
-                "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQT0ZhWENBcGRqU2JUNjlueXFRVEwySjBQY3hOWmZBeG9xeDR2SnZXc25oRUdUdU5pa2poSGhtaXlGRFVaOFhhTFhrV2NvTEFGOGN3M3F1X2FRRkZxYjFvcml6cUUxa1hSbFpfOFR6LTg1R0R3MnNtR1F2Q0RzdjR2NmJnd0ttT2Z0dGtGWEJCOUNPdk5ZeFdLUlVXZmplUm03V2phSFZaelUyb3k5XzJhSXVwMmwwWDZzbnNvdzRQeUVwNnRldHdqLUxJR2ZPQ2VZbmplWUdSNndoSTgzQ3c2R096NHhBbjdoNE9tbkJSU2lQVDBNVFRfc3BKQ19KeE9IcUY3ekg0ckFFMTFSY0VYeXN2elVVQUtXZmh6SzBBNzFXMllOODdrcWtpLVc1Ym9IdW1mRVRxUG54VjFaVlVrSFRLOE8yeVZqYWx6bzBmcmhaenpMRF9haEdkRzFQSTV0TF9wcTlla2RNNzVLa3kyb1lic0lhSXg3TGdveGx5ZEdDZUdGM21KdWsweGszcDdRVHV5MWIyU1hoUGZrSTVibXRMbw?oc=5"
+                "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01ZVZPNFlIS0Q3TEl3RzV3MEs2SlUzWUhLaUNPN3NtM29RTnBWWkRNUXJ0SzYxUDlEV01hZzdmckgxa3hNVjUyNTMzbDdZQQ?oc=5"
               }
             ]
           },
@@ -504,18 +510,6 @@
               {
                 "name": "信報網站",
                 "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxONUhzQ1dtWEdZVkpRSkdQcFRQRno1ZmlQZTBEV0NtTVpyalBjQXFSVGpfNmNZSHFqaWl6UFk1OFBVTzU2WExWcWdaejRZODFteTh0eGM2WFhnOEU5YWw5U0hKdFdVMlktVDBDRjhYWDJBRzI4MzlDNGdKLVdubU5KOTdnSTR2RzlNRW5yWjNPVXRGaWZWOElkS0NuTGFrcHl1d044dnVpVU9vZHlKWlJhOU1IWHc1SmhnQnVZUmJMMmVQeWNORkZlTUFFVjVrWTEwdTBrdUphV0s2Ujh5SlNHRTNJZ2NwNHV5N29VNEFGZ1VsV1ZfR05PdExkdDh6TWxnSjdXUURackVpZ0pDak1VVkZhd25fcWFfYkhRVWdNOFp6MDF1RUlmLU9BVm1oY3JJcXJ0VUpTUjQ0aXJFWVR2M25YSlJ6bWV1a2NoTmtBZEstenM1T1NlQVdreDUyWElXOEM1ekIwOHJ1aEd4WHZRSDlvYmgyMmNoa1RLZmhkeHhrTkk1Nm5fOUNrTWZzQ3c?oc=5"
-              }
-            ]
-          },
-          {
-            "point": "【星資銀行】穆迪上調星展香港長期存款評級至「Aa3」",
-            "title": "【星資銀行】穆迪上調星展香港長期存款評級至「Aa3」",
-            "so_what": "",
-            "headline_only": true,
-            "sources": [
-              {
-                "name": "香港經濟日報HKET",
-                "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxObWRXMVU0cl94R181ZHpvdUJYMlAxQUhPa3ppSUphQXRDSjZYNVQ5bk4ybzFzRndOVHFtQXVESU5RVUF4dUVJYnF0N3g3MVNNcmRIbTMxbElSLTdmaVNIaUFnMU5YRE94YmRQZnl1ZXBDcnJ5X3RsT2FDamdjbjJWQ0RlYUxDSDJ4eVAtSVdubkdrd2hfTlN5V0wwM1ppNlRkS3lUd2V0SWRsWTRHMmN3dnYxMkFQRVRnM2ROLXFPZDRiX3N4NURMWUhkbXJyeGR3VFhtRFhRUXdUUlZmZzJTR1NvOEk3c2x6d0l6NEhwWEJ0Rnh5U1JGOHdfV2NUVVpwRVlKU0hScnFfS2Q1Q0lhTWt0dUtpNTVWdy1UdmFCRExuYmNHN2xwQWo1WmRqeUo0eUJOcWxGMW1FUU1TV1BTdlBxNlE5cElsY2h6Nzk1cE9MbW1YUmVud0hQalNHb2RfdERtZjk5dlFwRVgxNk55dFIxWm9PZw?oc=5"
               }
             ]
           }
@@ -768,28 +762,13 @@
       {
         "sources": [
           {
-            "name": "RTHK 財經",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880081-20261202.htm"
+            "name": "AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XR2xhenFHNm9sX0VIcDZVYVB0eDRwNjBMUm5GV0d0aVhsb0tDMnFOMF8wWnI2NE1LeE5uVUVrUG11ZFlJSnBjUzRHRXJnampfZmJsTkxEeFVUZ1ZrQjJ4bThBdkFfb0xlZk9lMVlqUTQ?oc=5"
           }
         ],
-        "title": "政府動議二讀虛擬資產服務法例修訂條例草案 完善及擴展監管制度",
+        "title": "《HIBOR》最新香港銀行同業拆息",
         "zh": [
-          "政府在立法會會議上動議二讀《2026年虛擬資產服務法例（修訂）條例草",
-          "案》。",
-          "財經事務及庫務局局長許正宇表示，"
-        ],
-        "en": "政府在立法會會議上動議二讀《2026年虛擬資產服務法例（修訂）條例草案》。財經事務及庫務局局長許正宇表示，建議修訂《打擊洗錢及恐怖分子資金籌集條例》，規定任何人在香港從事任何有關虛擬資產交易、託管、提供意見或管理的業務，必須獲證監會發牌或註冊；受金管局監管的銀行及儲值支付工具持牌人，如要在香港提供相關虛擬資產服務，亦須向證監會註冊。 在今次修訂當中，虛擬資產交易、提供意見及管理服務的擬議涵蓋範圍，將與現行《證券及期貨條例》下的下的第1類（證券交易）、第4類（就證券提供意見）及第9類（提供資產管理）受規管活動範圍基本一致。至於虛擬資產託管服務提供者，擬議的監管制度將聚焦管理與在香港保管客戶虛擬資產私鑰相關的風險。 許正宇說，今次修訂旨在完善及擴展本港虛擬資產監管制度，為虛擬資產服務提供者釐清合規路徑；加強投資者保障；依循反洗錢方面的國際標準及監管趨勢。 他指，證監會將負責制訂適用於提供虛擬資產交易、託管、提供意見及管理服務的持牌人和註冊人的規管要求，以及擔任持牌人的前線監管機構；金管局則會擔任註冊人的前線監管機構，監管已註冊為可提供相關服務的銀行及儲值支付工具持牌人。證監會和金管局將獲賦予權力，包括進入業務處所視察、要求提交文件及其他紀錄、調查不合規行為及施加紀律處分等。 他強調，會充分考慮市場參與者調整業務所需的時間，為監管制度訂定合適的生效日期，鼓勵所有正在或有意從事虛擬資產業務"
-      },
-      {
-        "sources": [
-          {
-            "name": "香港經濟日報HKET",
-            "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxNa1QwQlpfMEFrX1lQd2htVGpoTGNsaWRKS09xbXQzbS0zQmZIci1mM0NIUVRzSWtlQmx3c1duVTBsaE0yci1CQnNDRDVDa3pleW1YbE02TS0tTkoxZ1NqTkg3R0w0SndGTmdISmFhTTNJQ21MVm43UHplc25hellvSzU3djRYU3NJbERXME8wN1lnMUpZWmlNV1EyVldib2lnWFdWZ1h0emZocFRRZ25vWmdfUXYxWVNxYzJfWnRmbVlOaXlidlFXS24wVlBJQjJiX0xNNTJhUkZTMFJfUFdIQzVHUVNLR1FqZU9WR2ZYbXg5TkZyNzhDaUFMQU9YVWdiN1dYb2IxU2pPbE5VdVRTVnRSZzBKVFZ3eVdvQ19GcC1EQkVva1c1ejdUZUYteDk3Z0JFN1NJYmktWWxYS2VkM1pOWlV2NGtYYk4ta3BwXzROdjVWbGtpcTJhZFJBQ0wxZ2JTYVA4NWlKalN1U1poRnlLRjFCMWx4VzNSdGpKcFFyTTQ3VHVYOHpuTXJxSEc3WFg2SW40SlJfQVVnY0I0ODBsdjU4bGhYSUhBbFlwTGJwOXVUUkFHMGJiSVIyaWd1V2NkVnFoODE2ZmQtcDlRbl9haV92d3BtbFozUGI2c0ozLXZmdTZPYVdELW1qRkg0U2w5cVFZUEp4OHJFLVo3clNTQWlnS1NtY3oxczJzNUEzc3hOUnRJSWFvTVh0VVdkX2JvX2ZZTGZkbGZiLXc?oc=5"
-          }
-        ],
-        "title": "【新股IPO】機械人公司智元赴港上市前再完成融資 消息：集資數十億人幣、估值突破600億",
-        "zh": [
-          "【新股IPO】機械人公司智元赴港上市前再完成融資 消息：集資數十億人",
+          "《HIBOR》最新香港銀行同業拆息",
           "（只有標題，未有內文）",
           ""
         ],
@@ -799,12 +778,27 @@
         "sources": [
           {
             "name": "香港01",
-            "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQT0ZhWENBcGRqU2JUNjlueXFRVEwySjBQY3hOWmZBeG9xeDR2SnZXc25oRUdUdU5pa2poSGhtaXlGRFVaOFhhTFhrV2NvTEFGOGN3M3F1X2FRRkZxYjFvcml6cUUxa1hSbFpfOFR6LTg1R0R3MnNtR1F2Q0RzdjR2NmJnd0ttT2Z0dGtGWEJCOUNPdk5ZeFdLUlVXZmplUm03V2phSFZaelUyb3k5XzJhSXVwMmwwWDZzbnNvdzRQeUVwNnRldHdqLUxJR2ZPQ2VZbmplWUdSNndoSTgzQ3c2R096NHhBbjdoNE9tbkJSU2lQVDBNVFRfc3BKQ19KeE9IcUY3ekg0ckFFMTFSY0VYeXN2elVVQUtXZmh6SzBBNzFXMllOODdrcWtpLVc1Ym9IdW1mRVRxUG54VjFaVlVrSFRLOE8yeVZqYWx6bzBmcmhaenpMRF9haEdkRzFQSTV0TF9wcTlla2RNNzVLa3kyb1lic0lhSXg3TGdveGx5ZEdDZUdGM21KdWsweGszcDdRVHV5MWIyU1hoUGZrSTVibXRMbw?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01ZVZPNFlIS0Q3TEl3RzV3MEs2SlUzWUhLaUNPN3NtM29RTnBWWkRNUXJ0SzYxUDlEV01hZzdmckgxa3hNVjUyNTMzbDdZQQ?oc=5"
           }
         ],
         "title": "港元定期存款利率比較2026年12月│銀行最高25厘利息優惠/存款門檻",
         "zh": [
           "港元定期存款利率比較2026年12月│銀行最高25厘利息優惠/存款門",
+          "（只有標題，未有內文）",
+          ""
+        ],
+        "en": "Headline only - this feed carried no article text."
+      },
+      {
+        "sources": [
+          {
+            "name": "CoinMarketCap",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUJDdW4xT2h1Q0I2dG1kOEprTmpDVkZpRXZuV3RKcWJfamllY080WENwa3k1UmR2Y2w5Yjc5Q3RDTlpaNGI3cFpMN3dUX1l3eW1JMTczWTYwbVJSYWxrWnM1dDFEaG5VZWNFNjZXVE1sbFRxYmtTSmlhNGhWUG51VWxSVktnRVlQS2hWTXdEWlBiRlVUUHQ0UTE1ZDdKNnJ5X2pqV1pYdjlPUQ?oc=5"
+          }
+        ],
+        "title": "HKMA Warns of Fake HSBC and HKDAP Tokens Amid Stablecoin Rollout",
+        "zh": [
+          "HKMA Warns of Fake HSBC and HKDAP ",
           "（只有標題，未有內文）",
           ""
         ],
@@ -847,47 +841,51 @@
       {
         "sources": [
           {
-            "name": "RTHK finance",
-            "url": "https://news.rthk.hk/rthk/en/component/k2/1879841-20261201.htm"
+            "name": "信報網站",
+            "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNbDN1c1JEeTA2ZklRaFdvbDVZTUMzN0JBMW9SSU1JQ0VJTHVKYnU5TXdIdnRHTDVkQ2pUcE1QdV9jbndtZkZ6WEgzX005eXNzUTczbjRHbVVvNll0cDUtelFYbkZSSy1QYWtPeGd4bjkzQ0NxRjdGZ3FlRzJLdW8zeEN4OW1IU1hUQ1RHUmVBOXE5bmhLSVFGRlEyQUNuamJzeVhnM3dLRWlrUzUxdV95LW1QX3R4MHVhWnU0WGtPcFFDc0JHdzhEbHJreGdwMjBRY21NaFYyaXpHMGpiLURiZ3FVTEtPSUhVdm5KME9mcUZqUzV3bDBreE1WNHJ2T2g2R280cUEyUkJxTnREa0dpdG1UTmJ1Tk1GdHc?oc=5"
+          },
+          {
+            "name": "Now 新聞",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11bnRXZ190VkF1SmlRc0xYQnBEYmd4LVpMZHRmSG9uYnh3eDQ3NExoVG4xaTc4ZDFDSE41SnNYNkY3b0ZWZHhUNkpxNXh5ZUlKSEpfRHotY3BOZWtiTWM0dVdKaVZBbmc?oc=5"
           }
         ],
-        "title": "India's Tata Sons pushes ahead with listing plan",
+        "title": "新股IPO丨憶恒創源擬來港上市傳籌39億",
         "zh": [
-          "India's Tata Sons is moving ahead",
-          "with a plan to publicly list itsel",
-          "f,"
+          "新股IPO丨憶恒創源擬來港上市傳籌39億",
+          "（只有標題，未有內文）",
+          ""
         ],
-        "en": "India's Tata Sons is moving ahead with a plan to publicly list itself, a move that escalates a spat between its board and majority shareholder. The US$185 billion Tata Group, which makes everything from Jaguar Land Rover cars to Tetley tea, has over the last few months seen a power struggle play out between the board of Tata Sons and its biggest shareholder Tata Trusts. The trusts are a collective of philanthropic institutions that own about 66 percent of Tata Sons and are headed by founding-family patriarch Noel Tata. Tata Sons is the principal holding firm of the Tata Group and the single-la"
+        "en": "Headline only - this feed carried no article text."
       },
       {
         "sources": [
           {
-            "name": "RTHK 財經",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880096-20261202.htm"
+            "name": "銀行新聞 GN1",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU05aUWFYU0dHdDlyUFdBNkJ4S0Fnbm9uSmRsUWdlZjNxX0FHNmV1OUpuMy1EQUVOTDduazRXUV9MRXRWZjU4Y2JNQXE3b2x2LXY4Y25Vd0lUNEFXN0hyUWpvMEI5NGgzdmxGNXNGNkJqNWxEOUNoLU5uaEU1SVhZazlsV2ZaZUhnSzI0LWtiV0c3NHJIRm1LVk0xRE1DWm4tMS1ySTNZUTYtOTRYNThZNTA3U3ZkR3VtV1hiTWVDOUJrUW5WT3VrdXdpNDRxdWF5UFQ5TW9B?oc=5"
           }
         ],
-        "title": "金管局：年初至今接獲18宗銀行客戶資料外洩相關事故通報",
+        "title": "新股上市日期備忘",
         "zh": [
-          "金管局數字顯示，由年初至今，合共接獲18宗網絡安全事故相關通報，",
-          "進而令銀行客戶資料外洩，",
-          "全部均涉及第三方供應商；今年以來沒有接獲本港銀行電腦系統遭成功入侵的"
+          "新股上市日期備忘",
+          "（只有標題，未有內文）",
+          ""
         ],
-        "en": "金管局數字顯示，由年初至今，合共接獲18宗網絡安全事故相關通報，進而令銀行客戶資料外洩，全部均涉及第三方供應商；今年以來沒有接獲本港銀行電腦系統遭成功入侵的通報。 金管局表示，網絡安全事故日益頻繁，騙徒透過非法途徑獲取更多個人資料，作為編造虛假情節及精準行騙的素材，預計新型騙案將接踵而來，包括利用外洩資料度身訂造更具說服力的騙局，不但更難識別，更可能會盜用市民身份申請各類金融服務，甚至進行違法行為，市民應時刻保持警惕，留意財務結單及通知是否有任何異常。 當局提醒，市民不應點擊來歷不明的連結；不要透露密碼、一次性密碼或信用卡資料；不要透過轉帳以核實戶口、取消收費或領取退款；只透過官方網站、應用程式或聯絡方法核實；如有懷疑，應立即停止交易或對話，先向相關機構查證；有需要時向警方「防騙易18222」熱線尋求協助。 金管局表示，今年100多間提交「網絡防衛評估框架」評估報告的銀行中，近八成銀行保持或提升了網絡防衛水平，其餘兩成銀行正展開跟進工作，確保及時修正識別到的不足；44間銀行已實施「穩固三重數據備份」。 金管局指，人工智能生成網絡風險專責小組匯聚4個金融監管機構、相關政府決策局及部門，以及金融機構、業界等，加強資訊共享、制訂良好做法，將於今年發布工作成果。此外，金管局正聯同部分銀行利用網絡韌性測試框架（CRTF）進行試點測試，提升應對實際網絡入侵事故的能力，將參考試點經驗，完善和推出"
+        "en": "Headline only - this feed carried no article text."
       },
       {
         "sources": [
           {
-            "name": "RTHK 財經",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880067-20261202.htm"
+            "name": "銀行新聞 GN1",
+            "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNM0JSRlp1b2lCY1g3TkFmekpKN3lzMzJiQjdST0RKMGphdXh0LUcybDRLWXREbUduSEp3VUdNQUtIaHdDVGNHbVVJeGU5S2J1ZGZ1dXpwVHZtVkxpalgweHA4R1NrRFhNX2RxX0NxMjlLZWpDVy1nLS1ER19WV204eU1HZlNwV2hoQ1I5eExQdlJMVjhOWVY4Z2tlTEg3WFFDM1NTSmJQbERWT3JCTkpZN1VGQTZCRm1EaGVGcTlOZ3RXVWxVQ3pteWo2ZXIxNVVzVjdZRzhYVzdNNG5BZ1BTZjdxbFZQT05KUjhlX1dWTDAza0xVcTEtWTZDZ1JCM0ZmYzluRUp0Ry15Qm1nTlRvZ09sSWFpNmlxdEYwblQ4eFV1X183Y2M4ZXVEMVA4M0tySXlzMG1FaXdqM1FYUnF3eE9oVjVKOWFjZmFSOThzVXpNWmh1Vm4zbzlCdGlKM2ZiX0F2eXhfR083NzYzN0hsTmZXdGVZZzZ4TUpKZndmWi1rR2hFdF9PQkg1dWF2Rnc4MVVQRkVKSFlzLUtPS1Y2czBQMXV2V05mX2RyZEhBLTA?oc=5"
           }
         ],
-        "title": "港交所於Core Climate完成碳信用代幣化試點計劃",
+        "title": "高息儲蓄存款",
         "zh": [
-          "港交所公布，",
-          "已於旗下國際環境權益產品市場Core Climate成功完成碳信用代",
-          "幣化試點計劃，採用港交所正開發的代幣化平台。"
+          "高息儲蓄存款",
+          "（只有標題，未有內文）",
+          ""
         ],
-        "en": "港交所公布，已於旗下國際環境權益產品市場Core Climate成功完成碳信用代幣化試點計劃，採用港交所正開發的代幣化平台。試點計劃透過兩名Core Climate用戶的一宗場外交易，進行代幣化碳信用結算。買方為中國節能環保（香港）投資有限公司，賣方為創新鏈科技有限公司，Core Climate擔任結算代理。 交易的碳信用按哥倫比亞Cercarbono標準簽發，並記錄於採用區塊鏈技術的EcoRegistry，為港交所在真實交易環境中，測試代幣化結算提供實際應用案例。 港交所集團法律顧問及集團首席可持續發展總監周冠英表示，今次試點計劃是港交所發展多元資產代幣化平台的重要一步，透過碳信用結算，令代幣化從概念走向實際應用，在應用區塊鏈技術過程中累積的實務經驗，有助平台開發，探索平台應用於其他資產類別的潛力，支持可持續金融發展。 港交所亦正與指定銀行合作，致力於明年推出代幣化倉單融資試點計劃，涵蓋倫敦金屬交易所認可倉庫的大宗商品倉單，促進企業利用大宗商品庫存作抵押，獲取流動資金。 編輯：張詩民"
+        "en": "Headline only - this feed carried no article text."
       }
     ],
     "smalltalk_hk": [
@@ -905,67 +903,63 @@
       {
         "sources": [
           {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWmNralJaNEpsX1JybGlIZG5tNGhEYzRmTmlJZjFSQXJmaE1YTG5qSjdKVW1lNlNId2IyX001OXNULTNILVo0UmQ5MzNtblltZXV0MmNjNVB4dmlsbjN0eEx2V1pOWldlZWpPaktrVHRsMURvR2EwR0ZzWWdsNUNfRXo0S3VwRFhPeTBv?oc=5"
+            "name": "Yahoo 財經",
+            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZHlwT3hvVkpiUERYeWpuZWttRjNhUldHRXR3b2hPV3Y1YWRueDNxdXhmcE1BMVdxZGNSUXU4SGtlMzRUWGRVQWlnNUUtZHhoZkFlT3FlcXRYeUV5dHoxWDI2NlczU0RjT2pTRlEwLVVPQkFTYWdLNjBpX3UzWGQ4dVpaZkpOcUFOYVVMejUtRlhOd0pmdVFrNDV6S2x0QjdkOFJsS2tuM2Y1UURWTE9zbUc3U1pwOG5QekdoS04tV081WXFwbTJuZklhVXFZR3Q3Y21Zc1JQZ3QyNkVnSlhnVGlsZVJ2WUFULUpySy11eVM?oc=5"
           }
         ],
-        "title": "美銀指Marvell Technology收購Lumentum交易面臨攤薄風險美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "headline": "美銀指Marvell Technology收購Lumentum交易面臨攤薄風險美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "title": "林清軒(02657.HK)擬收購持有「咿兒潤」品牌公司51%股權",
+        "headline": "林清軒(02657.HK)擬收購持有「咿兒潤」品牌公司51%股權",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "news.gov.hk",
+            "url": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_190650_594.html"
+          }
+        ],
+        "title": "QHMS access to eHealth restored",
+        "headline": "QHMS access to eHealth restored",
+        "body": "The Health Bureau today announced that the system connection between Quality HealthCare Medical Services (QHMS) and eHeal"
+      },
+      {
+        "sources": [
+          {
+            "name": "news.gov.hk",
+            "url": "https://www.news.gov.hk/eng/2026/12/20261203/20261203_160457_533.html"
+          }
+        ],
+        "title": "S1 discretionary applications to open",
+        "headline": "S1 discretionary applications to open",
+        "body": "The Education Bureau announced today that parents of Primary 6 (P6) students taking part in the 2027 Secondary School Pla"
+      },
+      {
+        "sources": [
+          {
+            "name": "信報網站",
+            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcVlNMkVLTlM1X1huQ3ZQY2IwVUVOY1FQZGV4VGZWRWQwc2ZfemJKZjNRY3R4T2NETXBfUENvTEtfVnJWNGdkMnFqdFg3bEl1Vk1tNXdub21lRlFRSXFGNGN3SEVrc05jLXBZQzdwZGtJN3RCdVBoRVAxN2pYaTBHaHU4RVUxYzg2dG1PTHo2ZFFiOEZhdnFjY1hYQVVtd2Y1aWxIblRZU1FyNkJ3cXZXTDk1QXF4Rjh4VkZKWkdWa2FNclBGN2dmR1hMV1ZhRzBNbHhINEpPdF9ETEN4bk1XVjAxZjdDakhjdTBHc2lsSVZ1TVkxMXE4?oc=5"
+          }
+        ],
+        "title": "比亞迪：收購科企可能性高",
+        "headline": "比亞迪：收購科企可能性高",
         "body": ""
       },
       {
         "sources": [
           {
             "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVk54MVlTLWZZeU12U3hCSFBYQTJjWmY1dmRVRFJSbDBoWnBBLTNkTjhlODVDeEZTcmFjNWY4RXhJWEt0UEQtOFJFTklTNk9Ua0IwNDdTdFRVQzdiQ0w3NWpwcTVfZUJHZkxoN1BjU3JaSjVYZktycC1udWhuOFJXdkFLdlRpLWxFS1RF?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPam5RTmVobExxSmxwZTUyLTJtbUFha2ZlQXdMSlpvelptMHBrLXZaZXdFQkNnVkdTbXJZalVGMFZhTzkyR0dMaVNOdDRMZUR3RTdLY1NZM1lCWVc2Vy05X1EwQ3RndVBPUTVoMHhRUUtYOVM2U3RqRlJQU0FiMTBNN2pRSQ?oc=5"
           }
         ],
-        "title": "《大行》富瑞：攜程(09961.HK)第三季業績勝預測評級「買入」美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "headline": "《大行》富瑞：攜程(09961.HK)第三季業績勝預測評級「買入」美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "title": "Hormel Foods第四財季業績及2027財年盈利展望遜預期",
+        "headline": "Hormel Foods第四財季業績及2027財年盈利展望遜預期",
         "body": ""
       },
       {
         "sources": [
           {
             "name": "商業新聞 GN1",
-            "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxONm8wSlZuZDFZZVBMQXNmbGpPOEw3VlB3c2tBMXY4dlpPRWZYTmdzMWdBVjBmak56OElrUTJRSHgtX3htZFdLczJpaFQ4Umx4T2R6eW5pcW9YMWhRM3JuTHh3YllSNGtGZ3p1LTdaQVVZVjcwd2VyY1RjNUdLY0REaVZOX3JkalJmbFYtb2pDSjFrN3F1V1FjbkRlY0JiS1kyNmItbzhNd08zS3N2TGVvS3VvVnRqMlhxS2ZmUWJGbkRkT1ZURzFjLWZpUTJZY0RkUUV4TzI0ZncyUXB1RVNWWVMxcTBCMjhac2FtVHJtWk5KWkxuWjV3dDVWbHJUU0liUTFQVXZDXzdNNnBza3Z0aXdXNkI1c3lzLUhfdWs2MmNqUE1WTEROVDdOWnlZTzF3ZVUxV05kZFNQVXhDWHI2QU9qOE1Eb3E3NmVhSjA3QU43Mm8teFZFM2NXOFdHNFBsSDVDdUZqcThhdFFaNS1tT0VIY0plaGVJTV9MX0kyQlprTjhMbHUyUzdYYmNKTlVCT1RZYnJ0b2ZvdjBYZEVFVzRWNDBZOEpJQWp4TzRoZEp0RzRuUGRUNkUwWHY2Z01ITkVwRUp3Q1hrTlVtQXRzMk56SUh4LWFxaWpqRVZnNndjMUJYR0dFSnZsNWdma1FheGpJWVNDbjJXS0UtUXo1SmVGVTJuUDYtVk9tNmZvMFVUMnhZUDNRVXRtUkN0T1hROVFPTlNDT3FIRU5ReVp3NlA0Y2N3V3lZWDBLSV9n?oc=5"
-          },
-          {
-            "name": "商業新聞 GN2",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IWkpfSUxhbTM0U2ZuWnVVQ2s3UmRjUzJibEdsc09CcTdzQlp5RGIxbW1DZzROSmhKUTU0QW1oMmphTlFBZlQ0QnV0M0ZzRVkxUEFDOUVkU2phVEctZGZIWmMwcWloWTM2ZE5aVw?oc=5"
-          }
-        ],
-        "title": "股神離世",
-        "headline": "股神離世",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "香港經濟日報HKET",
-            "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOLWdVSmhuWmNSNnI0Mkg4d0tCOFZzZTU3Zk9IVDM1Q2lEVXFnemMzQ0JkMUpPLVpYSmtibXpueGowaU9FOXBEdGpVSnpoMUVwTENVdVUzY1dhWFNZdjRlTG1wWFZKZWdLS3V1MDVJZ01QeDVoSTZmcC0zcUk1U0RySE9BaE44Z05WcllnVjRBWXpNS1lrS0dLczExT2hyUW5zc2diRHVjYXVLQ1Z2dXV1YVliVXJzREdwMDdaNVR3NmFGLXpybU5oaVlNRzdGbVlQUDRCcHZyTHdmZTQxaTFwQTZRTEh2d3pnZDg2RThHQm1QTHJVekJtcjFtMFhPSUhJVGdSQVhTakFqQ0ZrNGN4VktOUi1jYlJWWFU0RVFrSERvczhjUnhYbVVzZHVVNGJDcjBGM1hlcldFZlJ4ZERKak03S0I5WElXbVdxRWRmdllpV1hZbDBxRFBHVHZKcVVNMk05UWIyRTJxVGlMcFFGNGxRZF80RDQ0WmIzNDktZ2pXUmVFNkk3Y1hEbktJQ01nUkcxYmJMWnJkZjZiclFqc1NqMWlMeTN0UVdadWpkOWtKSnBETWFscWExNzVINWtJUkxRU1ZCdnBfM1hUZjlmNkEtZm1FN3BDdEx0d25Xa09KeWJuOW1BUUhoWHV3dkVkSm1pSjhpbkxDa2ppdFBpTG9DRkY5SXlXVkxmcmNIVVR1Ylo1cE90cXYzZTJCV0ktMl9uMDR3?oc=5"
-          }
-        ],
-        "title": "【CRM業績】Salesforce Q3營收增13%創新高再上調全年指引向ChatGPT、Claude開放企業數據平台盤後股價瀉11%",
-        "headline": "【CRM業績】Salesforce Q3營收增13%創新高再上調全年指引向ChatGPT、Claude開放企業數據平台盤後股價瀉11%",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkxSN0ltQTRGbDk4RVM4YUkxZFhFZkpxak5LRnFUMWFXTU1VcGluT0ljZW1KWDJRNFI0NHlPdXVLZ0pZTWdSdi1zcWMxRFFmQ1lrOVVHNmNQQkd4MTBBYVVfNGNKM29Da21LUTFLWGxQeGxTTVFXcXN3LU13aTlSWEk1MUxzcDVIbWc?oc=5"
-          }
-        ],
-        "title": "高知特完成收購保險技術提供商Illumifin美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "headline": "高知特完成收購保險技術提供商Illumifin美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "商業新聞 GN1",
-            "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPVHROUU5xZXotYnhwc0pFcTlrSzM4bnZ2djhJeTZPaWZOajZubjdXdW9rSDkwc2J5Q2laYnV6blp6eTJBa0tmSGdtbllKSEpLcjZ3d3Z0YXhsRTc4XzUwQWRDNGlOZWlhYW1QSUNWQlcteE9rRnpreUtEYmJZMUplQ3FxQ2hBOTdwajRGdG5pdjBCYXZoSFlMMzR3bFFfZTV4aUlRcnJjbVlxR0pXWEhWNElqRVdRRVlsMnl5Xy1NdmZjeEJZQTFkQjd4UjlTLWlWT2dNZDljelktbkhicjhFSGRxaTRRYjUyUXRsTUx3LTY1ejRJUFU1UEN2Tno2RHpuX0stUUtiNDkxZWthMkZwTmtGaVlWWVc5LUdFYVBWbFJ1N0c5VnBodDdUTHFwLW01aUZLT1F3VVE3eWNfMXBUN2sxc0cxTkI0cGw0cHB0bmpnX1B2czJNYzh2UGQwMENUZGxEemZtejN4Y2hLSE82QU92YmtTNlUxdXZicGdRT3NsSHc?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNQzViRzRLMnFKaGNCX3NIOUFpYUZwdkNibFRsbzk0NFM4NmpOWFlpcFZ6bEhEOWw2OU1BTkFkNzVZZl8xX3lLeGdWdzdzRjdrZlhIN1ZIRlhWTnNZNS1TY0pfd2t0WGozelp0UEdBeWV6cFVPVGljZm1Dd1k3a2tlSmxKQm5TN3otWWU1UDcwS256ZEl6YThRN0tISHVoczl4Q1QwbFJfM09fMVNKMVNqc0xNdnh3blZSREdCdFRHMXpfcTBaeG9vOEZtUG1mdGtuWlBtVzcwNEw0Rm4tZGRYNS1rbWpzY01uTjViYWtDOVo5eVdXdXZkajB0a09mSkNYZkhvRVhfLXZlYUV5S2lKN3AxRDVsc3dhYm1nall3SUZVaDk3eXhFSnRMS0tiel9aLXdrQW5sal9rZERUM3ViUkZmT0lSV01jM0dsUFpWY2JVQXpTUFNza0Q4NG9WRVRtaEZfUHVQbjJGc3c4SmNuelhJSVlJN1NIdXgybmRBdDg?oc=5"
           }
         ],
         "title": "美股業績",
@@ -976,11 +970,11 @@
         "sources": [
           {
             "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNVpZSjFGVXZtUUZRdFdwTEFUN2w3UnVPdV9iQVN2bmdERl9WVU9UZjBQeHZPOVd4b1JyTzVNUExqR29fZHprYmVCQjFZLWFCY0NmMS1mWjBkdlhBczVXa3RCX2ZOLXpBaXYwZ3FHUm90Z2MxQjZudk5talFVT3duNE1pcXNWdzZmcnc?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUHFsWkp0eE1pUnlfU1lBSlZ6elVuT0h5b0ZUUUwxazluZUNZVmNILUtpLUM0YUFNUkgzOVVvNThVbjV0SEFZNUl2NDN6Y09sZTlhSE5lRTNmMnp2OTdnN3k5TmFiQTlKcmI5bWlTTTdzR2hxY0lPWmhUUTdYWUdNUEI3bnlLbXpCY2c?oc=5"
           }
         ],
-        "title": "高盛完成對NEOS Investments收購進一步擴大主動型ETF業務美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "headline": "高盛完成對NEOS Investments收購進一步擴大主動型ETF業務美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "title": "美股異動丨Netskope盤前大漲19% Q3業績全面超預期 2027財年指引再獲上調",
+        "headline": "美股異動丨Netskope盤前大漲19% Q3業績全面超預期 2027財年指引再獲上調",
         "body": ""
       }
     ],
@@ -989,12 +983,87 @@
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/ex-nmp-calvin-cheng-i-am-part-of-the-6-that-disagrees-with-singapore-s-death-penalty"
+            "url": "https://theindependent.sg/indonesia-wants-s-0-35-per-kwh-for-electricity-exports-to-singapore-ex-nmp-warns-of-dangerous-anti-singapore-sentiment"
           }
         ],
-        "title": "Ex-NMP Calvin Cheng: I am part of the 6% that disagrees with Singapore's death penalty",
-        "headline": "Ex-NMP Calvin Cheng: I am part of the 6% that disagrees with Singapore's death penalty",
-        "body": "SINGAPORE: After it was reported that over eight in 10 (86.9 %) Singapore residents are in favour of the death penalty fo"
+        "title": "Indonesia wants S$0.35 per kWh for electricity exports to Singapore; ex-NMP warns of dangerous anti-Singapore sentiment",
+        "headline": "Indonesia wants S$0.35 per kWh for electricity exports to Singapore; ex-NMP warns of dangerous anti-Singapore sentiment",
+        "body": "SINGAPORE: After Indonesia’s Energy Minister Bahlil Lahadali a proposed a price of S$0.35 per kWh (US$0.27) for Singapore"
+      },
+      {
+        "sources": [
+          {
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/amid-proposed-higher-us-tariffs-progress-singapore-party-s-lawrence-pek-urges-government-to-prepare-and-protect-our-smes"
+          }
+        ],
+        "title": "Amid proposed higher US tariffs, Progress Singapore Party's Lawrence Pek urges government 'to prepare and protect our SMEs’",
+        "headline": "Amid proposed higher US tariffs, Progress Singapore Party's Lawrence Pek urges government 'to prepare and protect our SMEs’",
+        "body": "SINGAPORE: In a Dec 1 social media post, Progress Singapore Party (PSP) member and former Singapore M"
+      },
+      {
+        "sources": [
+          {
+            "name": "Crypto News",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RZHE4VFpSQVVaaVV3SDNUUUkxdTNOaDBwMnZHR204T3FJMkUxNnczWFpyLWJpVkVwWDcwbURaYlJ6OFlhMHRYRnFfeTBBcDB1RFFRdDBkNjliTEw2TE9MYUl5alJsaUtRdDc4NDJGTjgyOVl5QTF1aHpB?oc=5"
+          },
+          {
+            "name": "Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ3U2LUNOQnNMNUd4TzNseEVMMWdCX3NrLUFQVGdabEEzb01BRlZ4S1FLQ18yZlM0dm40NFhLZDMxODE4LWpkNnJIRU9FQTRMSktxb2dCRlQ1YjNvRUdFV0VIR2RkMWZkaWJ6QW5INmxMU3MxdVp2SzZiNDVSR0tLQk9qWQ?oc=5"
+          },
+          {
+            "name": "Traders Union",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaWJMQm5UWVlPTUswMGE2blktM0V1VTc0d3lGYm81TzQyUldRdGh5WGd6U3RlNWhjdU1qRGNIYTNDanJJd3FHWFgzTldJMS0wX2pGdElkRmM1a1Q2TkgxaGY1aWc5NVB1ZzBFNmlHOXdaYlpyRzh3d3lEaWExalNmeng3OXpiZ0hER1E?oc=5"
+          },
+          {
+            "name": "FinanceFeeds",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFYyY3dEcVlzSVZ4SzVVMzRJSmFfdmp2bHhCWXBoWTNEQVdnWmlDcjA4eTJpd1hwUUgwd2k5aDR5V2JYdHpfX3VQTjFJOGdTdVc4dFcyS0tyS200d2FzdUJEcGlCVXYxQjVFWTZ3dV9zZWVuR3VLaExxTzkyWkoyUENfWllhZXgwcFZYOGV2Vkx0d2szTVhjQW9xZWszSks2b0ZyS0ZhdDFTcG12RGxZSVBQLXRGQQ?oc=5"
+          }
+        ],
+        "title": "Blockchain.com partners with Singapore Gulf Bank to enable instant 24/7 USD settlement for crypto institutions",
+        "headline": "Blockchain.com partners with Singapore Gulf Bank to enable instant 24/7 USD settlement for crypto institutions",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNemdFNzNlZWttUy1NRHZFVnV4cmJIdFVJRVpGa0I5MGt1SjhHRGZ3MlRsbWtmM2JKZ1BGbjNPSG5ZSThiTmR6UlFHTFlYQlpFS0J5Q19jelBNQ0JuNXdUdlItN0RROFFsYzVOMHFCSXNtVUducFNCOVl0Skx0d2RBMlMwNXNoVUJlRmdzUnJlcVcyUzRyNHhLREVuYldXbHMteV9heXN1LVNzRDdNblhWSEFUWGdVMUVDUGQ0dTRxdm8zb1R6WDJmTGxKZ0ZwamFX?oc=5"
+          },
+          {
+            "name": "Coinfomania",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcXAzLWRZbDh6SW1hVzdhOHo0OWVjamhkVGlGSXR3am1tUy1reFBpVlRPSWQ1QUZpUVo5REttREdyVS1SNEZWYURITTBzaEJodjJhWDdYbUkxTXJrc0dZUnJTdHlvZjZVYVpYS3FkWDlqTW9TZXZtS2NNNnVGZ25lSmtCMUpxWHZu?oc=5"
+          }
+        ],
+        "title": "Singapore Gulf Bank Adds Blockchain.com Liquidity and 24/7 USD Settlement",
+        "headline": "Singapore Gulf Bank Adds Blockchain.com Liquidity and 24/7 USD Settlement",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "BusinessToday Malaysia",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTUpyaGVkZXpDMlBnUFBTbjViSExRazJySGs3ZXdUeV9BbmRKTGFRaTRJTHdvblVBc1U4Qko3NVRwZGgtTk0wT3RuUDVVT0hzQVdKbUs5aU5oZVV5VERLWENwVjR1LVh4WUNON0xWNGpXelBLQXl4Y05tVDYtVFA4XzFCMDFUT3d4SHdFTTFnS2tMRG9KMGdVY1JiTm45d2pZbHVjdU40alRZWFFYeldvVGtSNjI2aXFoQmhGSUYycTg2YjhlVV92RXp2ZU5QNHRWb3FyWjgtVm54UUJGc3c?oc=5"
+          },
+          {
+            "name": "CNA",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVFic2VBNUlXc1AtYU5kZ0d0dHo1VFZyQm9VRWdvUzVFYTVtc1QzdlYwbHZVRVY2NDlJd3ZvWXYzZUxpbzFYczU4TTI5WGtObV9MdXVWTE1EUXVGUnlMb01LSFdGYTgyQW5yUkdiS0hXSXRIb285eVQwX1l5SUZSaTZuRFVldWxuN0w0M2dUeW05VlBxQ2t1MmcxQlQydTdBZFlYbUxwQThOczMzdWc?oc=5"
+          }
+        ],
+        "title": "UOB Kay Hian, Azalea Say Customers Assets Safe After Cybersecurity Incident, MAS Confirms Data Exposed",
+        "headline": "UOB Kay Hian, Azalea Say Customers Assets Safe After Cybersecurity Incident, MAS Confirms Data Exposed",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/sg-police-unlicensed-moneylenders-harass-singapore-debtors-at-their-homes-88-persons-provided-atm-cards-pin-codes-to-loan-sharks"
+          }
+        ],
+        "title": "SG Police: Unlicensed moneylenders harass Singapore debtors at their homes; 88 persons provided ATM cards & PIN codes to loan sharks",
+        "headline": "SG Police: Unlicensed moneylenders harass Singapore debtors at their homes; 88 persons provided ATM cards & PIN codes to loan sharks",
+        "body": "SINGAPORE: Singapore Police are investigating 119 people ove r suspected involvement in unlicensed moneylending activitie"
       },
       {
         "sources": [
@@ -1017,61 +1086,6 @@
         "title": "Two TikTok shoppers scammed out of nearly S$20,000 after entering bank card details on fake website",
         "headline": "Two TikTok shoppers scammed out of nearly S$20,000 after entering bank card details on fake website",
         "body": "SINGAPORE: Two TikTok Shop customers lost a combined S$19, 322.90 after entering their bank card details on an unfamili"
-      },
-      {
-        "sources": [
-          {
-            "name": "The Independent SG",
-            "url": "https://theindependent.sg/no-beef-but-more-criticism-indonesian-ex-minister-takes-aim-at-singapore-again"
-          }
-        ],
-        "title": "‘No beef’ but more criticism: Indonesian ex-minister takes aim at Singapore again",
-        "headline": "‘No beef’ but more criticism: Indonesian ex-minister takes aim at Singapore again",
-        "body": "SINGAPORE: Former Indonesian Trade Minister Muhammad Lutfi c riticised Singapore in a social media post on Tuesday (Dec 1"
-      },
-      {
-        "sources": [
-          {
-            "name": "The Independent SG",
-            "url": "https://theindependent.sg/singapore-s-foreign-minister-joins-pm-wong-and-dpm-gan-in-challenging-proposed-us-tariffs"
-          }
-        ],
-        "title": "Singapore's foreign minister joins PM Wong and DPM Gan in challenging proposed US tariffs",
-        "headline": "Singapore's foreign minister joins PM Wong and DPM Gan in challenging proposed US tariffs",
-        "body": "SINGAPORE: On Tuesday (Dec 1), Foreign Affairs Minister Vivian Balakrishnan became the thir"
-      },
-      {
-        "sources": [
-          {
-            "name": "The Independent SG",
-            "url": "https://theindependent.sg/an-emotional-decision-not-based-on-logic-singaporean-couple-seeks-advice-on-when-to-have-kids"
-          }
-        ],
-        "title": "'An emotional decision, not based on logic'?: Singaporean couple seeks advice on when to have kids",
-        "headline": "'An emotional decision, not based on logic'?: Singaporean couple seeks advice on when to have kids",
-        "body": "SINGAPORE: It is definitely a discussion among many newly ma rried couples about when to have children."
-      },
-      {
-        "sources": [
-          {
-            "name": "The Independent SG",
-            "url": "https://theindependent.sg/i-can-t-help-but-feel-less-and-less-confident-singaporean-jobseeker-demoralised-by-endless-job-hunt"
-          }
-        ],
-        "title": "‘I can't help but feel less and less confident’ — Singaporean jobseeker demoralised by endless job hunt",
-        "headline": "‘I can't help but feel less and less confident’ — Singaporean jobseeker demoralised by endless job hunt",
-        "body": "SINGAPORE: With no offer in sight, a jobseeker in his mid-20s says the endless hunt for full-ti"
-      },
-      {
-        "sources": [
-          {
-            "name": "The Independent SG",
-            "url": "https://theindependent.sg/commenters-cheer-as-prime-minister-lawrence-wong-says-singapore-won-t-take-new-tariffs-sitting-down"
-          }
-        ],
-        "title": "Commenters cheer as Prime Minister Lawrence Wong says Singapore won't take new tariffs sitting down",
-        "headline": "Commenters cheer as Prime Minister Lawrence Wong says Singapore won't take new tariffs sitting down",
-        "body": "SINGAPORE: In a video on Monday (Nov 30), Prime Minister Lawrence Wong addressed the new proposed tari"
       }
     ],
     "personal_hk": [
@@ -1079,92 +1093,88 @@
         "sources": [
           {
             "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880110-20261202.htm"
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880213-20261203.htm"
           }
         ],
-        "title": "香港仔84歲婦人被貨車撞倒受傷不治 司機涉危駕致他人死亡被捕",
-        "headline": "香港仔84歲婦人被貨車撞倒受傷不治 司機涉危駕致他人死亡被捕",
-        "body": "香港仔下午發生致命交通意外，一名84歲婦人死亡，涉事73歲輕型貨車司機涉嫌危險駕駛引致他人死亡被捕，正被扣查。 警方表示，下午約4時10分，被捕男子駕駛一輛輕型貨車由漁豐街右轉入石排灣道，當駛至石排灣道50號對開時，"
+        "title": "國安處拘捕一名女子 涉兩次進入「行動限制令」指明不得進入地方",
+        "headline": "國安處拘捕一名女子 涉兩次進入「行動限制令」指明不得進入地方",
+        "body": "警務處國家安全處拘捕一名58歲本地女子，她因為兩次進入「行動限制令」指明不得進入的地方， 涉嫌違反《維護國家安全條例》第八十六條「行動限制令」罪，正被扣查。"
       },
       {
         "sources": [
           {
             "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880102-20261202.htm"
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880243-20261203.htm"
           }
         ],
-        "title": "海關偵破兩宗毒品案檢約490萬元毒品 拘兩人",
-        "headline": "海關偵破兩宗毒品案檢約490萬元毒品 拘兩人",
-        "body": "海關偵破兩宗毒品案件， 檢獲約5.8公斤懷疑液態依托咪酯、約350克懷疑依托咪酯粉末、約200多粒懷疑依托咪酯煙彈及3.2公斤懷疑可卡因，"
+        "title": "政府稱有潛逃海外人士假借社會議題企圖「以災亂港」 籲各界警惕",
+        "headline": "政府稱有潛逃海外人士假借社會議題企圖「以災亂港」 籲各界警惕",
+        "body": "保安局發言人表示，過去一年特區政府堅持依法採取措施維護國家安全，社會秩序持續維持穩定，經濟及營商環境亦保持良好發展。 發言人同時強調，危害國家安全的風險並未完全消除，社會須時刻保持警覺。"
+      },
+      {
+        "sources": [
+          {
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880233-20261203.htm"
+          }
+        ],
+        "title": "25歲男子感染猴痘情況穩定 列輸入個案",
+        "headline": "25歲男子感染猴痘情況穩定 列輸入個案",
+        "body": "衞生防護中心表示，正調查一宗猴痘輸入個案，涉及一名25歲男子，目前情況穩定。 中心表示，該名男子上月25日起出現發燒，兩日後身體多處出現皮疹。"
+      },
+      {
+        "sources": [
+          {
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880228-20261203.htm"
+          }
+        ],
+        "title": "3歲男童感染甲型流感 留院1個多月延至今日不治",
+        "headline": "3歲男童感染甲型流感 留院1個多月延至今日不治",
+        "body": "一名3童男童感染甲型流感，留院1個多月，延至今日不治。 衞生防護中心在10月23日曾公布，這名男童有長期病患，於潛伏期內曾到過美國。"
+      },
+      {
+        "sources": [
+          {
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880225-20261203.htm"
+          }
+        ],
+        "title": "國際刑警組織大會閉幕 王小洪：會議成果豐碩",
+        "headline": "國際刑警組織大會閉幕 王小洪：會議成果豐碩",
+        "body": "一連四天在香港舉行的國際刑警組織全體大會閉幕。 國務委員王小洪表示，各方在會議中就提升打擊犯罪效能及應對新型犯罪威脅等達成積極共識，形容會議取得豐碩成果。"
+      },
+      {
+        "sources": [
+          {
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880218-20261203.htm"
+          }
+        ],
+        "title": "周一鳴稱人工智能可衍生網絡罪行 須各方加強合作",
+        "headline": "周一鳴稱人工智能可衍生網絡罪行 須各方加強合作",
+        "body": "為期4日的國際刑警組織全體大會閉幕。 警務處處長周一鳴表示，本港今次主辦大會實屬光榮，反映國家對本港充分信任。"
+      },
+      {
+        "sources": [
+          {
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880206-20261203.htm"
+          }
+        ],
+        "title": "存保會調查發現六成七人有儲蓄習慣 每月平均儲蓄9800元",
+        "headline": "存保會調查發現六成七人有儲蓄習慣 每月平均儲蓄9800元",
+        "body": "有調查發現，超過六成七港人有儲蓄習慣，當中每人每月平均儲蓄金額有9800港元，較去年的10100港元輕微回落。 香港存款保障委員會的調查發現，港人主要儲蓄目的出現轉變，首次由「應付不時之需」轉為「準備退休」。"
       },
       {
         "sources": [
           {
             "name": "香港政府資訊中心",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5acTk3d1R5eU5pQ2VHM0lLRXBoRmlJZDE4X09CeFAwaXhwZFdzazJZbDk2ZW1WZzdoNW1iN1dhcnpzODZKZ0lkaXFoNVFxRG9Qb1BURnoyTXFWNlhBaFJlUUdrbXA1VXVPMG9ycXNTcmgyUQ?oc=5"
-          },
-          {
-            "name": "www.hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBSUhmblpIMU9SN0NLcWNhVGF4eHoyR3BwUjZnek5iUnphMzZMTG5rWTZpZVlPSlQ3aFJBYlNZc0l2WjBpWlBvUUU4bEtUSTZYbXNtUEJuN2IxbDJZWms4SzhpMU4tZFd1VGlmUGxmYw?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hSnIzQTdldjR5MnI5ZkJrWnFaTHhDNWRTVE5fUlVVdzRLSHhCOUhycHRLUkNnUkNYWlBRRzlIemVVbm94cG1jSmtwbzR1RjdaLWFrWWZQcWd0cnVmMUR5aGo2Y1ZKUzdJSmVIYXppeVdBQQ?oc=5"
           }
         ],
-        "title": "香港郵政發行「香港中醫藥發展」特別郵票 （附圖）",
-        "headline": "香港郵政發行「香港中醫藥發展」特別郵票 （附圖）",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880108-20261202.htm"
-          }
-        ],
-        "title": "天水圍34歲休班男警涉嫌非禮14歲少女被捕 案件明日提堂",
-        "headline": "天水圍34歲休班男警涉嫌非禮14歲少女被捕 案件明日提堂",
-        "body": "一名34歲休班男警，涉嫌非禮一名14歲少女被捕。 他被落案起訴一項「公職人員行為失當」罪及一項「非禮」的交替控罪。"
-      },
-      {
-        "sources": [
-          {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880105-20261202.htm"
-          }
-        ],
-        "title": "食環署稱嚴肅跟進涉嫌違規事件並深化管理改革 四方面加強工作",
-        "headline": "食環署稱嚴肅跟進涉嫌違規事件並深化管理改革 四方面加強工作",
-        "body": "有食環署小販管理主任職系人員，涉嫌騙取批准，藉詞參與工會活動卻從事私人事務。 食環署表示，所涉人員涉嫌詐騙，已將個案交由警方調查，並同步展開部門本身的紀律調查。"
-      },
-      {
-        "sources": [
-          {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880096-20261202.htm"
-          }
-        ],
-        "title": "金管局：年初至今接獲18宗銀行客戶資料外洩相關事故通報",
-        "headline": "金管局：年初至今接獲18宗銀行客戶資料外洩相關事故通報",
-        "body": "金管局數字顯示，由年初至今，合共接獲18宗網絡安全事故相關通報，進而令銀行客戶資料外洩， 全部均涉及第三方供應商；今年以來沒有接獲本港銀行電腦系統遭成功入侵的通報。"
-      },
-      {
-        "sources": [
-          {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880082-20261202.htm"
-          }
-        ],
-        "title": "警方黃埔拘一名66歲男子涉臨時禁飛區操作無人機飛行",
-        "headline": "警方黃埔拘一名66歲男子涉臨時禁飛區操作無人機飛行",
-        "body": "警方表示，下午約3時在黃埔，以「未經許可在限制飛行區以內飛行」罪拘捕一名66歲男子，行動中檢獲一部小型無人機， 案件交由九龍城警區刑事調查隊跟進。"
-      },
-      {
-        "sources": [
-          {
-            "name": "香港電台新聞網",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96azR3N21SYndRWG5MSkNqc2FSWEZaWFh0WHJNeWpabGJUTnZzTFhwYktOYXJTcWFaM0pUQ1Bfc3Bqajdvc0lXSXFUU3phY2hTbkRyWHh6dENOX1FsM1Qwcm1hQTZKRkt0V3BrXzlEcw?oc=5"
-          }
-        ],
-        "title": "本港金融監管機構呼籲市民提高警覺 嚴防資料外洩衍生各類詐騙",
-        "headline": "本港金融監管機構呼籲市民提高警覺 嚴防資料外洩衍生各類詐騙",
+        "title": "國際刑警組織第94屆全體大會在香港圓滿閉幕（附圖）",
+        "headline": "國際刑警組織第94屆全體大會在香港圓滿閉幕（附圖）",
         "body": ""
       }
     ],
@@ -1173,23 +1183,71 @@
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/ex-nmp-calvin-cheng-i-am-part-of-the-6-that-disagrees-with-singapore-s-death-penalty"
+            "url": "https://theindependent.sg/indonesia-wants-s-0-35-per-kwh-for-electricity-exports-to-singapore-ex-nmp-warns-of-dangerous-anti-singapore-sentiment"
           }
         ],
-        "title": "Ex-NMP Calvin Cheng: I am part of the 6% that disagrees with Singapore's death penalty",
-        "headline": "Ex-NMP Calvin Cheng: I am part of the 6% that disagrees with Singapore's death penalty",
-        "body": "SINGAPORE: After it was reported that over eight in 10 (86.9 %) Singapore residents are in favour of the death penalty fo"
+        "title": "Indonesia wants S$0.35 per kWh for electricity exports to Singapore; ex-NMP warns of dangerous anti-Singapore sentiment",
+        "headline": "Indonesia wants S$0.35 per kWh for electricity exports to Singapore; ex-NMP warns of dangerous anti-Singapore sentiment",
+        "body": "SINGAPORE: After Indonesia’s Energy Minister Bahlil Lahadali a proposed a price of S$0.35 per kWh (US$0.27) for Singapore"
       },
       {
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/they-simply-walked-off-sg-man-s-mum-70-gets-20-stitches-to-her-ear-after-tripping-over-girl-s-scooter-seeks-identity-of-child-s-guardian"
+            "url": "https://theindependent.sg/wp-says-every-avenue-should-be-kept-open-to-resolve-tariff-problem-calls-for-singapore-to-prepare-workers-businesses-for-economic-shocks"
           }
         ],
-        "title": "‘They simply walked off’ — SG man’s mum, 70, gets 20 stitches to her ear after tripping over girl’s scooter; seeks identity of child’s guardian",
-        "headline": "‘They simply walked off’ — SG man’s mum, 70, gets 20 stitches to her ear after tripping over girl’s scooter; seeks identity of child’s guardian",
-        "body": "SINGAPORE: A 70-year-old woman received 20 stitches to her e ar after tripping over a girl’s scooter in Yishun."
+        "title": "WP says every avenue should be kept open to resolve tariff problem, calls for Singapore to prepare workers, businesses for economic shocks",
+        "headline": "WP says every avenue should be kept open to resolve tariff problem, calls for Singapore to prepare workers, businesses for economic shocks",
+        "body": "SINGAPORE: On Thursday (Dec 3), the Workers’ Party issued a statement on US tariffs."
+      },
+      {
+        "sources": [
+          {
+            "name": "Nhan Dan Online",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR01Rck9xeWtrNTFhTms3dFhmWVVnZ0J5eDRwX054dlNyaVBzZXBZcUtsUC1CRFJmNlBHYVl1Rk9RUEs2dFh5b3lKbzNtc0t6b1U4d09tS3U2TkhtNjlucTNVRUx0ZzM0SnRtbk5YU3RTTk5pdXo0VTVGb0pVT2lzaDBqOXNWNVN2VjhSQjAzTWpNZXZlcjdNbWs0V0llYnJCVHdLY3NBb1k?oc=5"
+          },
+          {
+            "name": "Vietnam.vn",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXlvMEFKZEZGa2JtN1lJa0NuQzVjbVY5Y0s3anJMT2k1UzJtbXI1M3J0c0JISF9MTkFlUW1KUE1vakFENUsxLWRNWFhUNnBSbXR6N2FnS3JLNnhXSUNTZDRhXzRFUVRFNXVxd2ZmY3IzaUFxeF9VbVQ1WlR2dXRHTGVxTWQ0MTBkUGc?oc=5"
+          }
+        ],
+        "title": "Speaker of Singaporean Parliament to pay official visit to Viet Nam",
+        "headline": "Speaker of Singaporean Parliament to pay official visit to Viet Nam",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/immense-benefits-us-ambassador-to-singapore-named-among-7-donors-who-raised-us-57-million-for-donald-trump-s-presidential-library-foundation"
+          }
+        ],
+        "title": "‘Immense benefits’ — US Ambassador to Singapore named among 7 donors who raised US$57 million for Donald Trump’s presidential library foundation",
+        "headline": "‘Immense benefits’ — US Ambassador to Singapore named among 7 donors who raised US$57 million for Donald Trump’s presidential library foundation",
+        "body": "SINGAPORE: Anjani Sinha, the United States Ambassador to Singapore,"
+      },
+      {
+        "sources": [
+          {
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/amid-proposed-higher-us-tariffs-progress-singapore-party-s-lawrence-pek-urges-government-to-prepare-and-protect-our-smes"
+          }
+        ],
+        "title": "Amid proposed higher US tariffs, Progress Singapore Party's Lawrence Pek urges government 'to prepare and protect our SMEs’",
+        "headline": "Amid proposed higher US tariffs, Progress Singapore Party's Lawrence Pek urges government 'to prepare and protect our SMEs’",
+        "body": "SINGAPORE: In a Dec 1 social media post, Progress Singapore Party (PSP) member and former Singapore M"
+      },
+      {
+        "sources": [
+          {
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/ex-philippine-president-duterte-pleads-not-guilty-in-the-hague-as-filipinos-ask-hero-or-criminal"
+          }
+        ],
+        "title": "Ex-Philippine president Duterte pleads not guilty in The Hague as Filipinos ask: Hero or criminal?",
+        "headline": "Ex-Philippine president Duterte pleads not guilty in The Hague as Filipinos ask: Hero or criminal?",
+        "body": "MANILA: The night before Former Philippine President Rodrigo Roa Duterte's trial,"
       },
       {
         "sources": [
@@ -1212,53 +1270,94 @@
         "title": "Singapore's foreign minister joins PM Wong and DPM Gan in challenging proposed US tariffs",
         "headline": "Singapore's foreign minister joins PM Wong and DPM Gan in challenging proposed US tariffs",
         "body": "SINGAPORE: On Tuesday (Dec 1), Foreign Affairs Minister Vivian Balakrishnan became the thir"
-      },
-      {
-        "sources": [
-          {
-            "name": "The Independent SG",
-            "url": "https://theindependent.sg/she-has-her-phone-24-hours-with-her-sg-employer-asks-if-she-should-address-maid-s-work-habits"
-          }
-        ],
-        "title": "‘She has her phone 24 hours with her’: SG employer asks if she should address maid’s work habits",
-        "headline": "‘She has her phone 24 hours with her’: SG employer asks if she should address maid’s work habits",
-        "body": "SINGAPORE: An employer said she is finding it difficult to d eal with some of her domestic helper's habits but is unsure"
-      },
-      {
-        "sources": [
-          {
-            "name": "The Independent SG",
-            "url": "https://theindependent.sg/i-can-t-help-but-feel-less-and-less-confident-singaporean-jobseeker-demoralised-by-endless-job-hunt"
-          }
-        ],
-        "title": "‘I can't help but feel less and less confident’ — Singaporean jobseeker demoralised by endless job hunt",
-        "headline": "‘I can't help but feel less and less confident’ — Singaporean jobseeker demoralised by endless job hunt",
-        "body": "SINGAPORE: With no offer in sight, a jobseeker in his mid-20s says the endless hunt for full-ti"
-      },
-      {
-        "sources": [
-          {
-            "name": "The Independent SG",
-            "url": "https://theindependent.sg/i-plead-not-guilty-your-honour-to-all-the-three-charges-embattled-ex-philippine-president-faces-charges-of-murder-attempted-murder-at-international-criminal-court"
-          }
-        ],
-        "title": "'I plead not guilty, Your Honour, to all the three charges' — Embattled ex-Philippine President faces charges of murder, attempted murder at International Criminal Court",
-        "headline": "'I plead not guilty, Your Honour, to all the three charges' — Embattled ex-Philippine President faces charges of murder, attempted murder at International Criminal Court",
-        "body": "THE HAGUE: Nov 30 (Monday) was the first day of his trial fo r crimes against humanity at the International Criminal Cour"
-      },
-      {
-        "sources": [
-          {
-            "name": "The Independent SG",
-            "url": "https://theindependent.sg/commenters-cheer-as-prime-minister-lawrence-wong-says-singapore-won-t-take-new-tariffs-sitting-down"
-          }
-        ],
-        "title": "Commenters cheer as Prime Minister Lawrence Wong says Singapore won't take new tariffs sitting down",
-        "headline": "Commenters cheer as Prime Minister Lawrence Wong says Singapore won't take new tariffs sitting down",
-        "body": "SINGAPORE: In a video on Monday (Nov 30), Prime Minister Lawrence Wong addressed the new proposed tari"
       }
     ],
     "juicy_hk": [
+      {
+        "sources": [
+          {
+            "name": "庭刊",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRFdIUmJMUWFuT0ZUYTd4WDJBckNRbkNpOTdZeG9fZVZXWjZZdlYzOFV5RlR3dFhWbjN6aTBfcktPNGNXcVRscndEUzdYVmpNa2Y1bkFxd1pmSUN4WGlIY190MHhvSmhiQWFac0JiaGNZQUdJM01NYmJMblJ0WF9YdXQ0RHp5ZndTeXQxeDZZS0pqdTlfR3hUb2I0dFR6cklHX29VaktKSlE0TGw2TmoyUVE1MDI3RmVsUHoyV3hRMXRlQ3ZXMHllWWJUVnFPQQ?oc=5"
+          }
+        ],
+        "title": "2026.12.4（五）重點法庭案件速覽",
+        "headline": "2026.12.4（五）重點法庭案件速覽",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHZiTU9YRkV5TlN4V1pwUnJEd0FFQi0taGcyS1JfcEFOZXJmSG9sYncxRDRYOXlZS3JvWlVSdlhOZ00yU3JjYTRVQ1VCVlpYd0NBWGp2bFdLZGRmSEJZRk5uMHJnZjc4aE5tRWhZNldkVkpLd0VOcThlcjhqbFBHWndlbEdTMUk?oc=5"
+          }
+        ],
+        "title": "AASTOCKS 財經新聞- 熱門新聞",
+        "headline": "AASTOCKS 財經新聞- 熱門新聞",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFJvU1lqRDVtTHIxSWRQazZNSE1rSFBpMk1lOEtSQkJJb1JpcE9HTnpzZjJzYVNwdFRHaTRHajhZM09Hd2Z0WV8xYUJjTmstRlJzNmdENHFTRmtaRU1YREFlR3JlUG5ubUFUdlRrcHF1MkJJdjNsMlJTTVJGbEFCUy11OGxfQ3Z5LU1B?oc=5"
+          }
+        ],
+        "title": "網易(09999.HK)周三斥近100萬美元回購4.78萬股ADR美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "headline": "網易(09999.HK)周三斥近100萬美元回購4.78萬股ADR美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUowSzBEeURYVjQ0cW54UFVELUw3TkE4V05xRWdRVXNobkNvd0N6eXZYYURWNG5qVnd5bFF3eUlSQTk2YTF6UkNiSjJURXZXZkFyelhuTG1jYXlPcHg2aUJwbHVINnVHZ1I4WmpTMndUX19qMTN6REFLdE84ZnZ3QWc1TlRHTkpXUU5B?oc=5"
+          }
+        ],
+        "title": "大型科技企業警告加密風險後網絡安全股急升比特幣挫逾一成美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "headline": "大型科技企業警告加密風險後網絡安全股急升比特幣挫逾一成美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "Now 新聞",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6clNmTzZjdkNkNE1KaDhjUUxuaFFNdHdPY04zMUN1SGpzR0lST21kQkFvTHNPX3ptOVNOUWtndE56SFRBMEJnbzBGTnNvME5mbWZpU1l1NDdiMGNGVzNFSGN3?oc=5"
+          },
+          {
+            "name": "www.news.gov.hk",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVVNBN0o3eDlESk45QXdLS01DS1ItTTB2N2FOcHdzWmFKdmhkTU55eEhuazNwaEYyemxZM2hjQW5SMzc2SUMtbzM1TWZNMFRaTGc5WGtyc21fZFFnM0NHZ3RjOXJxWGFrQk1KOUtjdGZTeWMwSDJhYU40VWQ1UVlMSTFfZ1pYT3ZI?oc=5"
+          }
+        ],
+        "title": "國際刑警組織全體大會閉幕",
+        "headline": "國際刑警組織全體大會閉幕",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "香港電台新聞網",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GUE16OXJ6WTRKTnF2bWRMUFU4ZHRRVkNIRVJ6VmZzaWQ1RGxDNm5kdk5ybWxVVk9RZk1aZG14WlBXZkd2X1BFNkQyRzRsenZ4WDUwR1R2dkJGMi1BOHR1d0FJWHFROEhST3hMSVlEYw?oc=5"
+          },
+          {
+            "name": "香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sVXgwcXZXSG5fUHNrd190OVJpbEtnUDNLNWpaNVQ3RDZBNnJHdjRneGxXMHF2bFRKRDE5M0g1TWJNb0tReFc3cFJEUHVSY2RyYjNDYWhKV3FTQzlxcWZQNFppOHEwWFRVSUQ5YkVJdzNDRS1xZTlJ?oc=5"
+          }
+        ],
+        "title": "世界氣象組織：破紀錄的厄爾尼諾至少持續至明年3月",
+        "headline": "世界氣象組織：破紀錄的厄爾尼諾至少持續至明年3月",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBod1pzUXZXVGNTR1FrbTk0bUxsMWdsRGtGT3RXWVBNZXJwREphS2FNS0FFMGFZci1ORFU2cTZ5eTNYNmNjU1VzRjZwdjJFR3R3bzdYOXVuc0pKZzlpdnN5b3NEamdPUWV2NnU4MXhJMVROZTNCSG1N?oc=5"
+          }
+        ],
+        "title": "慶香港回歸祖國30周年魯青獎港澳賽區將揭幕- 香港",
+        "headline": "慶香港回歸祖國30周年魯青獎港澳賽區將揭幕- 香港",
+        "body": ""
+      },
       {
         "sources": [
           {
@@ -1268,103 +1367,10 @@
           {
             "name": "大公文匯網",
             "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JTE9VMHFhRDEyaVMwQ3JHSnJVTlpWZmNRVS00VlNiVlktajhnX19jTkc0Z0M2UHVzZUR0WjZCb1hPaWxwVFNsQXNCa25VUDZQdnFCZzRETWM2a3BBbHRwUFVGaHhjVU40YThVZWxjWi1GMkFK?oc=5"
-          },
-          {
-            "name": "Yahoo",
-            "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOLUh6cGRMT2U5cnkycERxdTIxTWF3aVc1SE1raWRKWVdFZElDLVpNVGxuS0ZnU2pkZ0VXTjl2VmVWVTdqR1BhcUFUVHpVbHhHd1BYVFg1bXg4SUNKVU8xek5DaUIxNjc4WERpM25NXzF1cVZRRWt3Q3NEVUtSekdJN1l2OTBJczRYZmdjT290SDZSRjdEcmxTaW1PU21HQ2gzYXdSTzY3em9UTmdjeVVzU2w3bzVHN1pxbzNmb2JPM1hrTjhBbC1qMW1PbXBDQnJESXBuZ3VEejdOVmY5X0xKdDdraHVFRHZCWEUzZHdMU1BGcVd1cHVrU3RCM1dxMkFXS21lVjRLZk5FZUZlUFpLRFhjX0JMZ0VsRHdXMGp5M3dtN2c4UWowcDg5SVY0LWM5bWVfZktHZEx1OTZyR2pZRTF1Nk9LdXhYUkF5UGUydEhoNXlySWJVQUxrTXNKTVcwNllsM296NmlqNW9OM0N4RlVFU0NyVmRhMkxrVk04YU1Odw?oc=5"
           }
         ],
         "title": "體育爭議解決峰會昨在港舉行 逾200名國際專家參與 亞洲體育律師協會落戶 助港建設爭議解決中心",
         "headline": "體育爭議解決峰會昨在港舉行 逾200名國際專家參與 亞洲體育律師協會落戶 助港建設爭議解決中心",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880073-20261202.htm"
-          },
-          {
-            "name": "香港電台新聞網",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oSUZnWlBoYWlSc3piRUVoLWZBakt1TmRKZHNnMXF1QXlkTE8yUGxVekw5cEUtd2ZwRThTcTh2RzAzVDduOGRIMnJrUXFQV2R6WUc1azdsOHhqMUF2TUd5SFhSZnFTT1FZTzlTNzU3NA?oc=5"
-          }
-        ],
-        "title": "【重溫】2026年12月2日新聞天地",
-        "headline": "【重溫】2026年12月2日新聞天地",
-        "body": "詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。"
-      },
-      {
-        "sources": [
-          {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQjNPOHJXQ2JZdlJqRVByQmtxVlBZdGFtSzZiUkVnWV9TM1ctWEN3WEJiRDZjZVIzWHBfdXI4ZWJDaGR4VTBBM295TkRkVVN0WnlidURzYkk1YlBtMEt5cHVHWjNaaWxWSmlHb2F1cE03bGJfaHZGaTVVc1pRYkRlQ01mZTRmbU9HdFJnbg?oc=5"
-          }
-        ],
-        "title": "AASTOCKS 財經新聞 - 新華保險 (01336.HK) / 所有",
-        "headline": "AASTOCKS 財經新聞 - 新華保險 (01336.HK) / 所有",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880097-20261202.htm"
-          },
-          {
-            "name": "信報網站",
-            "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQY05MaDVTZ2p1LU1rM3lfTHBVbGNKT2hBREUtQ1hldDh0T1FaR2VaUnFnbzN3ZUs0VVRDU2hObzZ4V0VUNGFZNXRpMER4R2VMaHpaQ1A0THo1NHhUd2ptUHUyVjljdFpwQW1oczVONE92Y2RHVTBCbHFtVEV5cEFMVWZrWEszalRCZ25sNVlPMDR2aFlzS1JkT0gxRjJxYkdUdi0yMVVwblZnV2NfZ09tOW82am5Qd2hVNlU1cXd0eXpudzdVTjRUYTlQYjlHZHhMdlpkMmo4SmwwSDhiUzFxN1pZTVNZM1ZjQUhfeEphOEt5ellIVkVqTTRESzNHMDdBS0dQX0otb0NrRGk1cm91aEp6THE3UVZRWGdubmwzMzhlZXJEVE5OYjFhS3o?oc=5"
-          }
-        ],
-        "title": "陳茂波稱香港與泰國在金融、貿易、創科及人才四方面可加強合作",
-        "headline": "陳茂波稱香港與泰國在金融、貿易、創科及人才四方面可加強合作",
-        "body": "財政司司長陳茂波表示，香港與泰國關係日益緊密，去年兩地貨物貿易增長近9%， 總額逾1720億港元；認為雙方可於金融、貿易、創新科技及人才四方面加強合作，包括協助泰國企業集資、加強金融科技合作等。"
-      },
-      {
-        "sources": [
-          {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeDhnWFJNRDM0ZzNtblg5clNudFBkMDhMVG5HbXpsbmZFdHJnZXdoODA2SWhtbFBGYk9VMzBxSjYwODhwMGhJbkNvTGlHZWpTT21GUUQ0bXJQeFVudWphblZzeXRaQ2RsR3lUa2ZvcjFNWkNvV083TXJvVVJ5OWR6cWdR?oc=5"
-          }
-        ],
-        "title": "美國當週EIA數據最值一覽",
-        "headline": "美國當週EIA數據最值一覽",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbnNHaFdPRndLNjk2RDIzdWM4Z1hxWWJ5LWtaUVFiV1RxQzdHU1JMbEZkSGJlTzF5eFJsaklfcXR2Yk13dTJoNktmMkppUzlpVnN2eHJIRXhyRXVfaHNtU0loNUlMdWpST2RMRXU0aE0zbFhtZWdta1pnU05udFQ5cE0xX3FrS1ZYRXpWaWNJSUltNVl1U2FPUTRB?oc=5"
-          }
-        ],
-        "title": "《新西蘭數據》2026年第3季新西蘭:PPI:產出:環比跌至0.8%外匯報價Forex - 外匯新聞內容News Content",
-        "headline": "《新西蘭數據》2026年第3季新西蘭:PPI:產出:環比跌至0.8%外匯報價Forex - 外匯新聞內容News Content",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "Now 新聞",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42MDZsQ1o5a1dzWE9kTlVwaVhHUVNlZHUzclFrLV84MjNBX2VMSVJMOXg2YllGczRoSmtKVGdRNVhBSFpCako1bkthV3VvUTVrVE9QakJ3YlhFczRVTk5XUjlYT211aUpVQkwzTw?oc=5"
-          }
-        ],
-        "title": "金正恩抵達北京展開首次對華國事訪問",
-        "headline": "金正恩抵達北京展開首次對華國事訪問",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "Now 新聞",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZT0ZqZWx6Z2RRRm92ZW5ram9XOWdzc05vZFF1dEt6dEJ6SHNGdW1pWGpOMlR5REZ3VE80WjNiV1htQ1d1aEs1dFRPcnlkcEJMWVpERkwzbXJrUnN6YVc4RWxxWVpZa1ZrYlJpWldCdw?oc=5"
-          },
-          {
-            "name": "香港電台新聞網",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02aU92Rm42THRJd2x3VS1jRjg1ZHNCN0FWaGRxbXRqeWdWZG5EbVY1aE1HcmpENnAzWFFmNVVNMEVoZ1ltTWlVT1gtdzZFb3NuWWFPVHVoVTdwZmRzaDdRWExuUHpPMlp4SkR2dlRWRQ?oc=5"
-          }
-        ],
-        "title": "英超 高雲地利 2:0 葉士域治(吳紀恩報道)",
-        "headline": "英超 高雲地利 2:0 葉士域治(吳紀恩報道)",
         "body": ""
       }
     ],
@@ -1373,101 +1379,101 @@
         "sources": [
           {
             "name": "Mothership",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PSURiY1hVRTRqNERnWnFLTmVRbDlUVEUwQ2cwak04bXgyVDlTS2N1ZDF2VVprMXpoS1FGYTRaOHBUVElUX3VkTE5sMEE0LVNJRmdRa3B3STVsdkRlT1VnUkRycGc?oc=5"
-          },
-          {
-            "name": "AsiaOne",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tX21VbVh6Y2x5S3cxLW1xa3FLV3U5bjd3SGhia1NzMXFaYjY4YTMyZVZGcndwZ3Q3cVVySS0yem1vOFdzUXA0cFEzczF2UVJ1RzljOU5qcy1xR2NVRm9zTGNpbHBMN29pUll5TkQ2N3YySXl6RjVB?oc=5"
-          }
-        ],
-        "title": "Man, 46, found dead at Yishun open-air carpark",
-        "headline": "Man, 46, found dead at Yishun open-air carpark",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "ASEAN Main Portal",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWFFMS00tZ2ZPNVYwSzR1VVNVbXhoOGtLanpDRm1oZ25acTN0U29DUFpqb0VCM09FMTBfRDNESDNzbHFSa3RkQ1U3MlUzV0pEaVIyY0VYLTAtYlBLV3hMaDVCSTVTTFpVYlllYm5RR3czdHV6T0RrTFcwYTJac1dsNVV4Vi0zOXBWcktUdlNwUkM5d28tWlNqcmg1MU1ROTBHTmF1VHJlb1JYTWtwR0txbWV5d0VqdXg3M3pTVElHeWs3d0FuZ09V?oc=5"
-          }
-        ],
-        "title": "Secretary-General of ASEAN Meets with Minister for Social and Family Development of the Republic of Singapore",
-        "headline": "Secretary-General of ASEAN Meets with Minister for Social and Family Development of the Republic of Singapore",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "Asia News Network",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRU5mMldiQVcxTU5hQUx0QXlSd3R6RDFNcDhwWm52S0p3eUZuVWJyRzloUFV6WXk3Y0NrSGVqdktEVE5kNElvZnJtdjhaYXR0bFpOMWhGVkUtN1JfZzYtQV9SaTE2MGk1VUtZYnNULVpaajhMeGdnSy1TUXZHTkZ5WlpUcW5qYUhhV0JsYTdBdWJBdWtsSjVacHM3MEFtdzR5bW5TZE9NNDBzV1o2aUJXbGlRdWpOaWZ0dFBKd0tlZw?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ea0NtcWI5OGNTdUZsRWpoc2V0dFRhdGVhcWx2a2VoUUc5RlV0Yzl4NENWOENBaXFFbTRYVzJ2bXVUNG1tRGkyTHA0T2ZyWXZ3bzkwYnY3RFFzdFIxZHVYNVBFVjNsRDh0YWQyd1dLM01sVTRJSWtrM2R5NXI?oc=5"
           },
           {
             "name": "The Straits Times",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTldNX0kwajM2TUFJRlV2OEdBZC1pLU1rVC1VYWZtbVJ0ZW9OZlZVQW9mdFB2SFdJOWlOYmxJOVVHSzBTSHVpdm9PVFpHSjdnRXhFSHZJUkR5MnJrV1VyaGtDRDBOT1ExSzVMX3RleEZtNVh2YVhjRDJ1Nng4NVZjWmZpU0xVblVra3RObHd5c3Y1X0ZXNGUyZHZ3T2xjU2ExVzNBbHRpMEUtQktockRHZDgya1JTRktUREVZLW1zdW81VERCUktxeHlR?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU1VhWUZGZVQ4WVFaOW0wMl9BZ3VXR3ZCa2pvcWVOMEhfZU82VmxOSVhNMUpvN0wybWllSk5DMlJ6amhuMWJfQjgyczRnZXVmdjZiRnJUNVRSS1VLRXM1ZUd0MlVJQ2phRzAzelF5NjJJYzRxZFo0ZDZ0TUc0U0NRQnA1elo1ZldKZ19LQkZSVC1MYkhtTTQ5WDNDTmxQV3hLcldXajhDeHViQS1YV0QwZlFpTlkxbGZRQ19tMWl4VmxINk1yQkVOMVk3WFNCTnhkeUJ4dTRRdw?oc=5"
           }
         ],
-        "title": "Deeper integration will give ASEAN more leverage with the superpowers: Singapore foreign minister",
-        "headline": "Deeper integration will give ASEAN more leverage with the superpowers: Singapore foreign minister",
+        "title": "S'porean man, 38, jailed over 6 months for helping Lim Tean escape to JB",
+        "headline": "S'porean man, 38, jailed over 6 months for helping Lim Tean escape to JB",
         "body": ""
       },
       {
         "sources": [
           {
-            "name": "The Straits Times",
-            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaWNNQnF2eUpKZGlsNFNHLUMzV01yd3E1NVhlZ0FmLXp0UUkwTExqX1ZaMVJ2RHY2b1J0VlBxdUhHRkxIQVR4VlVzMVRTQzBiTFI0bHh2Z2NERktpaHZqd0c4TkhEdS01S2ZfVURUZk5uNTNVRWNRTnhyNkJlVWhaa1QzcDFOMlV6clEwUmowRjhjOS1iLV8yeGlDdS10ZkdpdTloQmh2ajU1YlhVZU4yQ1Q5MDVvQ2Z4ekw4eEFPbjdBa1ZENHdwazJPSGlfcy1vMjZSZXNCeWFKeDJHZjZv?oc=5"
+            "name": "The Business Times",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc3JjV3JYOVFOeW5zTEFyU1d0cTVoY2Vqd1NyLWVwREVzdU15bzhCNXNScW03dUpKM2VSSnRYWWtUTVFCM1JhTzhCb2k5Q1RpTF9QdkNoY0FndEVyTnlfT3lzM3dqSnJSU0ZHVFZEMV9MMkJjMjBHS0xmUXFNU1Jmd0VsbFd1MTFfZEdrNk9uejAyM25rcy13V3F0Yk8tVllaZGFHT0k0LVJUQTk1eVdzbmI4TjJicks3WjM1X0tDYjVscno3Ymc?oc=5"
           },
           {
             "name": "CNA",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUdYXzZKNUtiekM2Q0VqVjRDdlQ3d25wek1ScWxMZjdBMTZRcnd5TkVxOXpGRXZZRzFSNExOdzE2TF8wMWlQaU9IM3BxOEtyY09BYnhGbUZjc1FSakFONE1BeU12MzhaaGItUlBkaGxzR2JlM0dPNDZ6TkZrdlFrSFI2ai1tSTBZUHhNdE84MGZhTHRGbHAxVVV2bkJQb0JKSm1PT01MT25wWUkwcVl5WThCQW95NFpiU3FKdk1Bcw?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQVB0SXRMc2gySm53V0dpZEZZdlNqY3AxZkZ2T3MzcnhOcWpmS212TGEtdGxDNkpTcGdIWkU2VTZnV3RYbnJaZlFtd1RwdmJFSUFrei1kZllqdFljdG9SS3FjX28tTGJycjlOMUdXQUllQlo0dFlJbGFTdFR6MDNkT2lPYk5rTm5jYTE4Y2JFS2VmUGJYeGc2LUs0UXNzN2hhZXhpUTFSZm80WVU?oc=5"
           }
         ],
-        "title": "S’pore will negotiate with US on tariffs in good faith, will not surrender national interests: Vivian",
-        "headline": "S’pore will negotiate with US on tariffs in good faith, will not surrender national interests: Vivian",
+        "title": "Singapore-Vietnam cooperation on industrial parks a ‘win-win partnership’: PM Wong",
+        "headline": "Singapore-Vietnam cooperation on industrial parks a ‘win-win partnership’: PM Wong",
         "body": ""
       },
       {
         "sources": [
           {
-            "name": "AsiaOne",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qZGZGN0o5a3BhdmZHS3FwaUg5NzFWbV9ON2J4RklrNVE0RThZNllEZndkZlhPSU0wY1RxaDBXdzBxS3F4cF9WZHVVRkRVVlFaUkR5WjlicmNmc01nakc0ZDZEMlRkZjdFbzBNU1NGb3JpYnI3?oc=5"
+            "name": "联合早报",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTlZfNzFUNkJRaGlGeG4yak52d2huY3RIcWpQWEpDMzBpTVhHZzJ0SWZ1Uzh6LXQtaFpDRERJWGJLbUszZThTemh2T2RzYzdEd2x3eTNxZFlGdmg5N1FwTVY0ZFlKXzVFNlZlbktoVlM0Y2NZS0MyR2hqTm5wam9zM3RfNkRSS1NTYVpKd3JjMC1RSXdLWTNfU0xQMWYtLXNpSWJwU3BkVl9SMFBEN2NlZVdjUGJucmxWdUlFNmp2c0xVdms?oc=5"
+          },
+          {
+            "name": "The Straits Times",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQejd2NWtwS2s5R3BqRmN4MHJyWGxRMmpGajczS0IwLUYwdWFSQlByMHNLMEJnR0h6SHBrR1N1d2hIeFNadDZoOG10VVpyMy1xcG41bENvVDhPVVdPd082aGR4Vk1BZS01ckpGZFBxc0VzbzV6cGliUjhtdmJwdGFSdWNRNEZ5aHRfb1poWl9KcW5SWXFOdGEtNjhhdmVwMUJCTW44TlhyMDlxWE9sZEJQekN4SQ?oc=5"
           }
         ],
-        "title": "Fire breaks out in Tampines HDB flat: 80 evacuated, 5 taken to hospital, Singapore News",
-        "headline": "Fire breaks out in Tampines HDB flat: 80 evacuated, 5 taken to hospital, Singapore News",
+        "title": "Five taken to hospital, about 80 evacuated after early-morning fire in Tampines HDB flat",
+        "headline": "Five taken to hospital, about 80 evacuated after early-morning fire in Tampines HDB flat",
         "body": ""
       },
       {
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/raising-a-child-in-sg-is-a-considerable-financial-commitment-singaporean-man-losing-sleep-over-having-children-worries-he-and-wife-cannot-afford-to-raise-a-family"
+            "url": "https://theindependent.sg/when-truth-becomes-a-risk-matiur-rahman-chowdhury-s-warning-and-bangladesh-s-media-freedom-crisis"
           }
         ],
-        "title": "‘Raising a child in SG is a considerable financial commitment’ — Singaporean man losing sleep over having children, worries he and wife cannot afford to raise a family",
-        "headline": "‘Raising a child in SG is a considerable financial commitment’ — Singaporean man losing sleep over having children, worries he and wife cannot afford to raise a family",
-        "body": "SINGAPORE: A Singaporean man shared on social media that he has been struggling to sleep after his wife started raising"
+        "title": "When truth becomes a risk: Matiur Rahman Chowdhury’s warning and Bangladesh’s media freedom crisis",
+        "headline": "When truth becomes a risk: Matiur Rahman Chowdhury’s warning and Bangladesh’s media freedom crisis",
+        "body": "BANGLADESH: Self-censorship, phone calls interfering with the publication of news,"
       },
       {
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/20-y-o-singaporean-earning-just-s-1k-month-wants-to-move-out-after-years-of-feeling-trapped-by-controlling-parents"
+            "url": "https://theindependent.sg/only-18-of-singapore-degree-holders-strongly-agree-education-prepared-them-for-work-report"
           }
         ],
-        "title": "20 y/o Singaporean earning just S$1K/month wants to move out after years of feeling trapped by controlling parents",
-        "headline": "20 y/o Singaporean earning just S$1K/month wants to move out after years of feeling trapped by controlling parents",
-        "body": "SINGAPORE: With her mental health taking a hit every day, she continues living with her controlling parents."
+        "title": "Only 18% of Singapore degree holders strongly agree education prepared them for work: report",
+        "headline": "Only 18% of Singapore degree holders strongly agree education prepared them for work: report",
+        "body": "SINGAPORE: Only 18% of Singapore degree holders strongly agr ee that their education prepared them for work,"
       },
       {
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/is-it-because-i-am-chinese-woman-asks-why-she-was-forced-to-downgrade-from-first-class-to-economy"
+            "url": "https://theindependent.sg/immense-benefits-us-ambassador-to-singapore-named-among-7-donors-who-raised-us-57-million-for-donald-trump-s-presidential-library-foundation"
           }
         ],
-        "title": "'Is it because I am Chinese?': Woman asks why she was forced to downgrade from first class to economy",
-        "headline": "'Is it because I am Chinese?': Woman asks why she was forced to downgrade from first class to economy",
-        "body": "A woman took to Instagram to air her complaint against an ai rline in the United States after she had been told she neede"
+        "title": "‘Immense benefits’ — US Ambassador to Singapore named among 7 donors who raised US$57 million for Donald Trump’s presidential library foundation",
+        "headline": "‘Immense benefits’ — US Ambassador to Singapore named among 7 donors who raised US$57 million for Donald Trump’s presidential library foundation",
+        "body": "SINGAPORE: Anjani Sinha, the United States Ambassador to Singapore,"
+      },
+      {
+        "sources": [
+          {
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/netizens-question-nvidia-executive-s-reported-leave-following-alleged-affair-with-ceo-jensen-huang"
+          }
+        ],
+        "title": "Netizens question Nvidia executive’s reported leave following alleged affair with CEO Jensen Huang",
+        "headline": "Netizens question Nvidia executive’s reported leave following alleged affair with CEO Jensen Huang",
+        "body": "USA: An Nvidia executive who allegedly had an affair with CE O Jensen Huang has reportedly been placed on leave."
+      },
+      {
+        "sources": [
+          {
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/indonesia-wants-s-0-35-per-kwh-for-electricity-exports-to-singapore-ex-nmp-warns-of-dangerous-anti-singapore-sentiment"
+          }
+        ],
+        "title": "Indonesia wants S$0.35 per kWh for electricity exports to Singapore; ex-NMP warns of dangerous anti-Singapore sentiment",
+        "headline": "Indonesia wants S$0.35 per kWh for electricity exports to Singapore; ex-NMP warns of dangerous anti-Singapore sentiment",
+        "body": "SINGAPORE: After Indonesia’s Energy Minister Bahlil Lahadali a proposed a price of S$0.35 per kWh (US$0.27) for Singapore"
       }
     ]
   },
