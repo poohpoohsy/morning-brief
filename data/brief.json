@@ -1,7 +1,7 @@
 {
-  "report_date": "Tuesday, 8 December 2026",
-  "generated_at": "08 Dec 2026 05:42 HKT",
-  "generated_iso": "2026-12-08T05:42:24.573719+08:00",
+  "report_date": "Wednesday, 9 December 2026",
+  "generated_at": "09 Dec 2026 05:45 HKT",
+  "generated_iso": "2026-12-09T05:45:33.951788+08:00",
   "build": {
     "method": "gemini:gemini-3.6-flash",
     "log": [
@@ -10,41 +10,43 @@
       "[work] 明報 國際: HTTP 403 Forbidden",
       "[work] 明報 即時經濟: HTTP 403 Forbidden",
       "[work] Fintech News HK: HTTP 403 Forbidden",
-      "[work] 200 items after filtering",
+      "[work] 銀行新聞 GN3: fetched but no entries parsed",
+      "[work] 205 items after filtering",
       "[smalltalk_hk] 明報 經濟: HTTP 403 Forbidden",
       "[smalltalk_hk] 明報 國際: HTTP 403 Forbidden",
-      "[smalltalk_hk] 25 items after filtering",
+      "[smalltalk_hk] 47 items after filtering",
       "[smalltalk_sg] Workers' Party: HTTP 404 Not Found",
-      "[smalltalk_sg] 42 items after filtering",
+      "[smalltalk_sg] 28 items after filtering",
       "[personal_hk] 明報 港聞: HTTP 403 Forbidden",
       "[personal_hk] 明報 娛樂: HTTP 403 Forbidden",
       "[personal_hk] 明報 副刊: HTTP 403 Forbidden",
       "[personal_hk] 明報 即時港聞: HTTP 403 Forbidden",
-      "[personal_hk] 211 items after filtering",
+      "[personal_hk] 204 items after filtering",
       "[personal_sg] Workers' Party: HTTP 404 Not Found",
-      "[personal_sg] 42 items after filtering",
+      "[personal_sg] 28 items after filtering",
       "[juicy_hk] 明報 港聞: HTTP 403 Forbidden",
       "[juicy_hk] 明報 娛樂: HTTP 403 Forbidden",
       "[juicy_hk] 明報 副刊: HTTP 403 Forbidden",
       "[juicy_hk] 明報 即時港聞: HTTP 403 Forbidden",
-      "[juicy_hk] 505 items after filtering",
-      "[juicy_sg] Mothership GN: HTTP 429 Too Many Requests",
-      "[juicy_sg] 174 items after filtering",
-      "Trimmed 6 clusters to fit the 60,000 character budget",
-      "HKMA liquidity: 100 sessions through 2026-12-07",
+      "[juicy_hk] 511 items after filtering",
+      "[juicy_sg] 228 items after filtering",
+      "HKMA liquidity: 100 sessions through 2026-12-08",
       "HIBOR fixing looked old (2026-11-30); trying another query",
       "HIBOR fixing looked old (2026-11-30); trying another query",
-      "USD/HKD: HKMA series ends 2026-11-30; using the ECB reference rate through 2026-12-07",
-      "HKMA history: backfilled 1 sessions, 116 stored, latest 2026-12-07",
-      "Candidates sent: work=11, smalltalk_hk=11, smalltalk_sg=11, personal_hk=11, personal_sg=11, juicy_hk=11, juicy_sg=12",
-      "Prompt size: 65,056 characters",
-      "Models available (v1beta): gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, gemini-3.1-flash-tts-preview",
+      "USD/HKD: HKMA series ends 2026-11-30; using the ECB reference rate through 2026-12-08",
+      "HKMA history: backfilled 1 sessions, 117 stored, latest 2026-12-08",
+      "Candidates sent: work=12, smalltalk_hk=12, smalltalk_sg=12, personal_hk=12, personal_sg=12, juicy_hk=12, juicy_sg=12",
+      "Prompt size: 65,222 characters",
+      "Models available (v1beta): gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5",
       "Model gemini-3.8-flash failed: The read operation timed out",
       "Model gemini-3.7-flash failed: The read operation timed out",
       "Model used: gemini-3.6-flash",
+      "[smalltalk_hk] model returned 3, topped up by 2 to 5",
       "[smalltalk_sg] model returned 4, topped up by 1 to 5",
-      "[personal_sg] model returned 4, topped up by 1 to 5",
-      "[juicy_hk] model returned 2, topped up by 3 to 5",
+      "[personal_hk] model returned 3, topped up by 2 to 5",
+      "[personal_sg] model returned 2, topped up by 3 to 5",
+      "[juicy_hk] model returned 4, topped up by 1 to 5",
+      "[juicy_sg] model returned 3, topped up by 2 to 5",
       "Talking points: from the model",
       "4 of 13 banks were not readable — shown as not checked, no number"
     ]
@@ -55,54 +57,55 @@
     "lines": [
       {
         "k": "跑步天氣",
-        "v": "今日 25–27°C（現時 25°C） · 降雨機會中 · 大致多雲，有幾陣驟雨，初時部分地區驟雨較多。沿岸有霧"
+        "v": "今日 20–26°C（現時 25°C） · 降雨機會高 · 多雲，間中有驟雨及幾陣雷暴，雨勢有時頗大。能見度較低。稍後顯著較涼"
+      },
+      {
+        "k": "警告",
+        "v": "雷暴警告"
       },
       {
         "k": "",
-        "v": "空氣質素 一般及路邊 2（低）；預測 今日上午、今日下午 低"
+        "v": "空氣質素 一般 2–3（低）／路邊 2（低）；預測 今日上午、今日下午 低"
       },
       {
         "k": "提示",
-        "v": "天氣大致適合戶外跑。"
+        "v": "有惡劣天氣警告，建議改期或改為室內訓練。"
       },
       {
         "k": "今個週末",
-        "v": "12月12日（六）18–22°C，大致多雲，有一兩陣雨；12月13日（日）19–23°C，大致多雲，有幾陣雨"
+        "v": "12月12日（六）18–22°C，大致多雲，有幾陣雨；12月13日（日）20–24°C，大致多雲，有一兩陣雨"
       }
     ],
-    "tmin": 25,
-    "tmax": 27,
+    "tmin": 20,
+    "tmax": 26,
     "current_temp": 25,
-    "rain_chance": "中",
-    "today_text": "大致多雲，有幾陣驟雨，初時部分地區驟雨較多。沿岸有霧",
-    "warnings": [],
+    "rain_chance": "高",
+    "today_text": "多雲，間中有驟雨及幾陣雷暴，雨勢有時頗大。能見度較低。稍後顯著較涼",
+    "warnings": [
+      "雷暴警告"
+    ],
     "uv": null,
     "uv_desc": null,
-    "aqhi": "一般及路邊 2（低）；預測 今日上午、今日下午 低",
-    "tip": "天氣大致適合戶外跑。",
+    "aqhi": "一般 2–3（低）／路邊 2（低）；預測 今日上午、今日下午 低",
+    "tip": "有惡劣天氣警告，建議改期或改為室內訓練。",
     "weekend_label": "今個週末",
-    "weekend": "12月12日（六）18–22°C，大致多雲，有一兩陣雨；12月13日（日）19–23°C，大致多雲，有幾陣雨",
-    "desc": "大致多雲，有幾陣驟雨，初時部分地區驟雨較多。沿岸有霧",
+    "weekend": "12月12日（六）18–22°C，大致多雲，有幾陣雨；12月13日（日）20–24°C，大致多雲，有一兩陣雨",
+    "desc": "多雲，間中有驟雨及幾陣雷暴，雨勢有時頗大。能見度較低。稍後顯著較涼",
     "hmin": 80,
     "hmax": 95
   },
   "hkma": {
     "available": true,
     "stale": false,
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "balance_hkdm": 54036.0,
     "change": 0.0,
-    "flat_sessions": 4,
-    "hibor_1m": 3.5431,
-    "hibor_on": 2.66,
+    "flat_sessions": 5,
+    "hibor_1m": 3.56595,
+    "hibor_on": 2.75,
     "base_rate": 4.25
   },
   "hkma_bars": [
-    {
-      "year": "10-16",
-      "value": 54103.0,
-      "date": "2026-10-16"
-    },
     {
       "year": "10-20",
       "value": 54152.0,
@@ -277,22 +280,27 @@
       "year": "12-07",
       "value": 54036.0,
       "date": "2026-12-07"
+    },
+    {
+      "year": "12-08",
+      "value": 54036.0,
+      "date": "2026-12-08"
     }
   ],
   "treasury": {
     "balance": {
       "available": true,
       "stale": false,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "value_hkdm": 54036.0,
       "change_hkdm": 0.0,
-      "flat_sessions": 4,
+      "flat_sessions": 5,
       "base_rate": 4.25,
       "base_rate_change_bp": 0.0,
       "components": [],
       "source": "HKMA daily figures of interbank liquidity",
-      "history_through": "2026-12-07",
-      "window_change_hkdm": -67.0
+      "history_through": "2026-12-08",
+      "window_change_hkdm": -116.0
     },
     "hibor": {
       "available": true,
@@ -304,9 +312,9 @@
         {
           "code": "ON",
           "label": "Overnight",
-          "rate": 2.66,
-          "change_bp": -11.0,
-          "as_of": "2026-12-07"
+          "rate": 2.75,
+          "change_bp": 9.0,
+          "as_of": "2026-12-08"
         },
         {
           "code": "1W",
@@ -318,9 +326,9 @@
         {
           "code": "1M",
           "label": "1-month",
-          "rate": 3.5431,
-          "change_bp": 1.3,
-          "as_of": "2026-12-07"
+          "rate": 3.56595,
+          "change_bp": 2.3,
+          "as_of": "2026-12-08"
         },
         {
           "code": "3M",
@@ -346,21 +354,21 @@
       ],
       "source": "HKMA, HKAB HIBOR fixing",
       "mixed_dates": true,
-      "daily_as_of": "2026-12-07",
+      "daily_as_of": "2026-12-08",
       "curve_as_of": "2026-11-30"
     },
     "fx": {
       "available": true,
       "stale": false,
-      "as_of": "2026-12-07",
-      "prev_date": "2026-12-04",
-      "spot": 7.834,
-      "change_pips": 2,
+      "as_of": "2026-12-08",
+      "prev_date": "2026-12-07",
+      "spot": 7.8314,
+      "change_pips": -26,
       "strong": 7.75,
       "weak": 7.85,
-      "pct_through_band": 83.99999999999993,
-      "pips_to_weak": 160,
-      "pips_to_strong": 840,
+      "pct_through_band": 81.40000000000065,
+      "pips_to_weak": 186,
+      "pips_to_strong": 814,
       "market_activities": [],
       "fx_forecast": [],
       "sessions_checked": 10,
@@ -370,12 +378,12 @@
       "available": true,
       "stale": false,
       "label": "1M HIBOR − 30-day average SOFR",
-      "hibor_1m": 3.5431,
-      "hibor_as_of": "2026-12-07",
-      "usd_rate": 3.93468,
+      "hibor_1m": 3.56595,
+      "hibor_as_of": "2026-12-08",
+      "usd_rate": 3.93536,
       "usd_label": "30-day average SOFR",
-      "usd_as_of": "2026-12-07",
-      "spread_bp": -39.2,
+      "usd_as_of": "2026-12-08",
+      "spread_bp": -36.9,
       "note": "US leg is the New York Fed 30-day compounded SOFR average, not CME Term SOFR.",
       "source": "HKMA; Federal Reserve Bank of New York"
     }
@@ -389,84 +397,15 @@
         "blurb": "Strategy, regulation, competition, virtual banks, HKMA and SFC, stablecoins and digital assets.",
         "items": [
           {
-            "point": "SFC directed the suspension of Shanghai Huige share trading over alleged IPO market manipulation and secret fund recycling.",
-            "so_what": "Regulators are cracking down on market manipulation and deceptive disclosures, reinforcing the need for stringent client onboarding and transaction monitoring.",
+            "point": "金管局要求渣打汲取網上及流動理財服務暫停經驗防止未來再發生。",
+            "so_what": "監管機構對銀行系統故障的復原力及防範要求更加嚴格，虛擬銀行需加強系統穩定性與應變機制。",
             "sources": [
               {
                 "name": "RTHK 財經",
-                "url": "https://news.rthk.hk/rthk/ch/component/k2/1880622-20261207.htm"
+                "url": "https://news.rthk.hk/rthk/ch/component/k2/1880792-20261208.htm"
               }
             ],
-            "title": "證監會指示上海匯舸暫停買賣 高度關注公司IPO或涉及人為操縱"
-          },
-          {
-            "point": "The SFC welcomed the dual-listing of the first four Hong Kong ETFs on the Malaysian stock exchange.",
-            "so_what": "Cross-border regulatory corridors create avenues to offer wealth products to Southeast Asian investors directly via digital channels.",
-            "sources": [
-              {
-                "name": "RTHK 財經",
-                "url": "https://news.rthk.hk/rthk/ch/component/k2/1880628-20261207.htm"
-              }
-            ],
-            "title": "證監會歡迎首批4隻香港ETF在馬來西亞互掛上市"
-          }
-        ]
-      },
-      {
-        "id": "business",
-        "label": "Business heads",
-        "blurb": "Product, customer and market moves by competitors.",
-        "items": [
-          {
-            "point": "Bank of Singapore expanded hiring to capture growing wealth generated by Taiwan's technology sector.",
-            "so_what": "Regional wealth managers are aggressively chasing tech wealth, highlighting the importance of scaling our digital wealth solutions for high-net-worth clients.",
-            "sources": [
-              {
-                "name": "Hubbis",
-                "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM0g0UHJFMEdySWJteXJVdzMtVkZWWEJGVTF4S2UyT2ZvRk9ER0diNDZVVnJqbTBFSXVsRnpXRDdXZ1JHSEJXcGpqakFjTjltMGRNOElpMlo1WVNUNXRxbEVpX1BfT1Vwd1puR1BUcEhTcDNqczU1a1VEaG9aWnU4QWgtR0hnSk5hM1VCUGJ5bVA?oc=5"
-              }
-            ],
-            "title": "Bank of Singapore Steps Up Hiring to Serve Taiwanese Wealth"
-          },
-          {
-            "point": "Standard Chartered experienced digital banking disruptions, prompting HKMA and MAS monitoring.",
-            "so_what": "System outages at legacy incumbents present an opportunity for virtual banks to emphasize superior digital reliability and acquire dissatisfied users.",
-            "sources": [
-              {
-                "name": "信報網站",
-                "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOVTdXZklGcWlhVnFQNzY4R1doS2JEa2NXdXRaeDlQLVN1VTFoZlRUQ2xBeGFQNmxiM3RkWUJSN2dLWXEwRWVOS05TUWhVa3A3OFpZbW5PYnR5SDVNMUxFaEpycjVvTzJVY0ZNaVh5Q0w4UkpjZnhENEVxSmVYZDVHcjk3TmZIbzZjQnR1dEl1UjRBOXJ3bGlOX25CWjRSdE5PNDdXUHZqNzhTQ1dmbXg2RFpYMWV0cDJUeWtCRjNYUXY2Z1NrcWlzQ25WWEVWZ3VRWm1iMVpSMFZNc0htN1ZUYk9Gel96dzFWb2F5ZHV6bGs4ZHowVmxiVVBycld5LWZobnZyb2wzNzhRWm8zNXdSNnJhRWY4REJKcjQ2OThWdVdBSHFIZ2ROVUFMUFU0aXhna0ZzNGxqWFA4akl0b2tNaVJtdWx2aXFYMGFmMkJ1NG5oVG5kTERNcTdUcDQ?oc=5"
-              }
-            ],
-            "title": "渣打暫停網上銀行服務丨金管局:與銀行密切跟進"
-          }
-        ]
-      },
-      {
-        "id": "treasury",
-        "label": "Treasury and deposits",
-        "blurb": "Rate moves, liquidity, deposit competition and promo trends.",
-        "items": [
-          {
-            "point": "HKMA launched a 7-day offshore RMB liquidity facility worth RMB 10 billion starting December 23 via weekly tenders.",
-            "so_what": "Treasury can leverage this regular weekly HKMA window to lower RMB funding costs and optimize offshore RMB liquidity management.",
-            "sources": [
-              {
-                "name": "RTHK 財經",
-                "url": "https://news.rthk.hk/rthk/ch/component/k2/1880613-20261207.htm"
-              }
-            ],
-            "title": "金管局推出7天離岸人民幣流動資金投標安排"
-          },
-          {
-            "point": "US Federal Reserve policymakers are expected to resume interest rate hikes due to high inflation.",
-            "so_what": "Potential US rate hikes will pressure local interbank rates upward, requiring adjustments to deposit yield strategies to defend net interest margins.",
-            "sources": [
-              {
-                "name": "RTHK finance",
-                "url": "https://news.rthk.hk/rthk/en/component/k2/1880467-20261206.htm"
-              }
-            ],
-            "title": "Fed expected to raise rates this week"
+            "title": "金管局要求渣打汲取網上及流動理財服務暫停經驗 防止未來再發生"
           }
         ]
       }
@@ -716,253 +655,192 @@
     "work": [
       {
         "zh": [
-          "證監會指示暫停上海匯舸股份買賣",
-          "疑招股涉人為操縱及披露虛假資料",
-          "部分資金疑回流至主要承配人或關聯方"
+          "渣打因偵測到異常活動暫停網上及流動理財",
+          "流動理財於周日恢復而網上理財於周一全面恢復",
+          "金管局指影響範圍廣修復時間長並要求落實優化"
         ],
-        "en": "The Securities and Futures Commission has directed the Stock Exchange of Hong Kong to suspend trading in Shanghai Huige shares over concerns that its IPO was artificially manipulated to create false demand. The regulator suspects that prospectus disclosures were materially misleading and that some subscription funds were secretly funneled back to key placees or related parties via financial product investments.",
+        "en": "Standard Chartered suspended its online and mobile banking services in Hong Kong after system detections of abnormal activity. Mobile banking services resumed on Sunday, and online banking was fully restored on Monday. The Hong Kong Monetary Authority (HKMA) noted the wide impact and lengthy restoration time, requesting the bank to learn from the incident and implement enhancements to prevent recurrence.",
         "sources": [
           {
             "name": "RTHK 財經",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880622-20261207.htm"
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880792-20261208.htm"
+          },
+          {
+            "name": "信報網站",
+            "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxOZVlXRmdSUjdGWTZXSTJabE1RUWhFdTI5bEpkZTg2UjdmOTYxYUtia0l0anN4dzVPTWdKWWtOVkVFZDlMUWotN09BRTUwVFg1d0VhbW52NUZpeEN4SXU4ZFdpdDhGcG5wa3kxSktiZnBYYVVTUU45alhteEhmc2Z4NnhxUS16VTZSV2xLbnlTSUUyMVJEcXJCYUg4anR6R29vZ3lZYy1FZlJ3Sjhtb0VjbV9KTTM2QkhucW8tcnJhRlhPYzJwRWhsSEHSHI5VXJkOHBFMFRlUmQ4N3VobUlDVzEzbEhpcTdQbDA4MkkzUmFXeExvR3JLcXY0dldub2I0TFQ0WFpBaDU1OFlqYTZnVGdPcENLZDhzMXpnUER0c1NfOVhzS2NFcHZXTG43bE54NWJGSEVfSjMwUDV3b1NDOVA3UUplWjNuQjRwblF0LW04NlZzdWZtdE1McllqNmhzZl85ODhlUy1zUjRSTkFsczg4RnZvNEFDcFJBZTFPbVhvbnBXOHRzRVJyYlpyOGJUUEFVcTcyR3pQNWRj?oc=5"
           }
         ],
-        "title": "證監會指示上海匯舸暫停買賣 高度關注公司IPO或涉及人為操縱"
+        "title": "金管局要求渣打汲取網上及流動理財服務暫停經驗 防止未來再發生"
       },
       {
         "zh": [
-          "金管局推出7天離岸人民幣流動資金投標",
-          "每週以競爭性投標及回購形式提供資金",
-          "總額度100億人幣本月23日起實施"
+          "潘廸生因內幕交易及違反披露規定被判處制裁",
+          "禁管上市公司及證券交易3年並交出348萬利潤",
+          "潘廸生與廸生創建因違反披露規定合共罰款190萬"
         ],
-        "en": "The Hong Kong Monetary Authority announced a 7-day offshore RMB liquidity facility with a total quota of RMB 10 billion, starting December 23. The HKMA will conduct weekly competitive tenders via repurchase transactions to provide banks with a regular channel for short-term RMB liquidity.",
+        "en": "The Market Misconduct Tribunal sanctioned former Dickson Concepts chairman Dickson Poon for insider dealing and disclosure breaches. Poon has been banned from managing listed companies and trading securities for three years, and ordered to disgorge HK$3.48 million in illicit profits alongside HK$1.9 million in joint fines.",
         "sources": [
           {
             "name": "RTHK 財經",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880613-20261207.htm"
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880777-20261208.htm"
+          }
+        ],
+        "title": "潘廸生因內幕交易及違反披露規定被禁管理上市公司及證券買賣3年"
+      },
+      {
+        "zh": [
+          "新加坡銀行指聘用新團隊以捕捉台灣財富熱潮",
+          "重點關注人工智能及科技企業家帶來的財富增長",
+          "銀行亦尋求進一步擴展中國及北亞業務版圖"
+        ],
+        "en": "Bank of Singapore is hiring bankers to target Taiwan's wealth boom, driven by technology and artificial intelligence entrepreneurs. The private bank is aiming to expand its operational footprint across Mainland China and North Asia.",
+        "sources": [
+          {
+            "name": "Kansas City Star",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zdTlwaXBWQ0lUZC1TMjcyTGhuQmh4Z3ItVFkxcGRJUjlMT3dQMkRhQ09xNXY5YmItRDBHYkhpcG1lNDZXVDYwa0xSMndMaGFnMjZMYzkxSTZUd292RWlkem5DU3dSVkNEMFh1Vjc5NA?oc=5"
           },
           {
-            "name": "明報新聞網",
-            "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQXzNkYmcwYUlCTkJrQUp4RjM0c2l3SG1tNFVDdVZmT2t1bVJBNU1YbHFEd2pENTMySFNsam9ZLTJ3UWNkUk9NcDF4ZHNpVzlleUZjZF_W8S_lU_KECzsX4ObVvUwwy1ZBAXNSTlRUR3RMemROZTFpZmdIdlVhdWpMUUFpc1ZpMi13aW1Td29sNEozQ2xSTmh4M0stUGVTcG9CaEF1TkxXOUJ5ZTJ5bzNfNFhQNkZSN05hWW9kV3NzNUNjSjZFM1NFY2c0TnRqUWROcUs4cGh1Zm5KS1pyZzdrejhWbjRvY1JWT2NRUGhTQlpUS2pyOGk0MmpRc3dGZWJpTzhnQkZaSzFNSXdGNzhrS3NFdUxDc2c2NWh1aDlNOWR1R1VPYWVFYVYyYjlRdlJUZDZJdEE4UThadks2Qk9FYlV0MldHLThwZ1RSZzJhZmY5b21DcDA?oc=5"
+            "name": "https://internationalfinance.com/",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON3otQ3lOTzFuSWlhdVFIRW1oX0IwSEl6dkxVZXZkalNacUExTXczNlktQ0lrX0JGVGNNTC1PcFV6X0dtbXpERVB1S3FEeHRkRW5wNEY0MGc0Q2s0X1FMSDJGdXZ3RXZSc0hlaUJfN1_RcVVJMlJ2cjBiX0ROWTQ5c1NpUnFUaGQweHdyb3JCUmhQTWJHZ0xveTgyZmtTYlFxNGlLT3kxUGZOd3gtSFRIMmZpNnJOb21tVkhtSDRDYVBYSnZETzR4MkZLYlVUdw?oc=5"
+          },
+          {
+            "name": "FStech",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUG9yM3BMb044bkdra2VOZlcwQ1lUYjFiREUzblRLbHhVX1BVajhiMEp1dVdMQ1JDX2NYWXI2N1Y1TkdOdHVIWnFjR2Vxejlick9EWmxTUmo1X0p1eGZzZFk4Q1dBTmlhbTU3RlBDUEhNbG1ReFhfT1_VUGdIdzVtTlYxUld3UzNCVElCUThvZWliaUdJbFFWRlpmRzJGNms?oc=5"
+          }
+        ],
+        "title": "Bank of Singapore targets Taiwanese wealth boom with banker hires"
+      },
+      {
+        "zh": [
+          "港股連升兩日恒生指數收報22552點升200點",
+          "主板成交近1779億元而科技指數升1.33%",
+          "龍湖及藥明生物升近5%為表現最佳藍籌股"
+        ],
+        "en": "Hong Kong stocks gained for a second straight day, with the Hang Seng Index closing up 200 points at 22,552 on mainboard turnover of nearly HK$177.9 billion. The Tech Index rose 1.33%, while Longfor Group and Wuxi Biologics were the top blue-chip performers, each gaining nearly 5%.",
+        "sources": [
+          {
+            "name": "RTHK 財經",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880749-20261208.htm"
+          }
+        ],
+        "title": "港股高收200點 科指升逾1%"
+      },
+      {
+        "zh": [
+          "6個月定存加息戰升級港元美元利率達4厘",
+          "三間銀行同步連環調高定期存款利率至3.5厘",
+          "本港二手樓市在銀行加息環境下依然保持韌性"
+        ],
+        "en": "Competition for 6-month fixed deposits has intensified, with HKD and USD rates reaching 4%, while three banks raised rates consecutively to 3.5%. Meanwhile, Hong Kong's secondary residential market continues to weather interest rate hikes by banks.",
+        "sources": [
+          {
+            "name": "銀行新聞 GN1",
+            "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNOTZjLUVOcFRNYk9TdTM4U2NnrE5JUTZBQVZIcnFfRTB6NmVFNTZ6d1N5UXNBWHVXYklWekFFYVlZZ1VteHhvOVBrUEtiTGZLS0xFWUs2c2tkeFk1ZDRWRUNTZmxLNm01RVZPaGpRX1lHbjhrM1ZkanNwaEU2Y2NObV9YbGVxSnNrUFR6UF_1cGY0eGhoandsZmliSENxWmJOekVLNmZjaFRxMEdYVnc1eHhMdU96OEZDMDhDdzB4bGlPNkFxOEs2YTBfZlkzejA2eXBab09jQzhXSmVfc0FqT0daTVVlTUtjLV9iUy1yanJmekpPWTMtX0JSQm0zUTNrNHBFTk8yNGFCdmNaT3dMc2xQZFJpM0xBOXl6cVR4R1ItaTFSYV_5UVBGTHRrQmN1U2o1dTRfYThVb2JrMHlRdnoxSXBFOXVyc3gxUTJCQnVEUFpsZUJLaGt6ZGliSUZQdXp0dDFKcktsZlJBWXJwNnlYUmktVVhZMlJ0Tmh0Wm1ucUtfaWdVcV9NWmFDbDg4Wk9OT2x5STNBUU56Mnp5WldabHBCeHJT?oc=5"
           },
           {
             "name": "銀行新聞 GN1",
-            "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQXB0VHdjbXZFdkJZQUFudEEzUGR0bXhQTlU5WDlUSHJXNDZoNG5TQzdPN3NYMHk3NDdudll6VzNxdHlIRGU3MFdEZ1VrajNWaVg0V05KQXVfdVl2NjB1N2ctQ1lEZEx3Y2dBV3pCcmtTZHAzcUxvdWxZZXNDNk9FbFROYXA2cTNYUUI4Ukg1WEJRQWx2WjBPWG1uNXVmb2tVRk9kaWhZejV4dWxmU3pxdS1nTFdGOXVyNERNV0Nfem9JUjRVc0JWWVdCUzFiYThLQkRHclVMellXRmtiREhuN3Y0TDJ0UERZbjQwdmdqTTkzWFA3SkVXXzUxOXY2bFlPS0ExS2tjbw?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSHlSbFZyOVhxRXU3TFZUdGdZUzZrczMyaUIyYTU5QVhEdDFBZEFuQjFpcW5lOExqWkN4NVhWeXlZMUoxWWFmeW5BMUNnVllYSWsxZEJWUEZCM1lKckxOOTN1aGNxRlAyeTNzSTEzQ2pOLVl1RHJBdE96d3BnTU81SGhvYVNNOE5aSGl1cVRYM0VCRC1VbVlCczFaMW8yb3pVZ0lRU2x0dGdZWnJqMXljc2hKZUZva1VabF9OajE0RUpNSnBjTFNtT183VkdyNkh2d3ByMlZyRzFjN2VyZk50RHJKNnlXVlpqZEduUWlEVmNXbzds?oc=5"
           }
-        ],
-        "title": "金管局推出7天離岸人民幣流動資金投標安排"
-      },
-      {
-        "zh": [
-          "兩名滙豐客戶疑遭海外提款失數萬元",
-          "涉及英國ATM提款及非法授權",
-          "金管局表示正與銀行密切跟進"
-        ],
-        "en": "Two Hong Kong HSBC customers reportedly lost tens of thousands of dollars to unauthorized overseas ATM withdrawals in the UK. The HKMA stated it is closely following up with the bank on the incidents and reminded customers to check transaction records regularly.",
-        "sources": [
-          {
-            "name": "香港01",
-            "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOUllRQ3VtdGRCaTNsNTl6dDBibkxVOG92UzVrTUhnRW1iZnhQQUQ2ZWRfdGZ5ajJVS0pzVnlBSHpUazhTRWluOEUwZF9zZTdJMV9ZRUlMV21FdDlNSWFmMk9Zb3UxT0JSWTR3WUxmMG01MzBKblEta2I0cnZoT2liRHVDYWNRRV8zUG1ST1VQSFlDZFQ4TzZJbEdiMXkraHFnYmVQdVhqTXhZUXI3NjdMNzhwaVVXd25JaktDU1JNYldTa3V6OXlOYnplc3phLWZtRnNCbXBfTjNVOHVHNkxKTG9QUTBNTEx3TmdFUHQtMDItVUJNaVNIb0JRc014X3Z4R25UNnluVnZVZXN1QVdGV3N0Smp4ZnQxRzVoMmpjSHU5VHdiN1lXaHc3R21BUGRIMGR4YVhYT3RNSmQ2Vml2VTlXWEg0Z2laNzBrT0R5T3luSFpWM2w3NHJaRmF0WTItTE9FajM5aEdtTWFsc01QV0ROZXd0NDZtNzlyQWlPbmFhbmFmR2lPZW1RNG1tM0VNVUgxTGFtdjhaT0hMNU1ORjZJeUUweGVqd3dMSm1qV0dabm1WQlJUUHJrR3MyZw?oc=5"
-          },
-          {
-            "name": "am730",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nTzFtODN3aWVpWVA2TTZnTzVhZHdqMUxxeEM3ak9GTlRqVFV5aVhmUjhRcHNDWGJsWXlGSnduWjZmZG01TEVsd29NX3poQ0hiNWc?oc=5"
-          },
-          {
-            "name": "Now 新聞",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93WUkxRVhJc0hZM094W3lrOHhyM242NXV1R1lDQ3FyOGdQRmE3cUlDTDY4bE1BV0I3X3lrZTZaSS1RRUF1Nk5NX01SNGl3dDRIN3dkQ1dPZ2tJNjU2d3dKeg?oc=5"
-          },
-          {
-            "name": "香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xSGdNeDhmdG5hTlVULXRjVzJuQ2ZxSzFBMWxjdndveGJSbkI3SG9wRkRiT21fVTM0WjRwWVkwbmpXOV81dE53TXAxU1Foejd0cU42V3hqQk41alNOVXBLa01scU1yRGhTdnc2ZjYzbjQ3bF84S0hB?oc=5"
-          }
-        ],
-        "title": "港人滙豐戶口遭英國ATM盜提失數萬元 金管局：與銀行密切跟進"
-      },
-      {
-        "zh": [
-          "首批4隻香港ETF在馬來西亞互掛上市",
-          "涵蓋生物科技高息股及大型上市企業",
-          "證監會歡迎兩地深化資本市場聯繫"
-        ],
-        "en": "The SFC welcomed the dual-listing of the first batch of four Hong Kong ETFs in Malaysia. Managed by three asset managers, the ETFs cover biotech firms, high-dividend stocks, and major listed companies in both markets, marking a milestone in cross-border market connectivity.",
-        "sources": [
-          {
-            "name": "RTHK 財經",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880628-20261207.htm"
-          },
-          {
-            "name": "信報網站",
-            "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRHVhbTRrR21EU013b2FVaUpFUWF3Y2F5UDV3MWYyVUk2cllkdmdtb1V4dnF1d0txM1N3UnNUN29RVHV4MC1tRWFTZVUwblM4OGpaZVZ1b3JNR0ZSVDBRT3pFYkV0aG1ERFYwQUo4TTl2eEx5cDN6TktZWHBSLTllQXFib3YxbjJtSXRpREJCaFh3dnhXX2FTM1V4VXdVYjduOHVucVFlTEFFcWx4cHJfOFAtNjc1UmYxdXdmVnJZN2ZkbnNVTW1FSWx3UWt2VExMeUxCdlZwZ0s3YnI2bTJJWUVtZk40WDhvR2JMdWFEZTVKbzBqUmR6WUdNU2kyekp2ekNpUkhfNGM4YndGSUxmQ2ZKMFpxUmhtS1lyTDdobUZxbW9N?oc=5"
-          }
-        ],
-        "title": "證監會歡迎首批4隻香港ETF在馬來西亞互掛上市"
-      },
-      {
-        "zh": [
-          "渣打銀行暫停網上銀行服務引關注",
-          "金管局指正與渣打密切跟進事件",
-          "要求銀行盡快恢復受影響服務"
-        ],
-        "en": "Standard Chartered suspended its online banking services, prompting close monitoring by the Hong Kong Monetary Authority. The HKMA stated it is following up with the bank and has requested a swift restoration of digital services.",
-        "sources": [
-          {
-            "name": "信報網站",
-            "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOVTdXZklGcWlhVnFQNzY4R1doS2JEa2NXdXRaeDlQLVN1VTFoZlRUQ2xBeGFQNmxiM3RkWUJSN2dLWXEwRWVOS05TUWhVa3A3OFpZbW5PYnR5SDVNMUxFaEpycjVvTzJVY0ZNaVh5Q0w4UkpjZnhENEVxSmVYZDVHcjk3TmZIbzZjQnR1dEl1UjRBOXJ3bGlOX25CWjRSdE5PNDdXUHZqNzhTQ1dmbXg2RFpYMWV0cDJUeWtCRjNYUXY2Z1NrcWlzQ25WWEVWZ3VRWm1iMVpSMFZNc0htN1ZUYk9Gel96dzFWb2F5ZHV6bGs4ZHowVmxiVVBycld5LWZobnZyb2wzNzhRWm8zNXdSNnJhRWY4REJKcjQ2OThWdVdBSHFIZ2ROVUFMUFU0aXhna0ZzNGxqWFA4akl0b2tNaVJtdWx2aXFYMGFmMkJ1NG5oVG5kTERNcTdUcDQ?oc=5"
-          },
-          {
-            "name": "香港01",
-            "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOTlFCbk5YZ2UzY2ZkVHhUcEEtMldNM3V3SjVlRWYwdzJrMG92MDZ2ajhZbGpzTHVkZgRlcl9FX0doUlFZaUl4MWpuWUNoRXAyc2ZWdE8xSTBsZnVGRnUwQkQ5Z1JyNjl4bGt1bURTVGE2cjNyMEFZc1pKZXV1bXNKVkNxRjZIalFQVmcxSXpnME5wWDdnRFZGM3ZyZnZQQVF6YWZVVkw2akI2bnhHRm1EYjFpY3lOLVZTMUpMckhZazhYOV9zNVhIcFBwVjJ3dG54VmRGNEJLUWxza3pKNXItelhTTnMwZnZ3VVRNTDlZMlktSG1JMXFvUHdQdzVRWXB3Sm1EU0xVMTN2b2lWUl9ZYXVxUHhtYzBkMUszX0hmN1N5RzBVYVhxTFdHbFN4ZUlUQXk4eFlrb3dmV1ZkSmtPaGUxd2Y5LUpZVkhlVThiYTRqTmpRUGhZTGVmMUh5MXRNUDdpaktvZ1U5bHFYdkt5UEJSNkFZY1M4d1NzLUxQaEg5aVJOQjc0MXJzUW1HOVRTVHVBY2RnVGt3OGR5TzFXQXBwTW42b3pJc1dCZ3RaVlh2WUlmMmZfTEcwR0EyZw?oc=5"
-          }
-        ],
-        "title": "渣打暫停網上銀行服務丨金管局:與銀行密切跟進"
-      },
-      {
-        "zh": [
-          "新加坡銀行擴大招聘捕捉台灣財富",
-          "針對科技及科技產業帶動的財富增長",
-          "加強在台灣市場的財富管理布局"
-        ],
-        "en": "Bank of Singapore is stepping up its hiring efforts to capture growing private wealth from Taiwan, particularly targeting wealth generated by the boom in the local technology and AI sectors.",
-        "sources": [
-          {
-            "name": "Hubbis",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM0g0UHJFMEdySWJteXJVdzMtVkZWWEJGVTF4S2UyT2ZvRk9ER0diNDZVVnJqbTBFSXVsRnpXRDdXZ1JHSEJXcGpqakFjTjltMGRNOElpMlo1WVNUNXRxbEVpX1BfT1Vwd1puR1BUcEhTcDNqczU1a1VEaG9aWnU4QWgtR0hnSk5hM1VCUGJ5bVA?oc=5"
-          },
-          {
-            "name": "Latest news from Azerbaijan",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQXzBMdERMUklMRG1vcndObHRRUVBtMnp1bU1VMFVpVkVDQnl2aXJVaXRqZEdxUGQxUEk3ZGpPa3F2aks5TDNaYmVGbTduV2RzMUZldUFpTTdJdTZjNEtSUGgyWlNXbThEWXE0Y3U5RWRuZndDOFFHeV9jVTBBZGo1TWNuNG9QYXFmS2ZzY213?oc=5"
-          },
-          {
-            "name": "Asia Business Outlook",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRW8xeldoVjM5SkpyLTFoU19xZ2xoVHpTdmdrd3lfNFFiY3lQam1hZFdRXzY1WnQ1OWJZM3hrM1d5NW00aWs4NWgxRUQwVDhVWXBDcjVzNmFkSGhqcDZodmxaZ2tQMG90NkFmSzlrZDJPMThCdVRFTGNoQ3FZNW9nZFdfTVZMWUo1bHNSdkJzaDNVMThaNkxjdTVxcTRWNklxOXBJWTJEem1YNHJCTXVmbVZGb04tRUNZVUVyTllpQmJQQQ?oc=5"
-          }
-        ],
-        "title": "Bank of Singapore Steps Up Hiring to Serve Taiwanese Wealth"
-      },
-      {
-        "zh": [
-          "美聯儲預計本週舉行貨幣政策會議",
-          "市場預期聯儲局或恢復加息應對通脹",
-          "美國10月通脹創下三年新高"
-        ],
-        "en": "The US Federal Reserve policymakers are set to meet this week, with markets expecting them to resume raising interest rates to combat stubbornly high inflation, which reached a three-year high in October.",
-        "sources": [
-          {
-            "name": "RTHK finance",
-            "url": "https://news.rthk.hk/rthk/en/component/k2/1880467-20261206.htm"
-          }
-        ],
-        "title": "Fed expected to raise rates this week"
-      },
-      {
-        "zh": [
-          "香港銀行同業拆息最新數據公佈",
-          "隔夜及各期限HIBOR持續浮動",
-          "市場密切留意本港資金成本變化"
-        ],
-        "en": "Latest Hong Kong Interbank Offered Rates (HIBOR) data released, reflecting ongoing movements in local banking system interbank borrowing costs across different tenors.",
-        "sources": [
-          {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yT1ZlUGZraEpZQm9Dei1ETFVFdlpBcHY4andLZ19oQ3c2YW9pbFBrQVY1VEppYVpzaUg0R3N3R0FCTWpqNjFHeUhObTRXN3JXYnF5d3lxeVNZTlMtaEI3NHZteDVRN1ljNEltOENXblE?oc=5"
-          }
-        ],
-        "title": "《HIBOR》最新香港銀行同業拆息"
+        ]
       }
     ],
     "smalltalk_hk": [
       {
-        "headline": "BKV Acquires SM Energy Assets for US$2 Billion",
-        "body": "BKV has agreed to acquire South Texas assets from SM Energy in a deal valued at US$2 billion.",
+        "headline": "Historic 40-Year-Old Noodle Shop to Close Due to Urban Renewal",
+        "body": "40-year-old local institution Wing Kee Noodle in Prince Edward will officially close on December 30. The closure comes as a result of property acquisition by the Urban Renewal Authority.",
         "sources": [
           {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOTE2VDZ3QUlxd1BOUVJtb1VGeU9DYjFKZkhJei04aDNoTE1sZHZJZnpTNmlnYTNLbFN4V3N4N0ZJaU4tZmREblVrTXFTVEJrVlNTTVIySVFkOEVsRmFCTEFJNkpBVVdiN2s2b19EVmw2d0VRNUJfZTBKNlFaMUp3aGRWQQ?oc=5"
-          }
-        ],
-        "title": "BKV斥20億美元收購SM Energy南德州資產"
-      },
-      {
-        "headline": "Verizon Spends US$6.5 Billion on Fidium Fiber Acquisition",
-        "body": "Verizon Communications has agreed to buy fiber broadband operator Fidium for US$6.5 billion to expand its network capacity.",
-        "sources": [
-          {
-            "name": "信報網站",
-            "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOQ3pKaEcwVjMxaW54T2dERldicnpsaDBsZ1JlY3pmb09ETlJENUVmeXBUYjRhXzJNQ2hiVFBNVVpCUTVhLXhKNXBVMTN3cDZEQWd3UXgwQ3ZQbTdFTE84d2F3ZzZtRmFhZVRFeVNxWWZhdS0xRW13QXhvQnNGU2ZQSmlrT0h4eWhvRkVURjVhTkpZZWhNWDNvSDkzQi10dVNLZXdUcGRwMFg5Mnh4VTNsUHhyRnVkelhxUkN2RnJxTE9fV3Q3MDAtbVNzdURSUzg0dUZObmh5elMzOU1hQXZPYUJWMERndFpDUUlnRHgtRm9sd3JCbU9SYzJWbEI1czh6SUFWU1lLVXljcDJkVnBiTDN0LVNOVUwxYUtkel9sVFo0TGkzb3hFNm1ESmF5RDlvSllldUY1UQ?oc=5"
-          }
-        ],
-        "title": "Verizon同意斥資65億美元 收購光纖寬頻營運商Fidium"
-      },
-      {
-        "headline": "SentinelOne Shares Rise 3% Pre-Market on Strong Earnings",
-        "body": "SentinelOne shares gained 3% in pre-market trading after beating Q3 expectations and raising its full-year guidance.",
-        "sources": [
-          {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYlA4VWRZYk50Und3MFYwUzNIQ3dEenB5Z196amo5UTd0SlMyS1FhSVU5Z2NhTWNIeWYtNXZUdF9NZmo0OFhBSFBNTF8xTkdfYkZ5aHN6VHBKdExqVGNVU2FoWHZHbUtHV2hBUjMwYmRkZlA0b2kxWWYybW9yTnBQNVI4WHZiUzkyWWc?oc=5"
-          }
-        ],
-        "title": "美股異動丨SentinelOne盤前續漲3% Q3業績超預期並上調全年指引"
-      },
-      {
-        "headline": "Willcom Group Proposes RMB 8.4 Billion Chipmaker Acquisition",
-        "body": "Willcom Group plans to acquire a 99.17% stake in laser chip maker Nanjing Leixin Optoelectronics for RMB 8.4 billion, funded in part by bank loans.",
-        "sources": [
-          {
-            "name": "etnet 經濟通",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNTNsZnVzOV9GQ0xlU054aTVHNm5ULWJPR3dRbVlUcVpMYkxLZGdiYjRYNUZFc0liXzJQS1FkekpLUEZqbnBvQVdHX1lJWVhfcFVwVDV4dkl3WThidHZveWR4Q0diOFBYbmkzaGhWbDdIYjdESnp2d19qRlJveEtqZ2xKWDUydEZmSG1wOVo2eFVTNVByZGNoRXVYT0lCdw?oc=5"
-          }
-        ],
-        "title": "豪威集團(00501)斥逾84億人幣收購激光器晶片產銷商鐳芯光電，部分由銀行借款撥付"
-      },
-      {
-        "headline": "Mattel Shares Jump Over 6% Amid Acquisition Talk",
-        "body": "Mattel stock surged over 6% in a single day following fresh reports of progress in acquisition discussions.",
-        "sources": [
-          {
-            "name": "Yahoo 財經",
-            "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPTmhSZF9jQnd1Tm9uQ0Q0RTFTYmlOYnpIdHlsZ19kY29jcHRZUWFlNjdFSGc1RHduaEtUd0ViWFZmZW5jeWtGck5EcGx5ZXJiLXpDVWhjbFBnTmx0dE1FSG4ydWp3YlFfY1VLWjNTQ1N1NDFZd0N0MF_T3lndEZxUGhxckg3S1VFMV80Uk9teDExTmpYNEJDZWNDd3k0QU54UzdkNUdHR0psNUtWZXc5RUVPMmRjNjdwTEJfVHI5Z3NnaHBQb2NwNXZvQlVZTjlmakdkejFUTDU4ejlwYTV2ZkRTeUdYd1RnMDFWdGdtQTNyQ2VudWhlWUJpOFd5RC1IQmw3VHFGVHhEbHJQenFxM080VGx2Mk8zUWwtZVlHOVhtVWFVRExBUG5HNmNwT2JnaFM5bmc4MXBUd2xNbTdIa3U4bWxvd0VsRzU0RDdEcWM?oc=5"
+            "name": "商業新聞 GN1",
+            "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxOUWNNMG10WDBtWjVZT2QyYWhyYXliMHJVUEtYM0lNbW1SeUhYWHoyTkFmcGkzcXNLWDhDS1NXenI3akRjTzNqbFBCUS1LUDBJU1_MRnpUNWtDTEtfWnlVS09ZbGlkd01KUXBqam1NX1lMYkFrWGFXRUUwZWMxRTJfczhySVBNSmlpLWswaWRFLVBtdmd6UlMtbXdjU0lVSjFvZWZhZWpzZ0lBd2VoMmdfWHpCRG0wYUdFdDZxMmRqQ0lFOUdfTmEtamNETExHNWdUQzNUWUdIem5TWHRGd3dUZ3ZUSWpSZTJzQ3dndGZHblVxX01tc1dxamNQLXBBdVg3S3pkT1_DMU1NRzFGeHlrNk9KdWNEeEZ4RVdDakpUZC1ZODBBYTdySy1iRmV1d3NnZEhoWTdHdVpyWU9FRnphWmt2OEstUjFSZUVVamYxSUpFQ3EyUV_UVmZsdWNaZG5oQU9BdXRvMmVDbnRKLWltRjFDUktfclAwVGdmNWNyUUVMMWJoODBiUnc4TjJZaWFhOWRFWUlQT250VENIQjRwUzNuQ0JfV196NmhvWi1Deko1SDd6WG1QcQ?oc=5"
           }
         ]
       },
       {
-        "headline": "Brighthouse Terminates US$41 Billion Acquisition Deal",
-        "body": "Brighthouse has canceled its US$41 billion merger agreement with Aquarian Capital after the buyer failed to deliver required financing commitments on time.",
+        "headline": "PAG Completes Acquisition of Evergrande Property Services",
+        "body": "PAG has completed its acquisition of Evergrande Property Services. Following the takeover, PAG appointed three senior executives to join the company's board as non-executive directors.",
         "sources": [
           {
-            "name": "Yahoo 財經",
-            "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPS1A4cVRzTHB4VlFETl9JTTlfRkZveG5pblZncGs4TXEtUm1ySHdkQU5oaXB0ZWN4NEFZSjlQaTFRSzFDUG1UUVZqdkJlVzVrbmlZeXJzYWFSMVlodEVKQ2NhODBvSlJ6Ujh2YkZtckVtRTN5NmRHUEVvSEtBNi1QaEt4MVFhNkZCZ2gyZjNQU2U1Z2NIcG1Xakh1Z19HLXVlY0J0Ql9SV3F4ckF6SzRLOUpYN2VydUNlY0Z3dnlDaWptcHo0dVRlNzJkbkNqUm5TWHFFQ3d2ZFc5amtDM1dsYkhGR2d6NnBuM3VFdkRiOUJjTHMzdWltS3dCNXM3Z1p5NkFDeUh5NFdKdS1vTUdpeUFSLUV6WkJFN1FXY09zYkJTRDJjRlp0MnlMSlVMMG05OUVBU0pmY3ByWExrWWN2VnBjVW45Sm42d0FKMkxzUVVEaTFORVp1YUgxZ21iclNHVFlPdU9sRWFZbHA5ZXVRQWpXYnVXaFNBcGdmWnNUZlB1UXNfU1dKb1VnUFJuSmU5ejNmTy1jUGlFcDA?oc=5"
+            "name": "星島頭條",
+            "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOMUc4RmR1NU4wbnlkRU4yU05PS2FQaGM2UE9uaDZBb211c1JUSE9oTVlucGRWcXVjYnAzTTFhYkJCSlVCRHdWb2J2WjZxcG5IVDNHb1RrajQyTWVXa3o3RHFyZU55c2xhQVVNVWx2dzh1aDNZM0xXZ3VDU0FFbk5vV21xc1VoSEk0T05lMkduWjd1bWo1U2JQQ0FrUzY3cHg1THlkU3YxMW9mWmUyWENPdUlBcVlxakxxZlF4a3pia0I0MS1VTFRvSnlhUFk4TkdVbklIcFBFTHlwallqLXBTRHzpUGZ3UkYxR2JNVjB4YUVRNE12ejV2SU9EdUJCS1hGREtDUmZYSmo3cmtBTnVYM042c29jV1U0SHNNUnY4NTFLejYwa0padDJZUnI2RlM2Y3lNR1YybU96YmJURTBHX1pHcw?oc=5"
+          },
+          {
+            "name": "AM730",
+            "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPX1hVejJ5MVozel_6NmxhTllsSlhPTUVuWHNMcVNpRmFSRm9KQXItSnZtU0ZKYUd2X3BPbkp1cG95c3c5aGlqNThPWUtuN0VYM0VMVFBwUWlaYkZFZE9hUWw4VXlpWjdubDdzZlBJbzNDeW1yMG5EZ1FJV05RR3NVZlZHdVdwMUpZck5ONHE5X1lKUXRINnRzVjd0LXBCQ1pQdnRaTUFrR3UxaGJIV3JYelhsVlZESmlkcjRTT1hMZFhGSWRlUnFaTWNKU21tSERpcHAwdWVySksteWgtbXVGcGFmLWhYODRYZE5XWEp6TTFjODgwTGVEN2V2VUtlNGlGVFRzYWRnRDdkbXVPdnJBSHRfMWxHaGRON2VTVHozUFRNeU40?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "AutoZone Beats First-Quarter Earnings Expectations",
+        "body": "AutoZone reported first-quarter financial results that beat market expectations. Performance was bolstered as American consumers increasingly shifted toward repairing their own vehicles.",
+        "sources": [
+          {
+            "name": "AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLW1TSWNfRkcyV0NxMDVHSXp5bWx6MGhRUEFXODVHS3YxN1ZwTzdwMHpTU1gtdlJhUnJvLWhhM0x4OWRla3RUGFJM\nW3FXRlIwekV4VUFuRkF3LW1uREo4UF_sbmtWTGlXb3hnX0VBYXRBM014OGVUQjFvRnlFTWdCUXRBc0RvVm9Ddw?oc=5"
+          },
+          {
+            "name": "AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcWVaVTRHbS0tT3hYZFNFVk8yc1ZTWkJTLWNxajZjNk1NU05HRm50YUNuejJxaDVUNUt0dTVqenRMYWw5RXBXX3liLWxiNTdRLVd3QkloWnp5eUxEaHdJZV9kbGVOZGlsWnNIeWRpa1hJSW5WRVQwM3lsX0FBRFh3R1cyMmJPWnFXZGc?oc=5"
           }
         ],
-        "title": "Brighthouse終止與Aquarian Capital的410億美元收購協議，買方未能如期提供融資承諾"
+        "title": "AutoZone業績大幅超預期美國消費者轉向自行維修汽車美股US Stocks Quote - 外圍新聞內容Golbal News Content"
+      },
+      {
+        "sources": [
+          {
+            "name": "AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLW1TSWNfRkcyV0NxMDVHSXp5bWx6MGhRUEFXODVHS3YxN1ZwTzdwMHpTU1gtdlJhUnJvLWhhMHozeDlla2h0UGFKTVdrcUZYUjB6ZXhVQW5GQXctbW5ESjhQX2xua1ZMaVdveGdfRWFhdEEzTXg4ZVRCMW9GeUVNZ0JRdEFzRG9Wb0N3?oc=5"
+          }
+        ],
+        "title": "AutoZone財政年度首季業績勝市場預期美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "headline": "AutoZone財政年度首季業績勝市場預期美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWUJZQnBVSDlUczVlY3ZuRDVCY1hQUHh4WV9iZzB2TlpBWEdXN2dzWUxnY2lWQUJzdGxlcjlvTEtsVU1ZLTgtNDZsN1Vpb3VEQXpoTEpLbXk1NklvWDlBWWpEVzBwZDZIR2swWnloYUVVX0tWaV9aZzdFdlZvR1pIZl96REVjQVRPY29xVg?oc=5"
+          },
+          {
+            "name": "Yahoo 財經",
+            "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNTVB5V3I2SHNvQUc3LTVMZUlMbTlXS09QUWtScWVSVG9QbU9vZHlRMDhTTEliRWFxTkxRbUFhRHJ1OE5qUElnVnoyaXl0MmJzenFyVEpPbVhOTWFwSnBkQUgtWFVER1QyVHppMHVDeU9GLWZlU1NTdm54SUNZb2N1STk3ZEhSd1h2LURYcWNiQjNMekllY3gyRkMzZ29DcldwV2RVRHlnRkhnbWc1ejJjLURMdDBtRG9pSUk5clMweklUUTBfQURfbENaOThtZkNPX0thaVpDR01TdjhsYjB3Znowc3UzNTRyNEU3WVhsZnNTWlI3VGpLREhtMmVUbGxYZHRzZDZ3UWJQcW45TktFTUtOSVVRV2p2QnhrSzZBR2FYekNhdWc?oc=5"
+          }
+        ],
+        "title": "恒都集團(00725.HK)1,060萬元收購連道匯翠台物業財經新聞Financial News",
+        "headline": "恒都集團(00725.HK)1,060萬元收購連道匯翠台物業財經新聞Financial News",
+        "body": ""
       }
     ],
     "smalltalk_sg": [
       {
-        "headline": "MAS Probes Standard Chartered Disruptions After Unusual Activity",
-        "body": "The Monetary Authority of Singapore is investigating Standard Chartered's digital banking outages after the institution detected unusual activities across its systems.",
-        "sources": [
-          {
-            "name": "联合早报",
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVW82UlBpaUlSVU1scDI1NXUwUGlYTGFpU2FjWnV4dmtiZlNXNVlEYzFQNXU1LU80X002ZThPWmZpZk1TVk9SNC0zbzlBNVJVQllXQ1JTYWJjTmhTQlQtSEdNZ3Y2R211YzhMVC1Vblg3d0J6X2J2eXpISGVqSnBKRXVlM0VRWTZFUDNXSHFmQXZzNUdfVHVPWnZoRndsRVdDaThDTW90T0k4Sk05a0t4MlFVclRoZ1_RODBBSk1WVldyeWdQc29fdGx4d09Udw?oc=5"
-          }
-        ]
-      },
-      {
-        "headline": "Fresh Grad Faces Family Fallout After Reporting Boss to CPFB",
-        "body": "A Singaporean fresh graduate reported his boss—a family friend—to the CPF Board over underpaid contributions, prompting his mother to take the boss's side in the dispute.",
+        "headline": "Former EDB Manager Admits to Official Secrets Act Breach",
+        "body": "A 29-year-old former manager at the Economic Development Board emailed official documents to himself to prepare for a new job. His actions resulted in a breach of Singapore's Official Secrets Act.",
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/my-mum-is-taking-my-boss-s-side-after-i-reported-her-for-underpaying-my-cpf-sg-fresh-grad-asks-am-i-wrong"
+            "url": "https://theindependent.sg/former-manager-breaches-singapore-s-official-secrets-act-by-keeping-government-documents-to-prepare-for-new-job"
           }
         ],
-        "title": "‘My mum is taking my boss’s side after I reported her for underpaying my CPF’ — SG fresh grad asks, ‘Am I wrong?’"
+        "title": "Former manager breaches Singapore's Official Secrets Act by keeping government documents to prepare for new job"
       },
       {
-        "headline": "Reverse Vending Machine Damaged by Power Bank in Bukit Batok",
-        "body": "Police were called after a man inserted a power bank into a Return Right reverse vending machine at Bukit Batok Central, damaging the mechanism.",
+        "headline": "DBS Launches Tokenized Physical Gold for Retail Investors",
+        "body": "DBS has become the first bank in Singapore to introduce tokenized physical gold. The initiative opens its gold vault to retail customers starting with 1-gram tokens.",
+        "sources": [
+          {
+            "name": "Crypto Briefing",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CcVlGOXBCcHJGdU9zalRhckU3dzEyM0NuZDQ2MTl4SkxNYjYzRzFyREp3WlIwZU9naVg0WnhkZWI1elZib2MxZlEyMEo3THhUdHh3REt1Wm13bUJUOTdNV1ZZalBlUQ?oc=5"
+          },
+          {
+            "name": "TradingView",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMzBEUGlFNVZpYVBmbEJoVlZoUFhoZWhGcGVuZzU0bXYteV9ibHNURGdUOGx4NzhMUHV3UzRIbHVpWWZTSkVQV29ZeXVCNVlaUlBsbGloSk1Qdmx3U3lBMGFPaFZXakV6bkdRckx3Y0tfd2NaTFFxckFsNWRBZjlRcmRSR0xxUmlqa2xHNnRUR2ZzU0JoS0pScHBZaXJrQlVNSEhrVjRDTDV2N3lEYS1Ecllnakw1VTJDQmd1ZnRNS0tSZEVMRmt3eUlIcjgzeG83NjBRMw?oc=5"
+          }
+        ],
+        "title": "DBS becomes first Singapore bank to offer tokenized physical gold"
+      },
+      {
+        "headline": "Reverse Vending Machine Damaged in Bukit Batok Central",
+        "body": "Police received a report after a Return Right reverse vending machine was damaged at Bukit Batok Central. The incident involved a man inserting a power bank into the drink container recycling unit.",
         "sources": [
           {
             "name": "The Independent SG",
@@ -972,291 +850,295 @@
         "title": "Police report filed after man damaged a Return Right machine at Bukit Batok Central by inserting a power bank into it"
       },
       {
-        "headline": "University Student Disheartened After 50 Unsuccessful Internship Applications",
-        "body": "A student from one of Singapore's top three universities shared her frustration online after receiving zero offers despite sending 50 applications and completing multiple interviews.",
+        "headline": "Barclays Expands Private Banking Hub in Singapore",
+        "body": "Barclays has opened a private banking booking centre in Singapore to house investments for global high-net-worth clients. The bank announced plans to more than double its local banker headcounts.",
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/multiple-interviews-but-no-offers-big-3-uni-student-disheartened-after-50-internship-applications"
+            "url": "https://theindependent.sg/singapore-can-attract-global-wealth-how-much-of-it-will-create-work-here"
           }
         ],
-        "title": "‘Multiple interviews but no offers’: Big 3 uni student disheartened after 50 internship applications"
+        "title": "Singapore can attract global wealth. How much of it will create work here?"
       },
       {
         "sources": [
           {
-            "name": "Hubbis",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM0g0UHJFMEdySWJteXJVdzMtVkZWWEJGVTF4S2UyT2ZvRk9ER0diNDZVVnJqbTBFSXVsRnpXRDdXZ1JHSEJXcGpqakFjTjltMGRNOElpMlo1WVNUNXRxbEVpX1BfT1Vwd1puR1BUcEhTcDNqczU1a1VEaG9aWnU4QWgtR0hnSk5hM1VCUGJ5bVA?oc=5"
-          },
-          {
-            "name": "Latest news from Azerbaijan",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQXzBMdERMUklMRG1vcndObHRRUVBtMnp1bU1VMFVpVkVDQnl2aXJVaXRqZEdxUGQxUEk3ZGpPa3F2aks5TDNaYmVGbTduV2RzMUZldUFpTTdJdTZjNEtSUGgyWlNXbThEWXE0Y3U5RWRuZndDOFFHeV9jVTBBZGo1TWNuNG9QYXFmS2ZzY213?oc=5"
-          },
-          {
-            "name": "Asia Business Outlook",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRW8xeldoVjM5SkpyLTFoU19xZ2xoVHpTdmdrd3lfNFFiY3lQam1hZFdRXzY1WnQ1OWJZM3hrM1d5NW00aWs4NWgxRUQwVDhVWXBDcjVzNmFkSGhqcDZodmxaZ2tQMG90NkFmSzlrZDJPMThCdVRFTGNoQ3FZNW9nZFdfTVZMWUo1bHNSdkJzaDNVMThaNkxjdTVxcTRWNklxOXBJWTJEem1YNHJCTXVmbVZGb04tRUNZVUVyTllpQmJQQQ?oc=5"
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/singapore-can-attract-global-wealth-how-much-of-it-will-create-work-here"
           }
         ],
-        "title": "Bank of Singapore Steps Up Hiring to Serve Taiwanese Wealth",
-        "headline": "Bank of Singapore Steps Up Hiring to Serve Taiwanese Wealth",
-        "body": ""
+        "title": "Singapore can attract global wealth. How much of it will create work here?",
+        "headline": "Singapore can attract global wealth. How much of it will create work here?",
+        "body": "SINGAPORE: Barclays opened a private banking booking centre in Singapore on September 4, 2026,"
       }
     ],
     "personal_hk": [
       {
-        "headline": "新蒲崗兩九巴相撞造成33人受傷",
-        "body": "新蒲崗彩虹道有兩輛九巴相撞致33人受傷，運輸署已要求車務營辦商提交報告。\n兩名涉事車長已被即時暫停駕駛職務以配合警方調查事故原因。",
+        "headline": "騙房委會及銀行貸款潛逃逾廿年回港被捕 詐騙集團骨幹囚35個月",
+        "body": "一名詐騙集團骨幹成員涉及安排35名傀儡虛報收入欺詐房委會及渣打銀行按揭貸款逾500萬元。\n被告棄保潛逃23年後於去年回港被捕，在區域法院承認兩項串謀欺詐罪被判囚35個月。",
         "sources": [
           {
             "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880612-20261207.htm"
-          },
-          {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880626-20261207.htm"
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880763-20261208.htm"
           }
         ],
-        "title": "新蒲崗兩輛巴士相撞33人受傷 其中一輛巴士擋風玻璃撞凹"
+        "title": "騙房委會及銀行貸款潛逃逾廿年回港被捕 詐騙集團骨幹囚35個月"
       },
       {
-        "headline": "北尖島水域遊樂船撞石一傷",
-        "body": "五名市民乘船前往北尖島水域釣魚期間疑意外撞石，導致一人受傷。\n水警、消防及政府飛行服務隊接報後到場聯合救援。",
+        "headline": "國泰航空本月16日起調低多條航線客運燃油附加費",
+        "body": "國泰航空宣佈由12月16日起調低多條長途及短途航線的客運燃油附加費。\n長途航線附加費降至1191元，短途航線減至257元，內地航線則維持不變。",
         "sources": [
           {
             "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880644-20261207.htm"
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880773-20261208.htm"
           }
         ],
-        "title": "北尖島有船隻撞石一人傷"
+        "title": "國泰航空本月16日起調低多條航線客運燃油附加費"
       },
       {
-        "headline": "八個月大男嬰染大腸桿菌疑食物交叉污染",
-        "body": "一名過往健康良好男嬰確診產志賀毒素大腸桿菌，發燒及嘔吐腹瀉後康復。\n調查指男嬰無進食高風險食物，懷疑家人準備食物時出現交叉污染。",
+        "headline": "珠江口西部持續有強雷雨區發展並向東移動 或未來數小時影響本港",
+        "body": "天文台發出特別天氣提示，指強雷雨區正沿珠江口西部向東移動。\n預料雷雨天氣可能在未來數小時內影響本港市民，呼籲公眾提高警惕。",
         "sources": [
           {
             "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880635-20261207.htm"
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880808-20261209.htm"
           }
         ],
-        "title": "8個月大男嬰感染產志賀毒素大腸桿菌 疑家人煮食時交叉污染"
+        "title": "珠江口西部持續有強雷雨區發展並向東移動 或未來數小時影響本港"
       },
       {
-        "headline": "前中大醫學院院長陳家亮出任浸大校長",
-        "body": "中大醫學院前院長陳家亮獲委任為香港浸會大學新任校長。\n中大醫學院對其致以祝賀，讚揚其任內推動科研及教育的卓越貢獻。",
         "sources": [
           {
             "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880625-20261207.htm"
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880744-20261208.htm"
           }
         ],
-        "title": "陳家亮出任浸大校長 中大醫學院：深感欣喜 與有榮焉"
+        "title": "保監局建議透過保險產品創新推動及早識別與介入精神健康問題",
+        "headline": "保監局建議透過保險產品創新推動及早識別與介入精神健康問題",
+        "body": "保險業監管局發布《香港精神健康與保險研究報告》，概述常見的精神健康問題、現行的服務支援， 包括政府為提升精神健康資源和服務可及性，及早識別和介入而推出的支援措施，以及精神健康保險的市場現況。"
       },
       {
-        "headline": "藥物及醫療器械監督管理中心成立",
-        "body": "衛生署轄下藥物及醫療器械監督管理中心正式成立並舉行首屆會議。\n特首李家超表示中心將為本港醫療創新與藥械監管提供制度支撐。",
         "sources": [
           {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880630-20261207.htm"
+            "name": "AM730",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Fek5tWXFYeGk4RmR4Ylp5ekttb3NSQ25iUV95WTZWSzhwako4aktaaFgtWXZDWWYzVndNazNGZ3B0Y3VPVVV5MG5RejlfTFFVRnREUA?oc=5"
           }
         ],
-        "title": "藥物及醫療器械監督管理中心成立"
+        "title": "任得黑客出售幾百萬人資料？政府欠能力解決竟由市民自救？大部份機構「懶理」資訊保安？香港要發展創科純屬笑話？丨黑客丨個人私隱丨騙案丨#am730 #730社論 #社論",
+        "headline": "任得黑客出售幾百萬人資料？政府欠能力解決竟由市民自救？大部份機構「懶理」資訊保安？香港要發展創科純屬笑話？丨黑客丨個人私隱丨騙案丨#am730 #730社論 #社論",
+        "body": ""
       }
     ],
     "personal_sg": [
       {
-        "headline": "South Korean Minister Nominee Apologizes for Singapore Remarks",
-        "body": "South Korean Interior Minister nominee Han Jun-ho issued an apology following public backlash over past disparaging remarks made about Singaporeans.\nSingapore President and officials maintained regional and bilateral engagements during recent international visits.",
-        "sources": [
-          {
-            "name": "VnExpress International",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ2kyUDV5Zjg3Vk9lN1JzTGZOdGRYZDcxaEsxYmNtRG1vazhxeEFJNFZmT1RuVW9VNzFzWnNfd0oxMjJrRmNHZHBHYnpnQUxLV3YtV2dPYkVvNURmOHNMUF9XdWdhUkhLUVFaNzU4T0c0TXB5VW0zb3h4YWh0dmR1X3k2emktZ09yaVgyNmpTSEpNdURvT0s3YXM5TDBUSWNnOXZlMUpCTktKd0FkbnhVcmR2bDg4bEE?oc=5"
-          }
-        ],
-        "title": "South Korean minister nominee apologizes for Singapore racist remarks"
-      },
-      {
-        "headline": "Singapore Parliament Speaker Holds Talks in Vietnam",
-        "body": "Speaker of the Singapore Parliament Seah Kian Peng met with Vietnam's National Assembly leaders and top officials during an official visit.\nDiscussions focused on strengthening parliamentary cooperation, economic ties, and technology partnerships between the two nations.",
-        "sources": [
-          {
-            "name": "Vietnam.vn",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOHoxMWh0cm1RNFpUMU5tOFc0MkxURUZyUkk0dTdtY1VGVC1sLXR6OXV0UlZMZFREemNTMUNtR056dmdMZ3NBNS1XQVktbm5aMHRkN1p5SGJOU0RWTnpmWGVmemU3WmdobEdxMGdXS2IteHBwS1lPdEp4d1NTVl9jOWtoc1F5czMyejNpdjh1MlZxT1pNOThSNVhXd2FjMjk4Tlc1bG44WG41dlowb2FB?oc=5"
-          }
-        ],
-        "title": "Prime Minister Le Minh Hung met with Speaker of the Singapore Parliament Seah Kian Peng"
-      },
-      {
-        "headline": "Acting Manpower Minister Appeals for Lost Plushie Online",
-        "body": "Acting Minister of Manpower Jasmin Lau took to social media after her son lost his favorite penguin plushie.\nOnline netizens quickly responded offering to help locate or replace the lost toy.",
+        "headline": "Workers' Party thanks volunteers for being the 'heartbeat of the party’",
+        "body": "The Workers' Party celebrated its volunteers on International Volunteer Day, recognizing them as the heartbeat of the organization.\nIts Youth Wing marked the occasion by releasing a video styled after Arsenal FC's viral signing announcements.",
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/netizens-offer-to-help-singapore-acting-manpower-minister-jasmin-lau-get-a-penguin-plushie-after-her-son-s-toy-got-lost"
+            "url": "https://theindependent.sg/workers-party-thanks-volunteers-for-being-the-heartbeat-of-the-party"
           }
         ],
-        "title": "Netizens offer to help Singapore Acting Manpower Minister Jasmin Lau get a penguin plushie after her son's toy got lost"
+        "title": "Workers' Party thanks volunteers for being the 'heartbeat of the party’"
       },
       {
-        "headline": "Environment Minister Shares Local Snacks at International Climate Summit",
-        "body": "Minister for Sustainability and the Environment Grace Fu shared Singaporean snacks and traditional games with COP31 delegates in Turkey.\nThe lighthearted gesture sparked warm responses from international representatives attending the climate meetings.",
+        "headline": "Vietnamese Prime Minister welcomes Singapore Parliament Speaker",
+        "body": "Vietnam's Prime Minister officially received the Speaker of the Singaporean Parliament during his first official visit to the country.\nThe top-level bilateral meeting focused on strengthening ties between the two South East Asian nations.",
         "sources": [
           {
-            "name": "The Independent SG",
-            "url": "https://theindependent.sg/i-think-you-need-to-export-that-environment-minister-grace-fu-shared-singapore-snacks-games-with-cop-delegates-in-turkey"
-          }
-        ],
-        "title": "'I think you need to export that' — Environment Minister Grace Fu shared Singapore snacks & games with COP delegates in Turkey"
-      },
-      {
-        "sources": [
-          {
-            "name": "Oman Observer",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNkhPbzJCX05hWXNERkFBWUl4WGMzcEVDQmdJaFNhNGVOSHEwRFMxNEFncWs0MzExSXJ6NXdDTzF0RlJ1WVlCaTZKbnhWSE9mdFlVLWlwUjQ4SzFjS1ZxVWhUM1pZM094VTkya0w5TEtrS3RYMDVJYkpiMXkzb0p2cTNpcXFqYVlRY25DanlMX2dwZ2VtVkZsRmxwdU1IVFo0R0pZcXpVR3QyTWt60gFaQVVfeXFMTnlnSXN0U3lMVkRyeFd3TFAyUkNnQTFDUzR3ejRzRWJHYy1FX0tvVkFpbFhRaXQ3aUZmM01IZjE2a3d0d3FIT2JwUTZENGdrTXNfaUtZS1lMUm1n?oc=5"
+            "name": "en.qdnd.vn",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2RYTGhNQWJHa21ab0ltemdEVHJCb0kyNDFYTjRyZEw3eE5ZTFdLbjFCbWxjSmtsaklMX1AzaTl0dmdYYUdES0FtbTV6V0R1dVBhamZJRmhfY2hoXzdjbVVLYU9pejcyQ1h4LU1FQ3lTQXVGUUc2TThQcHRfQ0F0cUtZRkN5ajVXdEgzcWNWb2FuZVVOc1g2amVoOUpPZFZuYWNEaTdUd0NTeVZwWThQWW5fcWhyNkVXNzdEa0RfR08?oc=5"
           },
           {
-            "name": "Muscat Daily",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONEYxZ20tYUFMUGRZQXNzZDNkaEptWEJiOVZhcEpfSjFsdzdROG42S3ZoX2p3MHlSYi1wMkpuNHNsbDAxd1FvMkJ2WUlPOWtzU3BvU1JFazQxSVBQamZTOUxXdDlZYkNYaUdpcFJpdmN6MWpyWG1SYjRxU0F6NTZqYm4tZE5SUVZsZ2RXbDJZNkRtRkFCcm9z?oc=5"
+            "name": "VOV.VN",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUWtVUEJrb0lvenlYbDg2YTRjVHNpTmFuUzAwVEFmdGtfYVlEU1hpdDNCcVZmJnprQWVWd2JTWkUyX0cxMjNlWHJNdUFuNjNFdi0wN3ZVbGRSaTFHdmVoZ1VTTUw0ZUJRdm5BSXdwT09nM0pMcFI5VWgxLVhTOEdqcFRFbEVzNkJYRXdLeUxGZHI5dGZBaWplWEgzTFFuZHRodkh6NWttTnFQOVMyMjkyc3U1aWZ1aTVEdGNFRmFaSk5sUExuNy1mV041bXA?oc=5"
           }
         ],
-        "title": "Singapore President, Foreign Minister review regional issues",
-        "headline": "Singapore President, Foreign Minister review regional issues",
+        "title": "Vietnamese Prime Minister welcomes Singapore Parliament Speaker"
+      },
+      {
+        "sources": [
+          {
+            "name": "VOV.VN",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUWtVUEJrb0lvenlYbDg2YTRjVHNpTmFuUzAwVEFmdGtfYVlEU1hpdDNCcVZmSnprQWVWd2JTWkUyX0cxMjNlWHJNdUFuNjNFdi0wN3ZVbGRSaTFHdmVoZ1VTTUw0ZUJRdm5BSXdwT09nM0pMcFI5VWgxLVhTOEdqcFRFbEVzNkJYRXdLeUxGZHI5dGZBaWplWEgzTFFuZHRodkh6NWttTnFQOVMyMjkyc3U1aWZ1aTVEdGNFRmFaSk5sUExuNy1mV041bXA?oc=5"
+          }
+        ],
+        "title": "Prime Minister welcomes Speaker of Singaporean Parliament on first official visit",
+        "headline": "Prime Minister welcomes Speaker of Singaporean Parliament on first official visit",
         "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "조선일보",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbUpiUkxZSUxnM2I2TE5PanlxSDFEZkNMQ3JmV1pManV5UlVlX3RMeVB6ekdERG9GTTRkVnZhc21ORk1lN0pzNWhncGNIekZLOFpmQTRkdUxya2RncllENXZQYk8yZHN6VU9NbG1xMWlOWGszQk11djNGcTBiVDZtTG9xdThMTnpx?oc=5"
+          }
+        ],
+        "title": "Interior Minister Nominee Han Jun-ho Apologizes for Misusing Parental Leave",
+        "headline": "Interior Minister Nominee Han Jun-ho Apologizes for Misusing Parental Leave",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/get-off-your-high-horse-netizens-say-some-malaysians-are-taking-a-maga-like-approach-to-rohingya-refugees"
+          }
+        ],
+        "title": "'Get off your high horse': Netizens say some Malaysians are taking a ‘MAGA-like’ approach to Rohingya refugees",
+        "headline": "'Get off your high horse': Netizens say some Malaysians are taking a ‘MAGA-like’ approach to Rohingya refugees",
+        "body": "MALAYSIA: Veteran activist Aziz Ismail, with Lawyers for Liberty and Mandiri,"
       }
     ],
     "juicy_hk": [
       {
-        "headline": "河套香港園區批出六幅用地 總中標價逾12億港元",
-        "body": "河套香港園區最新批出五幅創科用地及一幅人才公寓用地，總中標金額超過12億港元。",
+        "headline": "詐騙集團骨幹潛逃23年回港被捕 認串謀騙房委會及渣打按揭判囚35個月",
+        "body": "一名67歲詐騙集團骨幹成員涉及在2001至2003年間招攬35名傀儡，透過虛假僱傭合約及薪金證明向房委會及渣打銀行詐騙逾500萬元貸款。\n被告於2003年被捕後棄保潛逃，直至去年2月回港時被拘捕起訴，於區域法院承認兩項串謀欺詐罪，被判處監禁35個月。",
+        "tag": "奇案人情",
+        "raise": true,
+        "sources": [
+          {
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880763-20261208.htm"
+          }
+        ],
+        "title": "騙房委會及銀行貸款潛逃逾廿年回港被捕 詐騙集團骨幹囚35個月"
+      },
+      {
+        "headline": "太子40年老字號「榮記牛什粉麵」因市建局收購 將於12月30日結業",
+        "body": "位於太子的40年老字號麵店「榮記牛什粉麵」因受市建局重建項目收購影響，宣布將於12月30日正式離場結業。\n該店為當地著名老字號，結業消息引發街坊與食客的關注。",
+        "tag": "輕鬆",
+        "raise": true,
+        "sources": [
+          {
+            "name": "商業新聞 GN1",
+            "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxOUWNNMG10WDBtWjVZT2QyYWhyYXliMHJVUEtYM0lNbW1SeUhYWHoyTkFmcGkzcXNLWDhDS1NXenI3akRjTzNqbFBCUS1LUDBJU1_MRnpUNWtDTEtfWnlVS09ZbGlkd01KUXBqam1NX1lMYkFrWGFXRUUwZWMxRTJfczhySVBNSmlpLWswaWRFLVBtdmd6UlMtbXdjU0lVSjFvZWZhZWpzZ0lBd2VoMmdfWHpCRG0wYUdFdDZxMmRqQ0lFOUdfTmEtamNETExHNWdUQzNUWUdIem5TWHRGd3dUZ3ZUSWpSZTJzQ3dndGZHblVxX01tc1dxamNQLXBBdVg3S3pkT1_DMU1NRzFGeHlrNk9KdWNEeEZ4RVdDakpUZC1ZODBBYTdySy1iRmV1d3NnZEhoWTdHdVpyWU9FRnphWmt2OEstUjFSZUVVamYxSUpFQ3EyUV_UVmZsdWNaZG5oQU9BdXRvMmVDbnRKLWltRjFDUktfclAwVGdmNWNyUUVMMWJoODBiUnc4TjJZaWFhOWRFWUlQT250VENIQjRwUzNuQ0JfV196NmhvWi1Deko1SDd6WG1QcQ?oc=5"
+          }
+        ]
+      },
+      {
+        "headline": "政府批准三間巴士公司下月起加價 狗頭巴幅度達7.3%",
+        "body": "行政會議批准三間專營巴士公司調整票價，新票價將於明年1月3日起正式生效。\n九巴原申請加價16%，最終獲批加幅為7.3%，最高加幅航線達到9%。",
         "tag": "實用",
         "raise": true,
         "sources": [
           {
-            "name": "香港電台新聞網",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5d21BcC1JSXAyZGZGaUNCWDFvNnpnZXBrTTlBQVBHVllYbC1UcDVzQUd0T0ZkajhhX3NnX2M5WE1hRG5LdFVYLUV3ZU9FLXFhTG5NWFlmWGd6cGtqek9sWWwzcFpqNVR0LTB2TEJGTQ?oc=5"
+            "name": "HKFP",
+            "url": "https://hongkongfp.com/2026/12/08/hong-kongs-executive-council-approves-bus-fare-hikes-of-up-to-9-from-january-3/"
           }
         ],
-        "title": "河套香港園區批出五幅創科用地一幅人才公寓用地 總中標價12億"
+        "title": "Hong Kong’s Executive Council approves bus fare hikes of up to 9% from January 3"
       },
       {
-        "headline": "美西方發表人權聲明 特區政府表達強烈不滿及譴責",
-        "body": "美國等國發表針對中國人權狀況的聯合聲明，特區政府發出聲明表達強烈不滿與堅決反對。",
-        "tag": "敏感",
-        "raise": false,
+        "headline": "國泰航空調低客運燃油附加費 長途航班減至1191元",
+        "body": "國泰航空宣布由12月16日起降低多條航線的客運燃油附加費。\n往來北美、歐洲及中東等長途航班由1362元降至1191元，短途航班則由339元減至257元。",
+        "tag": "實用",
+        "raise": true,
         "sources": [
           {
-            "name": "信報網站",
-            "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPTDVNc0Nuakhud3NzR3otekhfcTdHLXhOb2RROU9fejhnVDRCLXUzTVBJRHh3a1BrU1pnZE5yd1FNaFZNRzREeEZ4N3FKNGpDU2lRYUQ5LWVBMlp0R3hld3NOY0ZCRkZSLVAwMGRTTHlHbk9Xc1RZbXRCQS1LaFdic3lrN1RUMlo0dEx2VFVCeWszeklHWk1wRTM2aFVkLW1SWnBhUGJiWEUtREVSdkx6Y0FMRHk3dW5xTnRrQnNSQmRYSVp4RUxOelROX0FTSHVKSmlibEIwVGx1Y3BJajJVQ3JlMjNIMXZTa1VEZUpPR2pXaUw4eVJZNmF6MkNQU1hPUGRsaHd0dExaMkZwWDJRcGRuZ1NHV2dZMmhVamZqTlNHUlJjM2VzSy1nY0w3UUdpQzJWOVVhUXZ1UllDQ0tQN0gwMA?oc=5"
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1880773-20261208.htm"
           }
         ],
-        "title": "特區政府強烈譴責美西方所謂人權聯合聲明"
-      },
-      {
-        "sources": [
-          {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2d3hLemxPZDVpR2hkblZGTEQ0ekRBbHdYZnBLSnhmYUZpUy1fVjdSQ3BkNDhfcEdfNXVJTmVhMnRzdWpwN0I4Yi1uUkExSl9PTEJYQUQtRGhqbWVURGdYU1JrXzFiUzB4VFM3eHJQOVdodjdGNkhkd2o0R2E?oc=5"
-          }
-        ],
-        "title": "AASTOCKS 財經新聞- 即市新聞",
-        "headline": "AASTOCKS 財經新聞- 即市新聞",
-        "body": ""
+        "title": "國泰航空本月16日起調低多條航線客運燃油附加費"
       },
       {
         "sources": [
           {
             "name": "Yahoo 財經",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xV2xCNWxURkx0bDdVRElwYUpNcm9XTzdCbURMVzloc3k2RVZQd2ZKTjA0c2pjUElvMkMtS3ZfdjNKU0RtdUNzMExMUlVjYzMtdVZTZ0xHWFg5X1R6WXByR05MUU4?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aSjBZcjlGNndvZWxzNFpiT2V5Z3lnNTRmU0djSXYzWjFEN2s2UGoyZTIyOVA3akYtQ1FRUDVWU09mVi1XbENDc1l0RVlvdzIxM09iWlBFMTZRNDhwOWxQTnVwTHF5U1B0SHRvUw?oc=5"
           }
         ],
-        "title": "NOW Dec 2026 192.000 call (NOW261218C00192000) 股價、新聞、報價和記錄",
-        "headline": "NOW Dec 2026 192.000 call (NOW261218C00192000) 股價、新聞、報價和記錄",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "www.hkcna.hk",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FLXlzWTc0VG9WSTA5VlY1MnNVRm5VYUFsY3oxRXhYdFBIYmFxUkQ0d3dYVENPeWdSTlNHVTJxRFhhTEJXTHk1clJEOWlfRHRkN3dSb2VTZGZOXzIxNTlhNkJjREk4RlZJTzlIcjZuOA?oc=5"
-          },
-          {
-            "name": "香港電台新聞網",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kRTNRUVQ3UERwOXhoYzVVQ3VBUjh2aGc5b2gzODdZa1dEeG5oTHhDT2ZkSVA2NXMwNVQ3MDdWU2l1aXBvczlUeUE5cUpHSGtoQ0dlb1pxcnFyQjIybXF2RGJTREVQU2NPWlhCeDJNMA?oc=5"
-          },
-          {
-            "name": "信報網站",
-            "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPTDVNc0Nuakhud3NzR3otekhfcTdHLXhOb2RROU9fejhnVDRCLXUzTVBJRHh3a1BrU1pnZE5yd1FNaFZNRzREeEZ4N3FKNGpDU2lRYUQ5LWVBMlp0R3hld3NOY0ZCRkZSLVAwMGRTTHlHbk9Xc1RZbXRCQS1LaFdic3lrN1RUMlo0dEx2VFVCeWszeklHWk1wRTM2aFVkLW1SWnBhUGJiWEUtREVSdkx6Y0FMRHk3dW5xTnRrQnNSQmRYSVp4RUxOelROX0FTSHVKSmlibEIwVGx1Y3BJajJVQ3JlMjNIMXZTa1VEZUpPR2pXaUw4eVJZNmF6MkNQU1hPUGRsaHd0dExaMkZwWDJRcGRuZ1NHV2dZMmhVamZqTlNHUlJjM2VzSy1nY0w3UUdpQzJWOVVhUXZ1UllDQ0tQN0gwMA?oc=5"
-          }
-        ],
-        "title": "香港特區政府強烈譴責美國等國發表所謂中國人權狀況聯合聲明",
-        "headline": "香港特區政府強烈譴責美國等國發表所謂中國人權狀況聯合聲明",
+        "title": "NOW Dec 2026 149.000 put (NOW261204P00149000) 互動股市圖表",
+        "headline": "NOW Dec 2026 149.000 put (NOW261204P00149000) 互動股市圖表",
         "body": ""
       }
     ],
     "juicy_sg": [
       {
-        "headline": "Employer Lends S$21,850 to Filipino Helper for Family Debts",
-        "body": "A Singaporean employer earned internet praise after lending S$21,850 to his domestic helper to pay off family medical and repair bills over three years.",
-        "tag": "human interest",
+        "headline": "Two Singaporeans Suspected of Loan Shark Syndicate Arrested in Bali and Deported",
+        "body": "Two Singaporean men were detained by Indonesian authorities in Bali on October 22 over suspected involvement in an illegal moneylending syndicate.\nThe suspects were deported back to Singapore where they face police investigation for preying on local victims.",
+        "tag": "scandal",
         "raise": true,
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/singaporean-employer-lends-helper-s-21-850-to-cover-her-debts"
+            "url": "https://theindependent.sg/2-singaporean-men-believed-to-be-part-of-an-unlicensed-moneylending-syndicate-deported-from-indonesia"
+          },
+          {
+            "name": "The Straits Times",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUUZFTHJMQVl5b1N2WlpPWHZYZEp1T3hXVTFFSG9VN0JVY3FJZHdiSHlOdlRPb2RTYkE4bGd6T2hxOEkzd2hQX1VNb2dMLWVmT1JfOU1lZkVxRnFIbW1jSERvYkVNQVBnLVZzMGotZm5YalgtMkRsNWlPbnNKWVYtWVpCckJxalYtd1duNE9FSV9LeUVtN29uMVJiSDZKa2xZLVYtUlNPSEZQWUhOVVZRNmRsdXl5WllVVmZpX2dEaUg4NHB6Z0lyeFlXU2pPQWFmMFlyYkV3?oc=5"
           }
         ],
-        "title": "Singaporean Employer Lends Helper S$21,850 to Cover Her Debts"
+        "title": "2 Singaporean men believed to be part of an unlicensed moneylending syndicate deported from Indonesia"
       },
       {
-        "headline": "35,000 Travellers Fined S$8.3M for Undeclared Goods",
-        "body": "Customs authorities fined nearly 35,000 travellers a total of S$8.3 million for bringing undeclared items into Singapore, ranging from luxury gifts to ceiling fans.",
+        "headline": "Nearly 35,000 Travelers Fined S$8.3 Million for Undeclared Goods at Singapore Checkpoints",
+        "body": "Customs authorities penalized almost 35,000 travelers a collective total of S$8.3 million for failing to declare imported items.\nThe confiscated undeclared goods brought into Singapore included luxury gifts, ceiling fans, and commercial merchandise.",
         "tag": "practical",
         "raise": true,
         "sources": [
           {
             "name": "Must Share News",
             "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRaFgzV0U3TzR6SThnVDYzSWRRV3FPbHoyeDhEYVBKeWpuVFRYNzJOT1l4dml6ajBzWmlVLXJ6T1F3ZzJrMERUNVJZN0FWejUyd2ZXVlh3cE5ZaGthZnZROHdMRmFQNGZJd1VXYkNsUUNpUdIBckFVX3lxTFBRaFgzV0U3TzR6SThnVDYzSWRRV3FPbHoyeDhEYVBKeWpuVFRYNzJOT1l4dml6ajBzWmlVLXJ6T1F3ZzJrMERUNVJZN0FWejUyd2ZXVlh3cE5ZaGthZnZROHdMRmFQNGZJd1VXYkNsUUNpUQ?oc=5"
+          },
+          {
+            "name": "Goody Feed",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVU1SX2R1UTNieURqOWdRRTdUX2QzTmtval80VVZlemRSQUU0QXRtQy01c2FscDdfRkhNbG8wdXN1Y0w3UFdkRGtsZU51MWsyaWYyZnBrZExHUUM1UU1mSGt5T1FtT0R3SGg0aVdrVUVxTFhtdk1vTHdRT3BtYXhMZ0pON2ZEaDVZZXFtVEVPaVNmaVE1c3NyU284VDBDdWF6LUJmb2oxQksxSllfcmNTWFBiQjZEN1U4aDRic3hXMA?oc=5"
           }
         ],
         "title": "35,000 travellers fined S$8.3M for bringing undeclared items into S’pore, including ceiling fans & tr ..."
       },
       {
-        "headline": "Briton Fined S$5,000 for Molesting Woman at F1 Event",
-        "body": "A British tourist was ordered to pay a S$5,000 fine in court after pleading guilty to molesting a woman during the Singapore F1 Grand Prix concert.",
+        "headline": "British Man Fined S$5,000 for Molesting Woman at Singapore Grand Prix",
+        "body": "A British national was handed a S$5,000 fine by a Singapore court for molesting a woman during the Formula 1 Singapore Grand Prix concert.\nThe incident occurred in the crowd during the high-profile sporting event.",
         "tag": "scandal",
         "raise": true,
         "sources": [
           {
+            "name": "Malay Mail",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdmJWVGZEZGNZSFAtX3llYmhBZ0lIUURtVTEtbm5EbG51YXE5WXRUNzh6Wk1FbkZIZTdVcWN0M0x4OVd3cUwtNkF0VWFQcnA1LXNiSmtESG9yc255ajJISDFzUGVvOHFxUWVuQ19ncy13ZWYzbGIxRFNxNi1uZGx4OWQzeEdGVWRLT29WMFlsU2JDeGN5VzdsSUdMVkdOMUVPSlZKMTBUUHp0c3cwdmZYNTN3NDE3QlQ5OW01RVZsT0gyZ0VN0gHKAUFVX3lxTE9mRnUtRk5LT1IyQ2U4Rxy9ld1FSG1oRUZkdXh5eW4zcnJVM0hoblBjU1d2STQtZTVnTDJuUlJHbHA1Qm9ZVEVXUzNhNkZ5ZW5FUXFyUjd0cTF5ekxjVnJta3pjUnJhUGhPVDVjUW9RbnZYcUxmd2c2a2ZRaDRkX0dOSnczUGNtN2dBMUNfV0dIbVF2LXprcjFFS3RSOFZwQzE0TVVyV28xZ0JyM19mYzhHSnkyQnpzNXl6TnlSYndHWWN5RXVLQmlGT2c?oc=5"
+          },
+          {
             "name": "联合早报",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY05DTWtwQXY5akR0Ynp1aHVBeFhDX01TS2Zmb0xqQ1RBbUFoU28xamVfcEx4eF9pVEkzXzUyb0NpY0NNSklfZlI5Yzl2S0swczF2d2tFY0UzTEN6VHl2VEFIVEtjaWJJQXFoUTdld1ZIQ2ZyT2dzbEVncjMzQThuNDM4b0dyWmRxNlh5SHBxSWxHem94N2ZEWHNMYkgyUUh0ZTRF?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY05DTWtwQXY5akR0Ynp1aHVBeFhDX01TS2Zmb0xqQ1RBbUFoU28xamVfcEx4eF9pVEkzXzUyb0NpY0NNSklfZlI5Yzl2S0swczF2d2tFY0UzVEN6VHl2VEFIVEtjaWJJQXFoUTdld1ZIQ2ZyT2dzbEVncjMzQThuNDM4b0dyWmRxNlh5SHBxSWxHem94N2ZEWHNMYkgyUUh0ZTRF?oc=5"
           }
-        ]
+        ],
+        "title": "Briton fined $5,000 for molesting woman at F1 Singapore Grand Prix"
       },
       {
-        "headline": "Woman Sentenced to 12 Months' Jail Over Yishun Toddler Car Crash",
-        "body": "A driver who hit a 3-year-old boy in Yishun three years ago, causing permanent disabilities, was sentenced to over 12 months in prison and a 7-year driving ban.",
-        "tag": "human interest",
-        "raise": true,
+        "sources": [
+          {
+            "name": "Thông tấn xã Việt Nam",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRXg2dktNR1V5U0drT2t6TFBaek11UXgtVmpIOWdCanFXeVhZS2t4cl9XSkFxallMc1IwdGhoTHNKYkFfbHg3LTBQam51a2c2aHE3empiRVF1NVZSYWFNOXI0TV9sanNJWHFKeDR5MGFISGY4SFpVUjRQbzk5X1NhQU8weV9DbzBobDdfX0ZKZVU0YmZlUEZOaWNrRnZQMWZWZEF6N08xV1Q3NGdud2ZMcjhVbw?oc=5"
+          },
+          {
+            "name": "en.qdnd.vn",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2RYTGhNQWJHa21ab0ltemdEVHJCb0kyNDFYTjRyZEw3eE5ZTFdLbjFCbWxjSmtsaklMX1AzaTl0dmdYYUdES0FtbTV6V0R1dVBhamZJRmhfY2hoXzdjbVVLYU9pejcyQ1h4LU1FQ3lTQXVGUUc2TThQcHRfQ0F0cUtZRkN5ajVXdEgzcWNWb2FuZVVOc1g2amVoOUpPZFZuYWNEaTdUd0NTeVZwWThQWW5fcWhyNkVXNzdEa0RfR08?oc=5"
+          },
+          {
+            "name": "Vietnam+ (VietnamPlus)",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOUt2X1hxMVZjZ29MdU5JUXB1VzZ4ZHFlQkZja00wM0RvUFpKSUtRdDdWd0g3OUdCQndtVW5tdHEwM0NlTmNXVVZQVXJNNHZWZ0J6Q2RBRjNJblZMdGRWZGFCZUZPdThTSWJva0tpMEloVERFZXR4YzVkUXV5R2FoU1V6YUg4Qk11b3J4dUk0U0RkTXVvSTExN2JUMzJaUHpmcnEzSmVSUURxUEJSUjBhVy1wZzRsTWY4V21LVG1MYlJYeGpfd2xMVUJRbmRUZw?oc=5"
+          }
+        ],
+        "title": "Top Vietnamese leader receives Singapore Parliament Speaker",
+        "headline": "Top Vietnamese leader receives Singapore Parliament Speaker",
+        "body": ""
+      },
+      {
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/12-months-jail-for-woman-who-knocked-3-year-old-boy-down-with-her-car-leaving-him-with-permanent-disabilities"
-          }
-        ],
-        "title": "12+ months' jail for woman who knocked 3-year-old boy down with her car, leaving him with permanent disabilities"
-      },
-      {
-        "headline": "South Korean Minister Nominee Apologizes for Remarks on Singaporeans",
-        "body": "Interior Minister nominee Han Jun-ho apologized publicly after past derogatory remarks describing Singaporeans resurfaced online.",
-        "tag": "sensitive",
-        "raise": false,
-        "sources": [
+            "url": "https://theindependent.sg/2-singaporean-men-believed-to-be-part-of-an-unlicensed-moneylending-syndicate-deported-from-indonesia"
+          },
           {
-            "name": "The Independent SG",
-            "url": "https://theindependent.sg/would-be-south-korean-minister-apologises-after-calling-singaporeans-the-filthiest-people-in-the-world"
+            "name": "The Straits Times",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUUZFTHJMQVl5b1N2WlpPWHZYZEp1T3hXVTFFSG9VN0JVY3FJZHdiSHlOdlRPb2RTYkE4bGd6T2hxOEkzd2hQX1VNb2dMLWVmT1JfOU1lZkVxRnFIbW1jSERvYkVNQVBnLVZzMGotZm5YalgtMkRsNWlPbnNKWVYtWVpCckJxalYtd1duNE9FSV9LeUVtN29uMVJiSDZKa2xZLVYtUlNPSEZQWUhOVVZRNmRsdXl5WllVVmZpX2dEaUg4NHB6Z0lyeFlXU2pPQWFmMFlyYkV3?oc=5"
           }
         ],
-        "title": "Would-be South Korean minister apologises after calling Singaporeans 'the filthiest people in the world'"
+        "title": "2 Singaporean men believed to be part of an unlicensed moneylending syndicate deported from Indonesia",
+        "headline": "2 Singaporean men believed to be part of an unlicensed moneylending syndicate deported from Indonesia",
+        "body": "SINGAPORE: Two Singaporean men who were arrested and detaine d in Bali on Oct 22 have been deported by immigration author"
       }
     ]
   },
