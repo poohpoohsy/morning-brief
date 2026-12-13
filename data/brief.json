@@ -1,50 +1,43 @@
 {
-  "report_date": "Saturday, 12 December 2026",
-  "generated_at": "12 Dec 2026 05:40 HKT",
-  "generated_iso": "2026-12-12T05:40:01.346396+08:00",
+  "report_date": "Sunday, 13 December 2026",
+  "generated_at": "13 Dec 2026 17:16 HKT",
+  "generated_iso": "2026-12-13T17:16:39.162210+08:00",
   "build": {
-    "method": "gemini:gemini-3.6-flash",
+    "method": "gemini:gemini-3.8-flash",
     "log": [
       "Mute rules: 0 active (0 from issues)",
       "[work] 明報 經濟: HTTP 403 Forbidden",
       "[work] 明報 國際: HTTP 403 Forbidden",
       "[work] 明報 即時經濟: HTTP 403 Forbidden",
       "[work] Fintech News HK: HTTP 403 Forbidden",
-      "[work] 275 items after filtering",
+      "[work] 127 items after filtering",
       "[smalltalk_hk] 明報 經濟: HTTP 403 Forbidden",
       "[smalltalk_hk] 明報 國際: HTTP 403 Forbidden",
-      "[smalltalk_hk] 38 items after filtering",
+      "[smalltalk_hk] 19 items after filtering",
       "[smalltalk_sg] Workers' Party: HTTP 404 Not Found",
-      "[smalltalk_sg] 29 items after filtering",
+      "[smalltalk_sg] 19 items after filtering",
       "[personal_hk] 明報 港聞: HTTP 403 Forbidden",
       "[personal_hk] 明報 娛樂: HTTP 403 Forbidden",
       "[personal_hk] 明報 副刊: HTTP 403 Forbidden",
       "[personal_hk] 明報 即時港聞: HTTP 403 Forbidden",
-      "[personal_hk] 215 items after filtering",
+      "[personal_hk] 185 items after filtering",
       "[personal_sg] Workers' Party: HTTP 404 Not Found",
-      "[personal_sg] 25 items after filtering",
+      "[personal_sg] 11 items after filtering",
       "[juicy_hk] 明報 港聞: HTTP 403 Forbidden",
       "[juicy_hk] 明報 娛樂: HTTP 403 Forbidden",
       "[juicy_hk] 明報 副刊: HTTP 403 Forbidden",
       "[juicy_hk] 明報 即時港聞: HTTP 403 Forbidden",
-      "[juicy_hk] 516 items after filtering",
-      "[juicy_sg] 199 items after filtering",
+      "[juicy_hk] 483 items after filtering",
+      "[juicy_sg] 167 items after filtering",
       "HKMA liquidity: 100 sessions through 2026-12-11",
       "HIBOR fixing looked old (2026-11-30); trying another query",
       "HIBOR fixing looked old (2026-11-30); trying another query",
       "USD/HKD: HKMA series ends 2026-11-30; using the ECB reference rate through 2026-12-11",
-      "HKMA history: backfilled 1 sessions, 120 stored, latest 2026-12-11",
-      "Candidates sent: work=12, smalltalk_hk=12, smalltalk_sg=12, personal_hk=12, personal_sg=12, juicy_hk=12, juicy_sg=12",
-      "Prompt size: 59,653 characters",
+      "HKMA history: already current through 2026-12-11",
+      "Candidates sent: work=12, smalltalk_hk=12, smalltalk_sg=12, personal_hk=12, personal_sg=11, juicy_hk=12, juicy_sg=12",
+      "Prompt size: 57,740 characters",
       "Models available (v1beta): gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5",
-      "Model gemini-3.8-flash failed: The read operation timed out",
-      "Model gemini-3.7-flash failed: HTTP Error 503: Service Unavailable",
-      "Model used: gemini-3.6-flash",
-      "Model reply did not parse (Expecting ',' delimiter: line 448 column 2 (char 21818)); attempting repair",
-      "Repaired reply, kept 21,818 of 21,818 characters",
-      "[smalltalk_sg] model returned 3, topped up by 2 to 5",
-      "[juicy_hk] model returned 4, topped up by 1 to 5",
-      "[juicy_sg] model returned 4, topped up by 1 to 5",
+      "Model used: gemini-3.8-flash",
       "Talking points: from the model",
       "4 of 13 banks were not readable — shown as not checked, no number"
     ]
@@ -55,36 +48,36 @@
     "lines": [
       {
         "k": "跑步天氣",
-        "v": "今日 19–22°C（現時 19°C） · 降雨機會低 · 大致多雲，有一兩陣雨"
+        "v": "現時 23°C · 大致天晴。明早市區最低氣溫約18度，新界再低兩三度及普遍清涼。日間乾燥，最高氣溫約23度。吹和緩北至東北風，晚間風勢漸轉清勁"
       },
       {
         "k": "",
-        "v": "空氣質素 一般 1–2（低）／路邊 2（低）；預測 今日上午、今日下午 低至中"
+        "v": "紫外線 0.4（低） · 空氣質素 一般 2–3（低）／路邊 3（低）；預測 明日上午、明日下午 低至中"
       },
       {
         "k": "提示",
         "v": "天氣大致適合戶外跑。"
       },
       {
-        "k": "今個週末",
-        "v": "12月12日（六）19–22°C，大致多雲，有一兩陣雨；12月13日（日）20–24°C，大致多雲，有幾陣驟雨，能見度較低"
+        "k": "下週末",
+        "v": "12月19日（六）14–21°C，氣溫逐步下降；12月20日（日）12–16°C，大致多雲"
       }
     ],
-    "tmin": 19,
-    "tmax": 22,
-    "current_temp": 19,
-    "rain_chance": "低",
-    "today_text": "大致多雲，有一兩陣雨",
+    "tmin": null,
+    "tmax": null,
+    "current_temp": 23,
+    "rain_chance": null,
+    "today_text": "大致天晴。明早市區最低氣溫約18度，新界再低兩三度及普遍清涼。日間乾燥，最高氣溫約23度。吹和緩北至東北風，晚間風勢漸轉清勁",
     "warnings": [],
-    "uv": null,
-    "uv_desc": null,
-    "aqhi": "一般 1–2（低）／路邊 2（低）；預測 今日上午、今日下午 低至中",
+    "uv": 0.4,
+    "uv_desc": "低",
+    "aqhi": "一般 2–3（低）／路邊 3（低）；預測 明日上午、明日下午 低至中",
     "tip": "天氣大致適合戶外跑。",
-    "weekend_label": "今個週末",
-    "weekend": "12月12日（六）19–22°C，大致多雲，有一兩陣雨；12月13日（日）20–24°C，大致多雲，有幾陣驟雨，能見度較低",
-    "desc": "大致多雲，有一兩陣雨",
-    "hmin": 75,
-    "hmax": 95
+    "weekend_label": "下週末",
+    "weekend": "12月19日（六）14–21°C，氣溫逐步下降；12月20日（日）12–16°C，大致多雲",
+    "desc": "大致天晴。明早市區最低氣溫約18度，新界再低兩三度及普遍清涼。日間乾燥，最高氣溫約23度。吹和緩北至東北風，晚間風勢漸轉清勁",
+    "hmin": null,
+    "hmax": null
   },
   "hkma": {
     "available": true,
@@ -389,26 +382,59 @@
         "blurb": "Strategy, regulation, competition, virtual banks, HKMA and SFC, stablecoins and digital assets.",
         "items": [
           {
-            "point": "The HKMA raised its base rate by 25 basis points to 4.5% following the US Federal Reserve's rate hike.",
-            "so_what": "Tracks benchmark policy changes and defines capital cost limits for virtual banks.",
+            "point": "金管局轉數快（FPS）將於下周一起接通銀聯網絡，覆蓋全球40多個地區的二維碼本地與跨境支付，並將陸續邀請更多銀行接入。",
+            "so_what": "加快數字銀行App整合銀聯二維碼跨境支付能力，可直接拓展用戶出境消費場景並防止存戶交易流失至傳統大行。",
             "sources": [
               {
-                "name": "RTHK finance",
-                "url": "https://news.rthk.hk/rthk/en/component/k2/1881002-20261210.htm"
+                "name": "RTHK 財經",
+                "url": "https://news.rthk.hk/rthk/ch/component/k2/1881205-20261211.htm"
               }
             ],
-            "title": "HKMA raises base rate by 0.25pc, in line with US Fed"
+            "title": "轉數快接通銀聯 金管局冀提高支付效率"
           },
           {
-            "point": "HKMA and UnionPay International are launching 'FPS x UnionPay QR Code Payment' next Monday with 9 participating banks.",
-            "so_what": "Presents a strategic threat to retail digital bank apps if participation is delayed, but opens cross-border merchant enablement opportunities.",
+            "point": "人民銀行與澳門金管局下周一推出跨境支付通，提供澳門元及人民幣雙向即時跨境轉帳，首階段納入22間兩地銀行。",
+            "so_what": "大灣區跨境結算基礎設施正加速整合，數字銀行需評估未來對接多邊即時支付網絡的系統準備與監管合規要求。",
             "sources": [
               {
-                "name": "AAstocks",
-                "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PRDU2TUhXUnBNdTk3SUFhc2ZDSWNpOGd0ZmszSmwxeVNHMGN0bHhkUkxiVW9iMUpNb2JUYmJKLVJCOG9nUHlzekZyM09YOVV0X043OGZkcGFrVDN1SW1HdDNTb0hYTWNvaWs1VXZJOWJTOFk?oc=5"
+                "name": "RTHK 財經",
+                "url": "https://news.rthk.hk/rthk/ch/component/k2/1881200-20261211.htm"
               }
             ],
-            "title": "金管局與銀聯國際下周一推「轉數快x銀聯二維碼支付」初期9家銀行參與"
+            "title": "內地與澳門跨境支付通下星期一推出"
+          },
+          {
+            "point": "政府推動社區AI保安掃描並接獲600間企業申請，同時要求各局建立加密資產清單以防禦AI網絡攻擊。",
+            "so_what": "監管機構對科技防護與加密架構的關注升溫，數字銀行應主動盤點自身API與加密資產以符合潛在更嚴格的資安核查。",
+            "sources": [
+              {
+                "name": "RTHK 本地",
+                "url": "https://news.rthk.hk/rthk/ch/component/k2/1881318-20261213.htm"
+              }
+            ],
+            "title": "孫東稱約600企業申請AI掃描計劃 政府要求各部門建加密清單"
+          }
+        ]
+      },
+      {
+        "id": "business",
+        "label": "Business heads",
+        "blurb": "Product, customer and market moves by competitors.",
+        "items": [
+          {
+            "point": "本港銀行面對加息環境提早推出按揭優惠爭取買家，惟二手樓價指數CCL按周續跌0.59%創近7個月新低。",
+            "so_what": "樓市交投淡靜且同業積極以優惠搶客，數字銀行若推廣按揭或抵押貸款業務，在定價與信貸審批上將面臨更大競爭與估值壓力。",
+            "sources": [
+              {
+                "name": "香港經濟日報HKET",
+                "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNVWRSNmJ0VmdpakQ3MG9UTC1HbVQtOGN1NVhFcFAza2JmY1BfNEFNRUZyR2pDbFUzRXRFNWUxeGQzQWQ2MmpTamIwVDZOYldXcWQyLXF3YWMxWHBkZ3haam80ellCNHdHQWdtMW1ZVEpCTHNoVjBSYkxkaDF4MGN5S3lWNzFrRXJkUVVWWGhiWnpZV2oyZjE1X2pxenk4dGRaaERJZkZaZlBoWUZ6OU05Z0s5dVdaWkpUWFhLbzAwbUFZU3R3bVpDOU9SN3had2IzekRrSXBvR0p3WE1pMzBWNHBnRGZteEh0cTZtYU42N2RTS3hTRVE2OFNSejY2Y2NsWFRTVWhVVWw0Z0VzQURwb01GRlBhRjQ2?oc=5"
+              },
+              {
+                "name": "RTHK 財經",
+                "url": "https://news.rthk.hk/rthk/ch/component/k2/1881182-20261211.htm"
+              }
+            ],
+            "title": "港息加幅溫和 銀行早推按揭優惠拆招"
           }
         ]
       },
@@ -418,15 +444,41 @@
         "blurb": "Rate moves, liquidity, deposit competition and promo trends.",
         "items": [
           {
-            "point": "HSBC, Bank of China (Hong Kong), and Standard Chartered raised lending and savings interest rates following the HKMA rate hike.",
-            "so_what": "Increases pressure on digital bank deposit funding costs and forces a review of prime-linked lending margin repricing.",
+            "point": "受美國連環加息影響，本港12間銀行上調港元定存息率，富邦12個月期達3.75厘，兩年期提供3.6厘。",
+            "so_what": "零售市場鎖定長息的存款爭奪加劇，數字銀行需評估負債端資金成本及存款續存率，精準調整存息策略以留住核心資金。",
             "sources": [
               {
-                "name": "RTHK finance",
-                "url": "https://news.rthk.hk/rthk/en/component/k2/1881052-20261210.htm"
+                "name": "香港經濟日報HKET",
+                "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRjV1THlfUExza3VIajVBZ1h4dFlZV1hVUXJSOUJnREtHOWRpV2VkY3ZnVm5WSF9YODVJQUtvZUYwUmdLbktLN1E5Q0ppRUo1clpnRWtRU3Q5LWxBQWlLdGRmTERoZVZxVTlrZ1A1Y1JyOGlUdm1BNTBJS21WS1Q4QmhMeUxOaXRtZkE?oc=5"
+              },
+              {
+                "name": "銀行新聞 GN1",
+                "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNT2VqOGtjaVhLejVKT3dVa085T19KQjVfNV9IN1RxV2cwQ2JFV25yZkNyVGxKOEVwcVE0Q0llM01STFpMQkYwU2trMGROMV9KN05OWW1RVldhX1JwMDBlU1JRZlNyT0o4dmhzYlNkcGNyak1fYXJUMnRnNnFpa3BaTFV2X2xaYjhHNFcyMHcwWThsMVg4ZEJ0ZHVfaE9oaWVaS3A0dUx5YVYyQ0stWG9iRVpaV1ZwbzliVFAxYmpEYVlVczliUlJ0ZW51LUx6aWprT1RUSXRxd2RqUzVPQTlyMDJaVlNTZEtDMGdHZEtkcmdmN0hmWTd5dUs5bWswLUJVeTdrbVF6RHNLd1FGOGVqT2MzRVBvbHVIcTZENHJzaFBiN2M0dWFKY3BBWUZ6VlU0akI0aEc5UEpGRmtkYUxQQjA0Sm9CTlZMLUZtSWNrd1VjYlZ1WEIyTi01eXF0aVg4UnEwUjNDWWtBX2k0UmwwalAtTTZTVGdXN2dvWTM0czN5VlV1MlJ3MjlNLU5fLTZzblJvbEY0YkxMc1NiNHctelpjWFJDMUhHRDFBRFBhXzJScEh3NlFNZVBlb3o4V3o3UUQ5LUMwaFV0ZXJrY2ZlTktqOA?oc=5"
               }
             ],
-            "title": "Leading local banks raise interest rates"
+            "title": "【港元定存2026】12月最新高息比較：富邦1年3.75厘稱冠 12間銀行加息、4大行及數字銀行利率一覽"
+          },
+          {
+            "point": "美債孳息率顯著回調，10年期國債息跌穿4.9厘至4.853厘，美元指數一度失守105關口。",
+            "so_what": "美元流動性指標與長端利率高位波動，財資部在美債配置及久期管理上應靈活應對利率急跌帶來的再投資收益變化。",
+            "sources": [
+              {
+                "name": "RTHK 財經",
+                "url": "https://news.rthk.hk/rthk/ch/component/k2/1881241-20261212.htm"
+              }
+            ],
+            "title": "美元指數曾失守105 10年期債息跌穿4.9厘"
+          },
+          {
+            "point": "在岸人民幣兌美元跌至6.6785創個半月新低，外部美元強勢但年底結匯需求提供局部抗跌力。",
+            "so_what": "外匯及跨境人民幣資金流向受季節性結匯支撐，財資部需留意存戶在離岸/在岸人民幣兌換時的流動性擺布與匯率敞口。",
+            "sources": [
+              {
+                "name": "RTHK 財經",
+                "url": "https://news.rthk.hk/rthk/ch/component/k2/1881199-20261211.htm"
+              }
+            ],
+            "title": "在岸人民幣兌美元創逾1個半月新低"
           }
         ]
       }
@@ -676,83 +728,60 @@
     "work": [
       {
         "zh": [
-          "金管局隨美聯儲加息0.25厘",
-          "基本利率即時上調至4.5厘",
-          "餘偉文指香港金融市場運作有序"
+          "轉數快下周一接通銀聯網絡",
+          "用戶掃碼可於全球逾40地支付",
+          "金管局稱將續邀更多銀行接入"
         ],
-        "en": "The Hong Kong Monetary Authority raised its base rate by 25 basis points to 4.5 percent, tracking the US Federal Reserve's rate hike. HKMA Chief Executive Eddie Yue stated that Hong Kong's monetary and financial markets continue to operate in an orderly manner following the move.",
+        "en": "The HKMA announced that the Faster Payment System (FPS) will connect with UnionPay starting next Monday. Users of participating banks will be able to make local and cross-border payments across more than 40 destinations by scanning UnionPay QR codes. The HKMA noted high demand for cross-border payments and plans to onboard more banks.",
         "sources": [
-          {
-            "name": "RTHK finance",
-            "url": "https://news.rthk.hk/rthk/en/component/k2/1881002-20261210.htm"
-          },
-          {
-            "name": "The Standard (HK)",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTlE4LWV2ZllpWkVKNnRkZ0xQc3gzREpHRWhjRm1pdjd4R2dKLTdJYW54Rm5vbkVFU3N1MzFpM2tYX0VaT1JXbU5NUkFnaHdjVDNpcnFGalhJYnlyMlh0OURyQ2lfSEtxMXVhaEF2bEdQYktVNnlDY0o5bEF0aGNBaDIyRnNRVTdhU0lJYXVFSV9XWXNEcVVNdWNfVTRBQ2I2dDJlQ1RZZUpQOVB3?oc=5"
-          }
-        ],
-        "title": "HKMA raises base rate by 0.25pc, in line with US Fed"
-      },
-      {
-        "zh": [
-          "金管局夥銀聯推二維碼支付服務",
-          "下周一推出由初期9家銀行參與",
-          "用戶可於全球40多地進行跨境支付"
-        ],
-        "en": "The HKMA and UnionPay International will launch the FPS x UnionPay QR code payment service next Monday, initially involving nine participating banks. The service allows bank app users to scan UnionPay or merchant partner QR codes for local and cross-border payments across more than 40 destinations.",
-        "sources": [
-          {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PRDU2TUhXUnBNdTk3SUFhc2ZDSWNpOGd0ZmszSmwxeVNHMGN0bHhkUkxiVW9iMUpNb2JUYmJKLVJCOG9nUHlzekZyM09YOVV0X043OGZkcGFrVDN1SW1HdDNTb0hYTWNvaWs1VXZJOWJTOFk?oc=5"
-          },
           {
             "name": "RTHK 財經",
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1881205-20261211.htm"
           }
         ],
-        "title": "金管局與銀聯國際下周一推「轉數快x銀聯二維碼支付」初期9家銀行參與"
+        "title": "轉數快接通銀聯 金管局冀提高支付效率"
       },
       {
         "zh": [
-          "滙豐中銀渣打跟隨上調存款及貸款利率",
-          "滙豐自2023年以來首次調升最優惠利率",
-          "滙豐上調按揭回贈至1.58%"
+          "內地與澳門跨境支付通下周一推",
+          "提供澳元及人民幣雙向即時轉帳",
+          "首階段共有22間兩地銀行參與"
         ],
-        "en": "Major Hong Kong banks including HSBC, Bank of China (Hong Kong), and Standard Chartered raised interest rates following the US Fed hike, with HSBC hiking its prime lending and savings rates for the first time since 2023. HSBC also raised its cash rebate to 1.58% to counter the impact on home buyers and defend market share against smaller banks.",
+        "en": "The People's Bank of China and the Monetary Authority of Macao announced the launch of the Cross-boundary Payment Connect next Monday. The service will enable two-way instant fund transfers in MOP and RMB between residents and businesses. A total of 12 Macao banks and 10 Mainland banks will take part in the initial phase.",
         "sources": [
           {
-            "name": "RTHK finance",
-            "url": "https://news.rthk.hk/rthk/en/component/k2/1881052-20261210.htm"
+            "name": "RTHK 財經",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881200-20261211.htm"
+          }
+        ],
+        "title": "內地與澳門跨境支付通下星期一推出"
+      },
+      {
+        "zh": [
+          "美國連環加息促使港銀爭取長存",
+          "富邦1年期港元定存報3.75厘",
+          "市場12間銀行相繼上調定存息"
+        ],
+        "en": "Hong Kong banks are competing aggressively for long-term deposits following interest rate hikes in the US. Fubon Bank is offering up to 3.75% on 12-month HKD fixed deposits, with two-year terms reaching 3.6%. Across the market, 12 banks have raised fixed deposit rates, with digital and major retail banks adjusting yields.",
+        "sources": [
+          {
+            "name": "香港經濟日報HKET",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRjV1THlfUExza3VIajVBZ1h4dFlZV1hVUXJSOUJnREtHOWRpV2VkY3ZnVm5WSF9YODVJQUtvZUYwUmdLbktLN1E5Q0ppRUo1clpnRWtRU3Q5LWxBQWlLdGRmTERoZVZxVTlrZ1A1Y1JyOGlUdm1BNTBJS21WS1Q4QmhMeUxOaXRtZkE?oc=5"
           },
           {
-            "name": "星島頭條",
-            "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxQSU96OGZ6SWg5bHZaRUtpUHdJRk8tZ29DZ3JyMU1oWU11UFV0SkJjMEoyRDRrT2JsRVZkTTVqM2haLUVUVGUtR3NkaGtvUDNQMjNLcEs5SHQzMkRadGlkQVJfSGZLdkdzbU1NbFFWdDVDZmFFZ3VCLTNqQkQzV3BkbGZFbFlCQ1RWcF9tVkZTaTVTR0dtaHhmT0VpQ0hxN2dwQWtzbmJhVFdvc1pIaEdzWDJxcVQ3alE3MVJiYTZTeXBIX0t3UG1abG4wVzRZczFyR3JaTDZQQ3JKZjBOb0xTckdKalI0WVFZaEhSUEpobmFQNXVWVXJaNlBnYVc4UTNRLV9QbTN4bzRJMC14OHhtdnBlY25ESEYtTkJSSVpJTDJNeFJOYnMzNWlfb3FlU2NoMzVmU3ZDX0ZwY2drV3lWaEh1QWViajRNdkxWUk9seFNVUzY5VGNPdHBSMTFWNFJsd0lfYkFZVV9seXlucW1uVWgxVHp5ZUM2Z0JvM2E5LWFiYXFWOG42azduQmlBX0VjaEE1S2h2dHhBMGNhTnFqRFhTanBLazgtVWRNbmxCcFFFWE13YkVTSFBEcEI?oc=5"
+            "name": "銀行新聞 GN1",
+            "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNT2VqOGtjaVhLejVKT3dVa085T19KQjVfNV9IN1RxV2cwQ2JFV25yZkNyVGxKOEVwcVE0Q0llM01STFpMQkYwU2trMGROMV9KN05OWW1RVldhX1JwMDBlU1JRZlNyT0o4dmhzYlNkcGNyak1fYXJUMnRnNnFpa3BaTFV2X2xaYjhHNFcyMHcwWThsMVg4ZEJ0ZHVfaE9oaWVaS3A0dUx5YVYyQ0stWG9iRVpaV1ZwbzliVFAxYmpEYVlVczliUlJ0ZW51LUx6aWprT1RUSXRxd2RqUzVPQTlyMDJaVlNTZEtDMGdHZEtkcmdmN0hmWTd5dUs5bWswLUJVeTdrbVF6RHNLd1FGOGVqT2MzRVBvbHVIcTZENHJzaFBiN2M0dWFKY3BBWUZ6VlU0akI0aEc5UEpGRmtkYUxQQjA0Sm9CTlZMLUZtSWNrd1VjYlZ1WEIyTi01eXF0aVg4UnEwUjNDWWtBX2k0UmwwalAtTTZTVGdXN2dvWTM0czN5VlV1MlJ3MjlNLU5fLTZzblJvbEY0YkxMc1NiNHctelpjWFJDMUhHRDFBRFBhXzJScEh3NlFNZVBlb3o4V3o3UUQ5LUMwaFV0ZXJrY2ZlTktqOA?oc=5"
           }
         ],
-        "title": "Leading local banks raise interest rates"
+        "title": "【港元定存2026】12月最新高息比較：富邦1年3.75厘稱冠 12間銀行加息、4大行及數字銀行利率一覽"
       },
       {
         "zh": [
-          "美聯儲加息0.25厘並預示明年繼續加息",
-          "政策制定者維持遏抑通脹立場",
-          "未理會美國總統特朗普的降息要求"
+          "瑞銀料明年港新股集資衝全球三甲",
+          "全年集資總額料達三千多億元",
+          "恒指明年有望重返26000點"
         ],
-        "en": "The US Federal Reserve raised interest rates by 25 basis points and signaled further rate hikes next year. Fed policymakers pressed ahead with efforts to contain inflation, pushing back against demands for rate cuts from US President Donald Trump.",
-        "sources": [
-          {
-            "name": "RTHK finance",
-            "url": "https://news.rthk.hk/rthk/en/component/k2/1880953-20261210.htm"
-          }
-        ],
-        "title": "US Fed raises rates, sees more hikes coming"
-      },
-      {
-        "zh": [
-          "瑞銀預計明年港股升至26000點",
-          "估算新股集資額達3000億至3500億元",
-          "明年A加H股上市數量或因監管因素減少"
-        ],
-        "en": "UBS expects the Hang Seng Index to reach 26,000 points next year, with Hong Kong IPO fundraising projected at HK$300 billion to HK$350 billion, maintaining a top-three global rank. However, the bank noted that A+H dual listings may decline due to regulatory factors.",
+        "en": "UBS projects Hong Kong IPO fundraising could reach HK$300 billion to HK$350 billion next year, maintaining a top-three global ranking. The investment bank anticipates the Hang Seng Index could climb back to 26,000 points. UBS noted corporate interest in Hong Kong listings remains healthy, though A-plus-H listings may moderate due to regulatory considerations.",
         "sources": [
           {
             "name": "RTHK 財經",
@@ -763,204 +792,293 @@
       },
       {
         "zh": [
-          "歐洲央行行長拉加德呼籲加強AI網絡安全",
-          "指出量子計算機預期到來增加隱憂",
-          "央行加密系統須提升至防禦威脅級別"
+          "在岸人民幣兌美元創個半月新低",
+          "收報6.6785較上日跌65點子",
+          "美加息後強美元持續受結匯支撐"
         ],
-        "en": "European Central Bank head Christine Lagarde stated that the central bank must make its encryption systems as threat-proof as possible. She emphasized that rapid advances in artificial intelligence and the upcoming era of quantum computing are increasing security concerns.",
+        "en": "The onshore yuan closed at 6.6785 per US dollar, shedding 65 pips and marking a one-and-a-half-month low. Market participants attributed the move to continued strength in the US dollar following rate hikes. Year-end corporate FX settlement demand provided partial support against broader currency weakness.",
         "sources": [
           {
-            "name": "RTHK finance",
-            "url": "https://news.rthk.hk/rthk/en/component/k2/1880946-20261210.htm"
+            "name": "RTHK 財經",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881199-20261211.htm"
           }
         ],
-        "title": "ECB's Lagarde urges ramping up of security over AI"
+        "title": "在岸人民幣兌美元創逾1個半月新低"
+      },
+      {
+        "zh": [
+          "CCL按周跌0.59%創近七月低",
+          "四大分區及大型屋苑樓價齊跌",
+          "本港銀行加息影響將於月底反映"
+        ],
+        "en": "The Centa-City Leading Index fell 0.59% week-on-week to 156.93, hitting a near seven-month low as all eight component sub-indices slipped. Secondary property activity slowed amid stock market softness and buyer-seller impasses. The full impact of Hong Kong banks raising interest rates for the first time in over three years will begin to show in late December index prints.",
+        "sources": [
+          {
+            "name": "RTHK 財經",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881182-20261211.htm"
+          }
+        ],
+        "title": "本港二手樓價按周跌0.59% 創近7個月新低"
+      },
+      {
+        "zh": [
+          "油價下跌舒緩通脹美國債息急跌",
+          "十年期美債息跌穿4.9厘關口",
+          "美匯指數一度失守105水平"
+        ],
+        "en": "US Treasury yields declined alongside a sharp fall in oil prices, easing broader inflation concerns. The 10-year Treasury yield dropped nearly 8 basis points to slip below 4.9%, touching an intraday low of 4.853%. The US Dollar Index briefly fell below the 105 threshold before trimming its retreat to close down 0.2% at 105.47.",
+        "sources": [
+          {
+            "name": "RTHK 財經",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881241-20261212.htm"
+          }
+        ],
+        "title": "美元指數曾失守105 10年期債息跌穿4.9厘"
+      },
+      {
+        "zh": [
+          "港銀調升利率幅度維持溫和",
+          "業界提早推出按揭優惠吸客",
+          "二手樓市沙田有屋苑錄高位成交"
+        ],
+        "en": "Hong Kong lenders have enacted mild mortgage rate increases, prompting institutions to introduce fresh mortgage promotions to defend market share. Despite higher borrowing costs, isolated residential transactions such as a two-bedroom unit in Sha Tin Centre reached two-year price highs.",
+        "sources": [
+          {
+            "name": "香港經濟日報HKET",
+            "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNVWRSNmJ0VmdpakQ3MG9UTC1HbVQtOGN1NVhFcFAza2JmY1BfNEFNRUZyR2pDbFUzRXRFNWUxeGQzQWQ2MmpTamIwVDZOYldXcWQyLXF3YWMxWHBkZ3haam80ellCNHdHQWdtMW1ZVEpCTHNoVjBSYkxkaDF4MGN5S3lWNzFrRXJkUVVWWGhiWnpZV2oyZjE1X2pxenk4dGRaaERJZkZaZlBoWUZ6OU05Z0s5dVdaWkpUWFhLbzAwbUFZU3R3bVpDOU9SN3had2IzekRrSXBvR0p3WE1pMzBWNHBnRGZteEh0cTZtYU42N2RTS3hTRVE2OFNSejY2Y2NsWFRTVWhVVWw0Z0VzQURwb01GRlBhRjQ2?oc=5"
+          },
+          {
+            "name": "銀行新聞 GN1",
+            "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQWWpLVFVKV1ZxVkJPWEpJSi1EbmRPUHVoTzJ2Zk1aSGVYd3ZQajF3dWJDMUJPcFMyaUZnc1Z4cy0wQ0RlTkEwRGFwenlYblJmdXhxUkZXbjVQZ3p0SkNwbmtKRzNwc2ppRkxRejlqMnNMUnBEQ3BIeXFtaXBOS0JsRHpiM3p3d0Rxem8wcXhLNDFxSzE0MmFEZUNnU2hkV0ZXdjlCN01OeGdCeVpSeTh4dE9pVVkzRWlhMk9KM28yaW5Va2VnQzFUR3ZZUnN5UHd0Y0pXWF9rXzRGeGZ6TEhrLW5FLTZVTkNaVXl0NHAxdWtTd0ZvWTVBQ1E0WFRFVmRxNWlqTUN3OUdaRUQ1OEtjMjJnVjE3WkJsNDYySmVELUtmM3h6ZXlDbmVmd2hoOFJ6R3UtajJxekRWWERCTS1tV2kyT1ByZFlnZ0RfZ2plXzR6cDVSUEM4alZXRlRabUlzdDhXS3RmSm15UQ?oc=5"
+          }
+        ],
+        "title": "港息加幅溫和 銀行早推按揭優惠拆招"
       }
     ],
     "smalltalk_hk": [
       {
-        "headline": "Hopson Development Interims Loss Deepens to 2.57B RMB",
-        "body": "Hopson Development Holdings (00754.HK) reported an expanded interim net loss of over RMB 2.57 billion for the period.",
+        "headline": "Blackstone and CD&R weigh acquisition of Magnum ice cream",
+        "body": "Private equity firms Blackstone and CD&R are reportedly considering a joint buyout of Unilever's Magnum ice cream unit. The talks mark a potential mega-deal in the consumer food and dairy sector.",
         "sources": [
           {
             "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOG05RXlTM2hLa1pUMjRiVzNZZDlHVjRNcG1xQ0DRSE1uU2xnRFBIcFcyaER6bjhCQy1KMTBlLVdKRXppZjZ0Mk9ZR1UxVXlmN1F3ZXphY1Q3ZlJCNFVwZVpKa2xBdTg4dy1XZnc0bkhPRjFVOGdqTjhWZDluWXlReEJmdw?oc=5"
-          }
-        ]
-      },
-      {
-        "headline": "Queen Mary Hospital New Clinical Block Relocation Set for Jan 2027",
-        "body": "Rectification works and joint inspections at Queen Mary Hospital's new clinical block will complete by late December, with clinical service relocation beginning phased in January 2027.",
-        "sources": [
-          {
-            "name": "news.gov.hk",
-            "url": "https://www.news.gov.hk/eng/2026/12/20261211/20261211_161245_311.html"
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdEVaTlFRSndqX21venRpTi04S3RhS1pnTUptTzNBbXI1dS1jUFBUTnlYT29fTVFQb3FvbGFDRHNFUDZ5STdjLVVrSFFRampSU3FiZUxSVU9XX2VySmxyaDZ4cHEwQ3dQbm9GM3o2TWtsY1lzWkptXzdyZ0NGTlRNV1lMSURpMXBvWlE?oc=5"
           }
         ],
-        "title": "QMH relocates services Jan 2027"
+        "title": "黑石與CD&R據稱考慮收購夢龍冰淇淋美股US Stocks Quote - 外圍新聞內容Golbal News Content"
       },
       {
-        "headline": "Costco Beats Q1 Estimates as Membership Fees Rise 6.2%",
-        "body": "Costco posted higher-than-expected first-quarter financial results, driven by total revenue growth and a 6.2% year-on-year increase in membership fee income.",
+        "headline": "Costco reports 12.6% revenue jump and surging net profit",
+        "body": "Costco posted first-quarter revenue growth of 12.6%, beating Wall Street expectations. Net profit surged 25.6% to reach $2.514 billion.",
+        "sources": [
+          {
+            "name": "商業新聞 GN1",
+            "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxON2NOX1FNVnVrTTM2ZkVXZTMzSGRSMVNKaE9MUG1ETWE0eWFNUF9lcEtpRExoanlFY1FVcnRrTXpFdHVaYldvUW5icHRwOGpTbFZNajJtUEJ6dW5aRGR0QzhwdFJwSFVFSDd5U19uOF9QbEstQmNvNkkzeDlHcDVTb1I2UU5NckZVVm5WQ0YzZmxMWFNNbXhNSkFUalhpUEtCdUZzR2xnRW1wT0c4dEJST1A0SkQ1dk92Zzc1Q1A5VnEyTE5taUtLTHA0UVNfVVJTRFZJS3gyMENHSVpKcnUyeXZEQzZERGR4LWg1WDdxenZZSWNMMlU5LUQtRXV0MXg2Q2ZJdWNzUUlfMWp2djMyNjlRc09JU280VHNfZ1dzUV9iMk91LU83TDRaQzB5N0NRXzZzVlk5QlkydFdzeXk3c1M1b0xzbUZkWmVGOVd0TmJIazh5bG1ULTVIUmNSWFlHVUo0Y3lSVzBkV2ZJYnIwUVZjenEzS2RwTzFMWVdncmlKZElVMXZn?oc=5"
+          }
+        ],
+        "title": "美股業績"
+      },
+      {
+        "headline": "OpenAI reportedly preparing for US IPO as soon as early 2027",
+        "body": "OpenAI is advancing plans for a public debut in the United States by early 2027 while accelerating executive team expansion. Market reports estimate the artificial intelligence developer's valuation could exceed $1.25 trillion.",
         "sources": [
           {
             "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa2ZhZ19ud2I1Wm5GUmtDcU9ISW5ZeWFxUXNMZ0xhMGdhOHJNVjNVYVZvbVNYcEFBQTRBMFFIR3lCaUQ3ZXB2TXJ1dFRXbFhJOGhWaERjRVFmbDBITno1TW81ZmF0US1yenVqRkpkZ21EOEVndGxkeHJXSE0tSTZWbWk3UzBjZHltOHc?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0JKZzIzb0Fob3pFNzdRN3NuNDk3MjhIVFg2aWgxbWtjZXotdGpHem1LMk40TmxLYlBrZWVZZlZjc212VFplZFNTeHg0TGxXX0xsRGtCVGROVzV1S2JKTDM0ZXpteE1wVmtGVnZScHc2NlBIeXV6bnN3V0ZZZTZLNTFqSkNFTmc5eWZibw?oc=5"
+          },
+          {
+            "name": "香港經濟日報HKET",
+            "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOcmhfOGhqTV9NamQwSkx5RWpTZVp6Z1N0LURNLVJXREZQN0Vqc3I1cWNIcmJhS3kyVExXSG5aam1FT3plS3J4VDdXNm9KWE1yd0tDZHhGelNsUFd4LTJsTWxvZHR0U05TakNyX3puTUR5VFpLV0VrSHQxOGZOUzVFQkxIMkt1NTJFMmFtQWRNSEZBTUhVZ0M5UkpuUGxGUWJBdndieG1pNnVSMTFGR2w5Q05QZlVhYlY4QjFLVUhlMFlsR05aNXFKeVdwTDR2TVoySkpfWUxwWU1RV0tMTjZPZHhTQUkxWWpPTFUwWjE4b1Z3N29lZXpockZTbjFuZUM3S3lkaXduUWtYWXF3M2xGZFZodnBhSy0zNE9tMUJMT2d3VjA?oc=5"
           }
         ],
-        "title": "開市客Q1業績超預期，會員費收入同比增6.2%美股 US Stocks Quote - 外圍新聞內容Golbal News Content"
+        "title": "OpenAI最快或於2027年初IPO！加速完善上市前管理團隊 估值有望突破1.25萬億美元"
       },
       {
-        "headline": "HKEX Proposal Suggests Merging GEM into Main Board and Adding Chapter 18D",
-        "body": "Market proposals have suggested merging the GEM board into the Main Board and introducing a new Chapter 18D listing framework.",
+        "headline": "HKEX market reform proposes absorbing GEM into Main Board",
+        "body": "Market proposals have suggested merging Hong Kong's GEM board directly into the Main Board. The recommendation includes establishing a new Chapter 18D listing framework.",
         "sources": [
           {
             "name": "明報新聞網",
-            "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNdkJObVhxNTgzVEAZTjZuc09xeURsX25rc3IwWDVBM2dCNWlnSVNOd2h2emJjYUM2VW5XR3RLOWlxTWU1eDU5VFEtVkZnMVg2aGdVcVlxcjd4NzhVRmtBUEZSVVUxZTdNY19pd3Fpd25pVlRWd1p0LXM0OEtZTEhUYkNTenRUTHdMS1JFZVU5Y2lYTnlyMUN3NnRmcWl1Y3E1WVh6M2p3WDJLWHlGNHg0M0F2STJRbWRZMVV6UzVXTXg3WGstaS1wcWxaUldDV3F6WnZQNmJERmZmOVpZa0N4MHN1U3l4Z3NrbXZaRFNZMUVMaHRjaS1jMjVmVzlWcGhTZ1E4VkRfOG80aXlZdHk3bg?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNdkJObVhxNTgzVEFaTjZuc09xeURsX25rc3IwWDVBM2dCNWlnSVNOd2h2emJjYUM2VW5XR3RLOWlxTWU1eDU5VFEtVkZnMVg2aGdVcVlxcjd4NzhVRmtBUEZSVVUxZTdNY19pd3Fpd25pVlRWd1p0LXM0OEtZTEhUYkNTenRUTHdMS1JFZVU5Y2lYTnlyMUN3NnRmcWl1Y3E1WVh6M2p3WDJLWHlGNHg0M0F2STJRbWRZMVV6UzVXTXg3WGstaS1wcWxaUldDV3F6WnZQNmJERmZmOVpZa0N4MHN1U3l4Z3NrbXZaRFNZMUVMaHRjaS1jMjVmVzlWcGhTZ1E4VkRfOG80aXlZdHk3bg?oc=5"
           }
-        ]
+        ],
+        "title": "建議GEM併入主板 增設「18D」 - 20261212 - 經濟"
       },
       {
-        "headline": "HK Express Expects H2 Performance Recovery and Profitability",
-        "body": "Budget airline HK Express anticipates an improvement in its second-half financial performance, with an opportunity to return to profitability.",
+        "headline": "GameStop's Ryan Cohen explores $15B raise to pursue eBay",
+        "body": "GameStop's Ryan Cohen is reportedly looking to raise more than $15 billion to back an acquisition bid for eBay. The move marks an aggressive expansion strategy into major e-commerce infrastructure.",
+        "sources": [
+          {
+            "name": "Yahoo 財經",
+            "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNa2owSjl0UUw5Vy1HdTRmLXViSU5yX2xUTWRzb1UtTmVwZnNpXzNjT0pVTUs2aVk0VC0yZHpNcmRkS3cwdnpyV0V6Q2RGVURWSFdBWFBDRlJMOFNuQzRzTC1hcWZJaTJPWXF4VVlXcTd0QnhYN1NnZDhXVkpKTnlqM3lETDdlWWp1Q0dQVVA0b0hGa0MxclpqX3BIcWk2S05hTjdLMC1fUjNPWFJGYkl2X0h6ZWI2NEhrd1dMd1ZsNzlFWlhqQkUycFlZQWlnLW0xYVlNa1JWOTZrSjRzNUZCMEZraGRDejRna2ZuVnBnUHRnbnY2VzUyOGRRdWpIYUlNNU02RDV0alJ4M3ZEdkVzMjZxUTlCQUN6Q1hXVzBleDBLY2lQY0MxTjRLLTEzM2RpSWRDcUo5WFg5U01HTXJUSDFYSUUwRlExbmo5Ul9qeTdLZXM5V0pxUlo3d1BpbDl4S1dMUnpoc3huODFVd0JuUF8tTm1NS0RQMHF4YjkyVlo?oc=5"
+          }
+        ],
+        "title": "遊戲驛站GME的科恩或再籌資逾150億美元，大膽推進收購eBay計劃"
+      },
+      {
+        "headline": "Hopson Development posts wider interim net loss exceeding 2.5B yuan",
+        "body": "Mainland property firm Hopson Development reported an expanded interim net loss exceeding 2.5 billion yuan. Developers continue to face balance sheet strain across the broader property sector.",
         "sources": [
           {
             "name": "信報網站",
-            "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNZm5FUUVmOHhIM29WTFh3YUlpN1owTVhqb25ZWVBPVExuUzBWQVpZRzkxWDVzY0J1ejJjdXRJLXBfblE0b3RiX1ZfWHVKRGI2MktxYzJJak1KbzhDOXJGQ3Q4LXQ1dURTTXYyRWxrSmNWRkk4VHFBYkV0ZUlqMWhOX2VPb3FnR1FtR1M2X3RsZDFRZHBZbUtBZE5QemljdjlET0cwSkFLdElpNEMxVjBHV0h4cW81QnNCUnAwQ3llcm40TnoxODdIOTYzU0YxUHp1aTA1QTMwaVNLLWxkdkhyZWlEM2Q1Z2lNZ1FFXzdTT1ZtelFYSzRDMDh3RFRFRTFGU0xOMDlJcTdUdjh6Uk95c01aOEdOUXJaaVpJTnVJN1B1TTdUM2p1bVduREpGR2haY2ctY1N5OHFmRThKbVVmRnVydXRLVDBvQndOdC1BUXdqdVJ6Y3NNQTlQYU1pZ3JsWlY2cjRzSk92a3M?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNSVFVY05NS0FORGhsWWg5NWV4MmV5ekdHc2xHaExzUnpqNEdSajB6TGhJUEtHTmFKamVaWHVyVUZtczB6QU5adkFSU3ByMllJRGt6YnoxR1hkM19rN3cwOWVfWGt2S1VPZVctZ2VwVzM5OExDdnlKRkowZ2N2Q1FvaWRfNWtFTFM1ZldHbG53QnMyb3Q3MDFuZDduMnFDTW11TWV6aVZieUozdm9CakI3MC1uQ1F2UGRXMUE1RjBOUUZsYkQ3UHNIQ1R5TmtjcHNoa0d1ekkwOEh1bi1UQ0ZvSXpZb0ZxeEhwSXpib2FLN2JUSkk3bzhUUGN1aHdseHVIN2tJZWg0Z1A1a18tZjRfeHFPbHBRanp5MzdaT0VuVnpQZw?oc=5"
           }
         ],
-        "title": "快運下半年業績改善 有望轉賺"
+        "title": "業績丨合生創展中期虧損擴大至逾25億"
       }
     ],
     "smalltalk_sg": [
       {
-        "headline": "PM Wong Shares His Spotify Wrapped 2026 Favorites",
-        "body": "Prime Minister Lawrence Wong shared his top listened-to Spotify artists for the year, revealing a playlist led by Roy Orbison, Creedence Clearwater Revival, Oasis, Etta James, and Journey.",
+        "headline": "Singapore woman loses S$250,000 in Hinge dating loan scam",
+        "body": "A Singapore woman took out multiple bank loans totalling S$250,000 after falling for an online romance scam on Hinge. The scammer cultivated daily communication and emotional support before draining her borrowed funds.",
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/pm-wong-shares-his-spotify-wrapped-2026-gives-singaporeans-a-glimpse-into-his-musical-tastes"
+            "url": "https://theindependent.sg/from-s-500-to-s-250-000-singapore-woman-takes-out-multiple-bank-loans-after-falling-for-hinge-scam"
           }
         ],
-        "title": "PM Wong shares his Spotify Wrapped 2026, gives Singaporeans a glimpse into his musical tastes"
+        "title": "From S$500 to S$250,000: Singapore woman takes out multiple bank loans after falling for Hinge scam"
       },
       {
-        "headline": "Bukit Batok Recycling Machine Damaged by Inserted Power Bank",
-        "body": "Police are investigating a man who allegedly inserted a power bank into a beverage container recycling machine at Block 228 Bukit Batok Central, damaging its compactor.",
+        "headline": "Over 3,300 volunteers step forward for Gaza relief packing",
+        "body": "More than 3,300 Singaporeans volunteered for SG for Humanity's relief drive after Acting Minister Zaqy Mohamad requested 100 people to pack supplies for Gaza. The overwhelming response far exceeded the operational requirement.",
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/man-allegedly-inserts-power-bank-into-bcrs-machine-in-bukit-batok-damaging-its-compressor"
+            "url": "https://theindependent.sg/after-singapore-s-acting-muslim-affairs-minister-asked-for-100-volunteers-to-pack-relief-goods-for-gaza-over-3-300-came-forward"
           }
         ],
-        "title": "Man allegedly inserts power bank into BCRS machine in Bukit Batok, damaging its compressor"
+        "title": "After Singapore's Acting Muslim Affairs Minister asked for 100 volunteers to pack relief goods for Gaza, over 3,300 came forward"
       },
       {
-        "headline": "AIA Appoints New Head for Singapore High Net Worth Segment",
-        "body": "AIA has selected a senior banker to lead its High Net Worth unit in Singapore.",
-        "sources": [
-          {
-            "name": "Insurance Business",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNczJBUENzLXBla0lfdVRPVmFCbTJuRVFnQ3NTN29oRzFGYlNsT1RaaFFIQWVxb2d1bEYwRHI0dFkxUGJRVjVHaVVqZ1BvQVRab3VmVm14ME5ZMXd5RWl6N3l4NXpzdkRKcFN1UVAtNFI0dlRYUklMUU93VTZ6RU52NjhEek5mYW5rZ2JFY0VLTUtudUhrdmwyWFNydGpYajlvMFYxNHVDSlpYZWRlWTRkM003S1FIV085a1YyLQ?oc=5"
-          }
-        ],
-        "title": "AIA taps banker to lead its Singapore HNW unit"
-      },
-      {
+        "headline": "Study finds nearly 80% of eco-friendly supermarket claims misleading",
+        "body": "A Singapore Environment Council investigation of over 600 daily essentials found that roughly 80% carried potentially misleading environmental claims. The findings underline widespread greenwashing across retail shelves.",
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/wp-mp-jamus-lim-singapore-s-drive-to-be-a-global-financial-hub-may-come-at-a-hidden-cost"
+            "url": "https://theindependent.sg/how-much-can-you-trust-eco-friendly-labels-singapore-study-examines-over-1-000-supermarket-products"
           }
         ],
-        "title": "WP MP Jamus Lim: Singapore's drive to be a global financial hub may come at a hidden cost",
-        "headline": "WP MP Jamus Lim: Singapore's drive to be a global financial hub may come at a hidden cost",
-        "body": "SINGAPORE: On Thursday (Dec 10), Workers’ Party MP Jamus Lim (Sengkang) shared a video of a s"
+        "title": "How much can you trust ‘eco-friendly’ labels? Singapore study examines over 1,000 supermarket products"
       },
       {
+        "headline": "Bank selling and AI credit concerns drag STI down 231 points",
+        "body": "The Straits Times Index shed 231 points following heavy selling in local banking counters and escalating credit concerns around the AI sector. The drop mirrors broader regional volatility.",
+        "sources": [
+          {
+            "name": "BusinessToday Malaysia",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMlVrZjBTeXFjcndXT2kwNGtXUU9hS1lZZ0FmeU50Zzl3cnptZTlGMURZcE53VW1NakYxSTRrd1Ezc2dnS1A4NjJfbEF1YWNwRXd0ei1DcGJtdnlrMDUyUFFreWNadVdoU2UwbHhwN1lVZ0gxOVh2RHhCNXFSUTVBb3JVQ0FRYlFGeFZ0N2hGWTZpTWF3bVNIdzJBVDdRRFE?oc=5"
+          }
+        ],
+        "title": "Bank Selling, AI Credit Fears Drag STI Down 231 Points"
+      },
+      {
+        "headline": "Fresh graduates face experience requirements for entry-level internships",
+        "body": "Singapore fresh graduates have voiced frustration online after discovering local internship listings increasingly demand prior industry experience. Jobseekers highlighted shrinking entry-level pathways to develop practical skills.",
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/workers-party-mp-kenneth-tiong-calls-for-fairer-preschool-subsidies-allowing-all-qualifying-centres-to-receive-public-funding"
+            "url": "https://theindependent.sg/it-feels-like-there-s-no-room-to-learn-anymore-singapore-fresh-grad-frustrated-as-even-internships-require-prior-experience"
           }
         ],
-        "title": "Workers' Party MP Kenneth Tiong calls for fairer preschool subsidies, allowing all qualifying centres to receive public funding",
-        "headline": "Workers' Party MP Kenneth Tiong calls for fairer preschool subsidies, allowing all qualifying centres to receive public funding",
-        "body": "SINGAPORE: In a social media post on Friday (Dec 11), Workers’ Party Member of Parliament Kenneth Tiong (Aljunied"
+        "title": "‘It feels like there’s no room to learn anymore’: Singapore fresh grad frustrated as even internships require prior experience"
       }
     ],
     "personal_hk": [
       {
-        "headline": "香港中醫醫院即日起分階段展開24小時住院服務",
-        "body": "投入服務一周年，即日起分階段提供24小時住院服務，展開深度中西醫協作治療。",
+        "headline": "長沙灣道地盤工業意外兩名工人被救出 一人昏迷一人清醒",
+        "body": "長沙灣道280號地盤兩名男工墮入5米深坑，消防救出後一人昏迷、一人清醒送院。",
         "sources": [
           {
             "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881208-20261211.htm"
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881336-20261213.htm"
+          },
+          {
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881330-20261213.htm"
           }
         ],
-        "title": "中醫醫院即日起分階段展開24小時住院服務"
+        "title": "長沙灣道地盤工業意外兩名工人被救出 一人昏迷一人清醒"
       },
       {
-        "headline": "旺角君柏醫療中心被檢逾250支疑未註冊藥劑製品 一名女子被捕",
-        "body": "衞生署檢獲減肥針等未註冊藥劑，指產品未按冷鏈處置，61歲女負責人被捕。",
+        "headline": "海關機場檢獲13隻懷疑受管制屬瀕危物種活龜 市值約1萬5千元",
+        "body": "海關在機場檢查由美國抵港、報稱為陶瓷杯的包裹中，檢獲13隻懷疑瀕危物種活龜並轉交漁護署。",
         "sources": [
           {
             "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881192-20261211.htm"
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881350-20261213.htm"
+          },
+          {
+            "name": "紫荊雜誌",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0U2N2ZNU1lpT19zcHIzVmJFdlZuMTNPQTJSVGo4Z2pTS3oteDlYX29UbXR0WWstdE03dzNxdkVHYTltc1BuTGIyV0hvS3NDOWtra21kQjF2UXdJcHUxTDN2WWNPM3hSLW1ERXlQdjhVdjNnek53WG9wT2F5SmhnUVk3enA1ZENXWDk3OHViQVQ?oc=5"
           }
         ],
-        "title": "旺角君柏醫療中心被檢逾250支疑未註冊藥劑製品 一名女子被捕"
+        "title": "海關機場檢獲13隻懷疑受管制屬瀕危物種活龜 市值約1萬5千元"
       },
       {
-        "headline": "第60屆工展會明日維園開鑼 一連24天設逾900攤位",
-        "body": "展期至1月4日，設11個展區，每天晚上7時後免費入場。",
+        "headline": "香港中醫醫院開展24小時住院服務 兩日接收16名病人",
+        "body": "香港中醫醫院正式開展24小時住院服務，營運首兩天已接收16名病人入住。",
+        "sources": [
+          {
+            "name": "www.hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2eWFkMGgyTHp2RmJqeWlJaDBGbnFnV1NtMXdlYUZZS1VNTGRlWWxUaC14OHpveEFJSnFlNnd0a1JGVy1OZzhlOGV5eEdsbkRBbmNvNWVHVDQ0TUYzdTVHWEpxUk9zUm53eGxlTTdUZw?oc=5"
+          }
+        ],
+        "title": "香港中醫醫院開展24小時住院服務 兩日接收16名病人"
+      },
+      {
+        "headline": "孫東稱約600企業申請AI掃描計劃 政府要求各部門建加密清單",
+        "body": "創科局接獲約600間企業申請AI保安掃描，並要求各政策局為系統建立加密資產清單應對網絡攻擊。",
         "sources": [
           {
             "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881186-20261211.htm"
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881318-20261213.htm"
           }
         ],
-        "title": "工展會明日開鑼 參展商作最後準備冀生意額勝去年"
+        "title": "孫東稱約600企業申請AI掃描計劃 政府要求各部門建加密清單"
       },
       {
-        "headline": "香港故宮文化博物館全新特別展覽 「旭日慈善基金呈獻：雲光萬里──絲綢之路的文化交流與佛教藝術」2026年12月11日向公眾開放",
-        "body": "",
-        "sources": [
-          {
-            "name": "Hong Kong Palace Museum",
-            "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZlFsWVh4SFUtYldSa3FDcFRmVmJQNmpkNGIxWWJxeWZMOUc1b0F2YjY4NjVCbkNGUlFGNTlRelZTY09mS1lZbFp0d0FpMTcwNVFYWG5vTU11eV92SUdNbEF4ZF80Ty1lWVNia244a19jYl92eUpQcHNKWTJkMFV5NWF3TDB4UnVnRmQyUE9hcHhYcUJBNFJHbER1MUsyM2xoRTliRFZ1WnhhU0Riek1Uam50UHdnVGZNZFhSRFFJaU5YZ3pMSmNnOVpQb3Z6LVAxdlBNTlRvVEJmTURRWUpuUDlMYldYX0UtamI1bHRfcFdiUGthLXhhenpfbXBFdkxoZ1hiRWxPN3VmeWJ3VExPVno2cTl2S2U1YnZFd2hmeGg4amRZM0JIOG9Lcw?oc=5"
-          }
-        ],
-        "title": "香港故宮文化博物館全新特別展覽 「旭日慈善基金呈獻：雲光萬里──絲綢之路的文化交流與佛教藝術」2026年12月11日向公眾開放"
-      },
-      {
-        "headline": "位元堂會員資料遭未經授權存取 涉電話電郵及地址等",
-        "body": "子公司資訊安全檢查發現會員姓名、電話及地址被讀取，已通報私隱專員公署及警方。",
+        "headline": "黃色暴雨警告信號生效",
+        "body": "天文台早上發出黃色暴雨警告信號，廣泛地區錄得大雨，信號隨後取消。",
         "sources": [
           {
             "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881218-20261211.htm"
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881324-20261213.htm"
+          },
+          {
+            "name": "香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rdkc2QndCbldEdUxEUUFoaHBzSVcyOHV2S2llRnFIRVlsZmxPam9sVEM5VXd3UzZ1d216cWJ4TFA5Yy02QVFHNHZzdjMtQXB2MzZnT1VnaUVfTHdscFpFdHlRWDA5dENReVBFN21UeFY2a3NyMm9N?oc=5"
           }
         ],
-        "title": "位元堂會員資料遭未經授權存取 涉電話電郵及地址等"
+        "title": "黃色暴雨警告信號生效"
+      },
+      {
+        "headline": "預算案諮詢展開 陳茂波稱確保五年規劃及施政報告政策獲相應資源",
+        "body": "財政司司長宣布新一年度財政預算案展開公眾諮詢，並訂於明年2月24日正式發表。",
+        "sources": [
+          {
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881337-20261213.htm"
+          }
+        ],
+        "title": "預算案諮詢展開 陳茂波稱確保五年規劃及施政報告政策獲相應資源"
       }
     ],
     "personal_sg": [
       {
-        "headline": "Singapore and Oman Upgrade Diplomatic Ties with Resident Ambassadors",
-        "body": "President Tharman Shanmugaratnam announced during a state visit that Singapore and Oman will mutually appoint resident ambassadors in Muscat and Singapore.",
+        "headline": "PM Wong opens Punggol Digital District with 10,000 jobs expected from 2027",
+        "body": "Prime Minister Lawrence Wong officially opened Punggol Digital District, announcing it will support 10,000 jobs from 2027 and deploy over 50 AI robots. The tech cluster is projected to house 28,000 jobs at full buildout.",
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/singapore-s-diplomatic-upgrade-in-oman-explained-for-singaporeans-who-live-and-travel-there"
+            "url": "https://theindependent.sg/pm-wong-punggol-digital-district-to-support-about-10-000-jobs-from-2027-singapore-s-first-precinct-to-deploy-over-50-ai-robots"
           }
         ],
-        "title": "Singapore’s diplomatic upgrade in Oman, explained for Singaporeans who live and travel there"
+        "title": "PM Wong: Punggol Digital District to support about 10,000 jobs from 2027; Singapore’s first precinct to deploy over 50 AI robots"
       },
       {
-        "headline": "WP MP Kenneth Tiong Calls for Preschool Subsidy Extension to Private Operators",
-        "body": "Workers' Party MP Kenneth Tiong advocated for extending public funding and transformation grants to qualifying private preschool centres.",
+        "headline": "Workers' Party MP Kenneth Tiong urges broader access to preschool funding",
+        "body": "Workers' Party MP Kenneth Tiong called for all qualifying preschool centres to access public funding under the ECDA Transformation Grant. The funding initiative is set to support private operators from mid-2027 through 2030.",
         "sources": [
           {
             "name": "The Independent SG",
@@ -970,178 +1088,175 @@
         "title": "Workers' Party MP Kenneth Tiong calls for fairer preschool subsidies, allowing all qualifying centres to receive public funding"
       },
       {
-        "headline": "Senior Minister K Shanmugam Previews Relocated Chong Pang Hawker Centre",
-        "body": "Senior Minister K Shanmugam showcased the relocation of Chong Pang Market & Hawker Centre to its new location at Chong Pang City.",
+        "headline": "President Tharman agrees mutual ambassador postings during Oman state visit",
+        "body": "President Tharman Shanmugaratnam announced Singapore will appoint a resident ambassador to Muscat following his state visit to Oman. Oman will reciprocally place a resident ambassador in Singapore.",
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/great-food-in-new-surroundings-k-shanmugam-on-chong-pang-market-hawker-centre-s-move-to-chong-pang-city"
+            "url": "https://theindependent.sg/singapore-s-diplomatic-upgrade-in-oman-explained-for-singaporeans-who-live-and-travel-there"
           }
         ],
-        "title": "‘Great food in new surroundings’: K Shanmugam on Chong Pang Market & Hawker Centre’s move to Chong Pang City"
+        "title": "Singapore’s diplomatic upgrade in Oman, explained for Singaporeans who live and travel there"
       },
       {
-        "headline": "WP MP Jamus Lim Raises Financial Stability Concerns on Banking Hub Drive",
-        "body": "Workers' Party MP Jamus Lim cautioned that Singapore's aggressive strategy to be a global financial center could impose secondary financial stability costs.",
+        "headline": "Acting Minister Zaqy Mohamad rallies 3,300 volunteers for Gaza relief",
+        "body": "Acting Muslim Affairs Minister Zaqy Mohamad saw over 3,300 citizens respond to his call for 100 volunteers to pack humanitarian supplies for Gaza. The operation prepares critical winter relief packages.",
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/wp-mp-jamus-lim-singapore-s-drive-to-be-a-global-financial-hub-may-come-at-a-hidden-cost"
+            "url": "https://theindependent.sg/after-singapore-s-acting-muslim-affairs-minister-asked-for-100-volunteers-to-pack-relief-goods-for-gaza-over-3-300-came-forward"
           }
         ],
-        "title": "WP MP Jamus Lim: Singapore's drive to be a global financial hub may come at a hidden cost"
+        "title": "After Singapore's Acting Muslim Affairs Minister asked for 100 volunteers to pack relief goods for Gaza, over 3,300 came forward"
       },
       {
-        "headline": "Minister of State Desmond Choo Attends Defence Expo in Vietnam",
-        "body": "Minister of State for Defence Desmond Choo represented Singapore at the Vietnam International Defence Expo 2026.",
+        "headline": "Ex-NMP Calvin Cheng criticises mandatory distinct licence plates for EVs",
+        "body": "Former Nominated MP Calvin Cheng voiced opposition to new policies requiring electric vehicles and plug-in hybrids to carry distinct licence plates. Cheng characterised the move as unnecessary over-regulation.",
         "sources": [
           {
-            "name": "MINDEF Singapore",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iS2ltVlBINXV5NTd6b2o0cmVaMTBETGdWVHdsZ3RDdmJGTFVUb25mTTQ0M1RPSVRYdkMxdGZmVnVmM2gyWXVNOVAxV21tajIzdGF5VVVpc1JqX1dCLWxaX3oxYlFaM010aUtaMFQzRXNJajRyeGhOYw?oc=5"
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/this-is-over-regulation-ex-nmp-calvin-cheng-on-singapore-s-new-ev-licence-plates"
           }
         ],
-        "title": "Minister of State for Defence Desmond Choo Attends Vietnam International Defence Expo 2026"
+        "title": "‘This is over-regulation’: Ex-NMP Calvin Cheng on Singapore’s new EV licence plates"
       }
     ],
     "juicy_hk": [
       {
-        "headline": "港鐵東涌西站柱體偷工疑雲 廉署拘14人澄清為手工問題",
-        "body": "廉政公署針對港鐵東涌西站地盤進行調查並拘捕14名涉案人士，涉嫌以發泡膠填補水泥支柱空隙，但廉署澄清主要屬於手工欠佳而非偷工減料。",
+        "headline": "美國參議員調查特朗普將3億美元TikTok和解金用於華盛頓拱門",
+        "body": "美國參議員就特朗普涉嫌將TikTok的3億美元和解金調撥用於興建華盛頓拱門計劃展開調查。此舉引發華府針對資金用途合法性與政治干預的跨黨派審查。",
         "tag": "醜聞",
         "raise": true,
         "sources": [
           {
-            "name": "Now 新聞",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xN0RYeXVGSl9SbUhFQTR1UFpxNWpwTWZ6NXhBREUzVWlQcTh0OTlQaVVQM0ctZWl0QWpJS2dTNXhjQVg0ZDhSZTFKemN0dlNXQ3JQRjlQVWdYUnNsT3JCZldB?oc=5"
+            "name": "AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45bnNQQ1RSdTBZOE0ycHRiTDJIZU45cU9md2VnRjh3VkZRTm5oWXZiNW5xSjJUNkNfWVVxMW5MTElibFA4dVQ1QWM2aEh5WTFfZFY3bG16aF9MT2w5TlYzVElSeW1wenBsb3YzSktoYjg?oc=5"
           }
         ],
-        "title": "東涌西站石屎支柱未到頂拘14人 涉以發泡膠填補 廉署︰手工差非偷工減料"
+        "title": "美國參議員調查特朗普將3億美元TikTok和解金用於華盛頓拱門計劃"
       },
       {
-        "headline": "海關連破海路走私煙油案 抓獲內地男子扣防私煙",
-        "body": "海關與內地執法部門龍鼓洲及屯門青山灣開展聯合反走私行動，檢獲300萬支未完稅香煙及汽油，拘捕兩名內地男子。",
+        "headline": "海關機場破陶藝包裹暗藏瀕危活龜",
+        "body": "香港海關在機場截查一件由美國寄港、申報為「陶瓷杯」的郵包，當場搜出13隻受管制瀕危活龜。案件市值約1.5萬港元，全數轉交漁護署處置。",
         "tag": "奇案人情",
         "raise": true,
         "sources": [
           {
             "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881216-20261211.htm"
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881350-20261213.htm"
           }
         ],
-        "title": "海關與內地執法部門聯合偵破兩宗海路走私案 拘捕兩名內地男子"
+        "title": "海關機場檢獲13隻懷疑受管制屬瀕危物種活龜 市值約1萬5千元"
       },
       {
-        "headline": "政府推社區AI保安掃描先導計劃 接收逾500宗申請",
-        "body": "數字辦為中小型企業及非政府機構提供免費人工智能網絡保安掃描，數碼港亦配合推出資助計劃支援修復漏洞。",
+        "headline": "新鴻基郭氏家族二代交接 數碼通委任郭基泓為非執董",
+        "body": "數碼通電訊宣佈委任新鴻基地產郭炳聯之子郭基泓出任非執行董事。本地豪門第二代在集團旗下電訊業務的參與度進一步提升。",
+        "tag": "行業線",
+        "raise": true,
+        "sources": [
+          {
+            "name": "AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTlN3cXFhS0lpM203NlV3R2tpOXpwWk5RUW4tODVnYzRQWnRTUXB1V29SV0wwTjV3eWxDX2tpeG1vMDRKZWZpUy1za3FtWHhZQVRVYjBZelBDMWNYSDVzRjUzbTJJeHlzZ1MzUGMtRkFITmlzSWNOVnFhTjBPdVdWUVVRbWxSY2c?oc=5"
+          }
+        ],
+        "title": "數碼通(00315)委任郭炳聯兒子郭基泓為非執董"
+      },
+      {
+        "headline": "長沙灣地盤工人墮5米深坑一人昏迷送院",
+        "body": "長沙灣道280號地盤早上發生嚴重工業意外，兩名工人跌入深達5米的地坑。消防員趕赴現場救出二人，其中一人傷重昏迷送院救治。",
+        "tag": "奇案人情",
+        "raise": true,
+        "sources": [
+          {
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881336-20261213.htm"
+          }
+        ],
+        "title": "長沙灣道地盤工業意外兩名工人被救出 一人昏迷一人清醒"
+      },
+      {
+        "headline": "新盤「海瑅灣」累積售出逾1300伙套現113億",
+        "body": "新盤「海瑅灣」系列銷情理想，累計售出伙數突破1,300伙。發展商單一項目吸金套現超過113億港元。",
         "tag": "實用",
         "raise": true,
         "sources": [
           {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881219-20261211.htm"
+            "name": "AAstocks",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZMHVIbFN4M0hsbThtZ0pqQzN5VEsyTmRrQXdZQmllSmRkMTZObV9rYXpwVHdRcl9ycGY1aUtDZWdKV2QwVTc5X0l1WGswQWVBallob1QyZGUyTDdEbmRpMTQ4ejNwYnJrN1J0NDJkcmt0ZUk?oc=5"
           }
         ],
-        "title": "政府接逾500宗社區AI保安掃描申請 推出支援先導計劃2.0"
-      },
-      {
-        "headline": "特區政府駁斥美國會報告 強烈要求停止干涉香港事務",
-        "body": "特區政府發表聲明，堅決反對美國國會及行政當局中國委員會報告針對國安法及國安條例的抹黑言論。",
-        "tag": "敏感",
-        "raise": false,
-        "sources": [
-          {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881228-20261212.htm"
-          }
-        ],
-        "title": "特區政府強烈敦促美方立即停止干涉香港事務"
-      },
-      {
-        "sources": [
-          {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1881203-20261211.htm"
-          },
-          {
-            "name": "香港電台新聞網",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85eWVUcnJPdl9IYl91cjNEN1ZQUWZmcW91aVdwSHdGNV84UFFrV09SaDVObEhKRS0zOUVwblQ2OU1TQXZITDU5X2ZfX3NVTXpMR1pOYXB3QjZibUE3LWhUSk1VVVJ0Rml5WDBjZ0FRNA?oc=5"
-          }
-        ],
-        "title": "【重溫】2026年12月11日新聞天地",
-        "headline": "【重溫】2026年12月11日新聞天地",
-        "body": "詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。"
+        "title": "「海瑅灣」系列總沽出伙數突破1300伙 套現逾113億元"
       }
     ],
     "juicy_sg": [
       {
-        "headline": "Changi Airport Data Security Breach Exposes 1.7 Million Passengers' Details",
-        "body": "A cybersecurity incident at Changi Airport led to the theft of personal passport details belonging to around 1.7 million passengers, though CAAS confirmed core operational systems remained uncompromised.",
+        "headline": "Singapore woman tricked into S$250,000 in bank loans over Hinge romance scam",
+        "body": "A Singapore woman was swindled into borrowing S$250,000 through multiple personal bank loans after falling for a suitor on the Hinge dating app. The con artist gained her trust through constant personal updates before vanishing with the loan proceeds.",
         "tag": "scandal",
         "raise": true,
         "sources": [
           {
-            "name": "AsiaOne.com",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUklmYXQyZjFPSzBnTUU1cWI1ZjZnUlhueFlwWHFiUHpXQ3Bla1JDZ20xMFVwVElwTHAzeVdzNkVBbV8yN2djd0pNYjFTckppSGVqY0QxMnhJeXhTOTRHM1d3WWwtS19OR0JyUU1ndDVzV3pjd1JqWGVtaHB0Q25ZNWtjZ2tScDJ5dXNGN2lxTWxOWVFCR0VrNQ?oc=5"
-          },
-          {
-            "name": "AsiaOne.com",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTnBBMDBJU29OVGE0dnREVnV4bmdfNVVNcjBOdlVlRVJwTnpKRVpRWEJPaU5UZnBzUERrQ3pkb0YySWR4emtVYXRUVndhaW5vbmt3QXlpM3BDRERvQXF0dkxaZGM2b09YOHBxbV9wRnllOVR4TWQ4RXhMVHVnNFhPcg?oc=5"
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/from-s-500-to-s-250-000-singapore-woman-takes-out-multiple-bank-loans-after-falling-for-hinge-scam"
           }
         ],
-        "title": "About 1.7 million passengers' passport data stolen in Changi Airport cybersecurity incident, Singapore News"
+        "title": "From S$500 to S$250,000: Singapore woman takes out multiple bank loans after falling for Hinge scam"
       },
       {
-        "headline": "Singapore Vehicles Face Border Restrictions Over Unpaid Malaysian Fines",
-        "body": "Malaysian road transport authorities will prohibit Singapore-registered vehicles with outstanding traffic summonses from exiting the country starting January 4.",
-        "tag": "practical",
+        "headline": "Man arrested for penknife stabbing attack at Ang Mo Kio block",
+        "body": "A 52-year-old man was arrested after allegedly stabbing a 63-year-old victim with a penknife in Ang Mo Kio. The victim sustained wounds to his abdomen and forearm, and the attacker faces up to seven years' imprisonment.",
+        "tag": "human interest",
         "raise": true,
         "sources": [
           {
-            "name": "AsiaOne.com",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRDhfb044YXVHdWpKVzVqZlFCendZMEZ4MWRib2l3aTQ3b09NYm4yNkU5WWhjdEdZMFJrN2pZVXVxTmRZSFljNXczMlEzWUpVaENLNFdIbTNONmVGdE9zUWtkWkhEcUlLazFTX3hCN0oyZVROLXlmZzBqNWtmV1pXR2tQNm1Ka2d1MzdEN0xfSUFtV0xBT0NkSHJB?oc=5"
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/spf-singapore-man-52-arrested-for-allegedly-attacking-63-y-o-man-with-penknife-in-ang-mo-kio-faces-up-to-7-years-jail-if-convicted"
           }
         ],
-        "title": "Singapore vehicles with unpaid fines to be barred from leaving Malaysia from Jan 4"
+        "title": "SPF: Singapore man, 52, arrested for allegedly attacking 63 y/o man with penknife in Ang Mo Kio; faces up to 7 years’ jail if convicted"
       },
       {
-        "headline": "Singapore Working Parents Guaranteed Up to 12 Days Childcare Leave from 2028",
-        "body": "Working parents in Singapore will see their annual statutory childcare leave entitlement increased to up to 12 days starting January 1, 2028.",
+        "headline": "Singapore expands childcare leave to 12 days annually starting 2028",
+        "body": "Singapore working parents will receive between eight and 12 days of annual childcare leave depending on child count, effective January 1, 2028. While welcomed, some parents expressed frustration over the three-year wait before implementation.",
         "tag": "practical",
         "raise": true,
         "sources": [
           {
             "name": "Mothership",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZ2J1R1VqRTJIM1BnRmZvVk9GQXY5aXAxSHg2M1VnakJRd1JXVWM3N0liYlJzb2d6UEZxNXlrUHg2R1poLXBheXkyOHVXbE1maTBIbUhaWXEzbnllSlNHZ280NTR1cEp2MjBR?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZ2J1R1VqRTJIM1BnRmZvVk9GQXY5aXAxSHg2M1VnakJRd1JXVWM3N0liYlJzb2d6UEZxNXFrUHg2R1poLXBheXkyOHVXbE1maTBIbUhaWXEzbnllSlNHZ280NTR1cEp2MjBR?oc=5"
+          },
+          {
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/enhanced-childcare-leave-working-parents-to-get-up-to-12-days-annually-from-2028-but-some-parents-unhappy-with-delayed-date"
           }
-        ]
+        ],
+        "title": "S'pore working parents to get up to 12 days of childcare leave a year from Jan. 1, 2028"
       },
       {
-        "headline": "Punggol Digital District Launches as Singapore's First Autonomous Robot Precinct",
-        "body": "Punggol Digital District opened with a fleet of 50 autonomous robots on trial, marking the country's first dedicated robotics precinct while creating 28,000 jobs.",
+        "headline": "Punggol Digital District opens with 10,000 tech jobs slated for 2027",
+        "body": "Singapore officially launched the Punggol Digital District, preparing to deploy over 50 AI robots and host 10,000 jobs by 2027. The high-tech precinct is planned to expand to 28,000 jobs upon full completion.",
         "tag": "industry",
         "raise": true,
         "sources": [
           {
-            "name": "AsiaOne.com",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05Qy0wSHRkdDZNdHoxclFVVEpOb282Ny0zMEw0RFMyaXcyMHJ5eUVDQTdrck52TFhuX1lxNVE3bnZoMnpCc0ZaWUlEYnlKVFd6RXRia0lfMWVweXViSkE1c1dyUGluSGtsbHJWcW43bE1kczJYOUpEa3kzYjExQQ?oc=5"
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/pm-wong-punggol-digital-district-to-support-about-10-000-jobs-from-2027-singapore-s-first-precinct-to-deploy-over-50-ai-robots"
           }
         ],
-        "title": "Punggol Digital District opens with Singapore's first robot precinct, set to bring 28,000 jobs"
+        "title": "PM Wong: Punggol Digital District to support about 10,000 jobs from 2027; Singapore’s first precinct to deploy over 50 AI robots"
       },
       {
+        "headline": "Big Four auditor quits after three years without job offer in hand",
+        "body": "A Singapore auditor resigned from a Big Four accounting firm without a backup job after citing exhaustion after three years in external audit. The decision triggered wide discussion on social media regarding local professional burnout.",
+        "tag": "light",
+        "raise": true,
         "sources": [
           {
-            "name": "The Straits Times",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN0hRS2g0VDI0UHhGN3pKeTBlNTJfLVBmNkRaU1o0UDFmSlhsajRtbFY2TDZsVUlHd1kzTUU0R1FfY2FfTHkzUkpDVm12TFJwbWhOOUxlNFdQaGFCOVV5bmxIbmFzWEtBUjM5Mlk4LWRyS253ZGhzS05jdGFQdEdYNUgxWWtka0NKaThaZ0MyNW5BU1hreVdGZ0FjU1pSOTl6VDluekp1VmY2TkdIRm1Oeg?oc=5"
-          },
-          {
-            "name": "Modern Diplomacy",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVDdyX2w0dm94RkRnRE1VYzhrQmQyUjJISGpKbE12Zk9ZMElVVHpYbnJyVkM2S2VmcVM3R0dBQ01mY0ZYM3JJWXloZVVUY19kYzlJLW5GbU0xVGt6aWQ4TEFwWlJ5cG9VM0d2dW8tR3R2TUdyb1VyaHpDRXo2czh5LWRTUnNFRFZrYWRfb2U3Y2ttZHBNV0c0eFRsX05pLUR2NjdOV3ozMkd2Zw?oc=5"
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/we-actually-have-the-choice-to-walk-away-big-4-auditor-leaves-after-3-years-without-a-job-lined-up-worries-about-how-long-the-job-hunt-will-take"
           }
         ],
-        "title": "What we know about Megaspeed, the company at the centre of the Nvidia scandal",
-        "headline": "What we know about Megaspeed, the company at the centre of the Nvidia scandal",
-        "body": ""
+        "title": "‘We actually have the choice to walk away’: Big 4 auditor leaves after 3 years without a job lined up, worries about how long the job hunt will take"
       }
     ]
   },
