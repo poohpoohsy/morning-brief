@@ -1,15 +1,32 @@
 {
   "sofr": [
     {
-      "date": "2026-12-15",
-      "average30day": 3.97717
-    },
-    {
       "date": "2026-12-16",
       "average30day": 3.9872
+    },
+    {
+      "date": "2026-12-17",
+      "average30day": 3.99556
     }
   ],
   "liquidity": [
+    {
+      "end_of_date": "2026-12-17",
+      "closing_balance": 54113,
+      "opening_balance": 54113,
+      "disc_win_base_rate": 4.5,
+      "hibor_overnight": 3.15,
+      "hibor_fixing_1m": 3.76839,
+      "cu_weakside": 7.85,
+      "cu_strongside": 7.75,
+      "market_activities": "+0",
+      "interest_payment": "+0",
+      "discount_window_reversal": "-0",
+      "discount_window_activities": "+0",
+      "forex_trans_t1": "+0",
+      "forex_trans_t2": "+0",
+      "forex_trans_t3": "+0"
+    },
     {
       "end_of_date": "2026-12-16",
       "closing_balance": 54113,
@@ -1692,23 +1709,6 @@
       "forex_trans_t1": "+0",
       "forex_trans_t2": "+0",
       "forex_trans_t3": "+0"
-    },
-    {
-      "end_of_date": "2026-07-28",
-      "closing_balance": 54213,
-      "opening_balance": 53934,
-      "disc_win_base_rate": 4,
-      "hibor_overnight": 2.29,
-      "hibor_fixing_1m": 2.71875,
-      "cu_weakside": 7.85,
-      "cu_strongside": 7.75,
-      "market_activities": "+0",
-      "interest_payment": "+0",
-      "discount_window_reversal": "-0",
-      "discount_window_activities": "+279",
-      "forex_trans_t1": "+0",
-      "forex_trans_t2": "+0",
-      "forex_trans_t3": "+0"
     }
   ],
   "hibor": [
@@ -1769,11 +1769,6 @@
   ],
   "fx": [
     {
-      "end_of_day": "2026-12-03",
-      "usd": 7.8329,
-      "vendor": "ECB"
-    },
-    {
       "end_of_day": "2026-12-04",
       "usd": 7.8338,
       "vendor": "ECB"
@@ -1816,6 +1811,11 @@
     {
       "end_of_day": "2026-12-16",
       "usd": 7.8343,
+      "vendor": "ECB"
+    },
+    {
+      "end_of_day": "2026-12-17",
+      "usd": 7.8334,
       "vendor": "ECB"
     }
   ]
