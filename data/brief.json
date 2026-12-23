@@ -1,51 +1,45 @@
 {
-  "report_date": "Tuesday, 22 December 2026",
-  "generated_at": "22 Dec 2026 10:52 HKT",
-  "generated_iso": "2026-12-22T10:52:06.108069+08:00",
+  "report_date": "Wednesday, 23 December 2026",
+  "generated_at": "23 Dec 2026 09:37 HKT",
+  "generated_iso": "2026-12-23T09:37:16.245234+08:00",
   "build": {
-    "method": "gemini:gemini-3.6-flash",
+    "method": "gemini:gemini-3.8-flash",
     "log": [
       "Mute rules: 0 active (0 from issues)",
       "[work] 明報 經濟: HTTP 403 Forbidden",
       "[work] 明報 國際: HTTP 403 Forbidden",
       "[work] 明報 即時經濟: HTTP 403 Forbidden",
       "[work] Fintech News HK: HTTP 403 Forbidden",
-      "[work] 215 items after filtering",
+      "[work] 229 items after filtering",
       "[smalltalk_hk] 明報 經濟: HTTP 403 Forbidden",
       "[smalltalk_hk] 明報 國際: HTTP 403 Forbidden",
-      "[smalltalk_hk] 36 items after filtering",
+      "[smalltalk_hk] 57 items after filtering",
       "[smalltalk_sg] Workers' Party: HTTP 404 Not Found",
-      "[smalltalk_sg] 27 items after filtering",
+      "[smalltalk_sg] 19 items after filtering",
       "[personal_hk] 明報 港聞: HTTP 403 Forbidden",
       "[personal_hk] 明報 娛樂: HTTP 403 Forbidden",
       "[personal_hk] 明報 副刊: HTTP 403 Forbidden",
       "[personal_hk] 明報 即時港聞: HTTP 403 Forbidden",
-      "[personal_hk] 212 items after filtering",
+      "[personal_hk] 226 items after filtering",
       "[personal_sg] Workers' Party: HTTP 404 Not Found",
-      "[personal_sg] 15 items after filtering",
+      "[personal_sg] 18 items after filtering",
       "[juicy_hk] 明報 港聞: HTTP 403 Forbidden",
       "[juicy_hk] 明報 娛樂: HTTP 403 Forbidden",
       "[juicy_hk] 明報 副刊: HTTP 403 Forbidden",
       "[juicy_hk] 明報 即時港聞: HTTP 403 Forbidden",
-      "[juicy_hk] 531 items after filtering",
-      "[juicy_sg] 222 items after filtering",
-      "Trimmed 8 clusters to fit the 60,000 character budget",
-      "HKMA liquidity: 100 sessions through 2026-12-21",
+      "[juicy_hk] 518 items after filtering",
+      "[juicy_sg] 240 items after filtering",
+      "HKMA liquidity: 100 sessions through 2026-12-22",
       "HIBOR fixing looked old (2026-11-30); trying another query",
       "HIBOR fixing looked old (2026-11-30); trying another query",
-      "USD/HKD: HKMA series ends 2026-11-30; using the ECB reference rate through 2026-12-21",
-      "HKMA history: backfilled 1 sessions, 126 stored, latest 2026-12-21",
-      "Candidates sent: work=10, smalltalk_hk=11, smalltalk_sg=11, personal_hk=11, personal_sg=11, juicy_hk=11, juicy_sg=11",
-      "Prompt size: 65,008 characters",
+      "USD/HKD: HKMA series ends 2026-11-30; using the ECB reference rate through 2026-12-22",
+      "HKMA history: backfilled 1 sessions, 127 stored, latest 2026-12-22",
+      "Candidates sent: work=12, smalltalk_hk=12, smalltalk_sg=12, personal_hk=12, personal_sg=12, juicy_hk=12, juicy_sg=12",
+      "Prompt size: 63,463 characters",
       "Models available (v1beta): gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gemini-helium, gemini-4-helium, lyria-3-clip-preview",
-      "Model gemini-3.8-flash failed: HTTP Error 503: Service Unavailable",
-      "Model gemini-3.7-flash failed: HTTP Error 503: Service Unavailable",
-      "Model used: gemini-3.6-flash",
-      "[smalltalk_hk] model returned 4, topped up by 1 to 5",
-      "[smalltalk_sg] model returned 3, topped up by 2 to 5",
-      "[personal_hk] model returned 4, topped up by 1 to 5",
+      "Model used: gemini-3.8-flash",
       "[personal_sg] model returned 3, topped up by 2 to 5",
-      "[juicy_hk] model returned 2, topped up by 3 to 5",
+      "[juicy_hk] model returned 4, topped up by 1 to 5",
       "[juicy_sg] model returned 2, topped up by 3 to 5",
       "Talking points: from the model",
       "4 of 13 banks were not readable — shown as not checked, no number"
@@ -57,11 +51,11 @@
     "lines": [
       {
         "k": "跑步天氣",
-        "v": "今日 14–20°C（現時 16°C） · 降雨機會低 · 大致多雲。日間短暫時間有陽光"
+        "v": "今日 19–24°C（現時 19°C） · 降雨機會低 · 大致天晴"
       },
       {
         "k": "",
-        "v": "紫外線 1（低） · 空氣質素 一般 2–3（低）／路邊 3（低）；預測 今日下午 低至中；明日上午 低"
+        "v": "紫外線 0.6（低） · 空氣質素 一般 2–4（低至中）／路邊 3（低）；預測 今日上午、今日下午 低至中"
       },
       {
         "k": "提示",
@@ -69,42 +63,37 @@
       },
       {
         "k": "今個週末",
-        "v": "12月26日（六）12–16°C，大致多雲及乾燥；12月27日（日）11–17°C，大致天晴及乾燥"
+        "v": "12月26日（六）12–16°C，早晚寒冷；12月27日（日）10–16°C，早上寒冷"
       }
     ],
-    "tmin": 14,
-    "tmax": 20,
-    "current_temp": 16,
+    "tmin": 19,
+    "tmax": 24,
+    "current_temp": 19,
     "rain_chance": "低",
-    "today_text": "大致多雲。日間短暫時間有陽光",
+    "today_text": "大致天晴",
     "warnings": [],
-    "uv": 1,
+    "uv": 0.6,
     "uv_desc": "低",
-    "aqhi": "一般 2–3（低）／路邊 3（低）；預測 今日下午 低至中；明日上午 低",
+    "aqhi": "一般 2–4（低至中）／路邊 3（低）；預測 今日上午、今日下午 低至中",
     "tip": "天氣大致適合戶外跑。",
     "weekend_label": "今個週末",
-    "weekend": "12月26日（六）12–16°C，大致多雲及乾燥；12月27日（日）11–17°C，大致天晴及乾燥",
-    "desc": "大致多雲。日間短暫時間有陽光",
+    "weekend": "12月26日（六）12–16°C，早晚寒冷；12月27日（日）10–16°C，早上寒冷",
+    "desc": "大致天晴",
     "hmin": 60,
-    "hmax": 80
+    "hmax": 85
   },
   "hkma": {
     "available": true,
     "stale": false,
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "balance_hkdm": 54113.0,
-    "change": -1533.0,
-    "flat_sessions": 1,
-    "hibor_1m": 4.01018,
-    "hibor_on": 4.1,
+    "change": 0.0,
+    "flat_sessions": 2,
+    "hibor_1m": 4.20798,
+    "hibor_on": 4.17,
     "base_rate": 4.5
   },
   "hkma_bars": [
-    {
-      "year": "11-02",
-      "value": 53999.0,
-      "date": "2026-11-02"
-    },
     {
       "year": "11-03",
       "value": 53999.0,
@@ -279,26 +268,26 @@
       "year": "12-21",
       "value": 54113.0,
       "date": "2026-12-21"
+    },
+    {
+      "year": "12-22",
+      "value": 54113.0,
+      "date": "2026-12-22"
     }
   ],
   "treasury": {
     "balance": {
       "available": true,
       "stale": false,
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "value_hkdm": 54113.0,
-      "change_hkdm": -1533.0,
-      "flat_sessions": 1,
+      "change_hkdm": 0.0,
+      "flat_sessions": 2,
       "base_rate": 4.5,
       "base_rate_change_bp": 0.0,
-      "components": [
-        {
-          "label": "Discount-window reversal",
-          "hkdm": -1533.0
-        }
-      ],
+      "components": [],
       "source": "HKMA daily figures of interbank liquidity",
-      "history_through": "2026-12-21",
+      "history_through": "2026-12-22",
       "window_change_hkdm": 114.0
     },
     "hibor": {
@@ -311,9 +300,9 @@
         {
           "code": "ON",
           "label": "Overnight",
-          "rate": 4.1,
-          "change_bp": 53.0,
-          "as_of": "2026-12-21"
+          "rate": 4.17,
+          "change_bp": 7.0,
+          "as_of": "2026-12-22"
         },
         {
           "code": "1W",
@@ -325,9 +314,9 @@
         {
           "code": "1M",
           "label": "1-month",
-          "rate": 4.01018,
-          "change_bp": 8.8,
-          "as_of": "2026-12-21"
+          "rate": 4.20798,
+          "change_bp": 19.8,
+          "as_of": "2026-12-22"
         },
         {
           "code": "3M",
@@ -353,21 +342,21 @@
       ],
       "source": "HKMA, HKAB HIBOR fixing",
       "mixed_dates": true,
-      "daily_as_of": "2026-12-21",
+      "daily_as_of": "2026-12-22",
       "curve_as_of": "2026-11-30"
     },
     "fx": {
       "available": true,
       "stale": false,
-      "as_of": "2026-12-21",
-      "prev_date": "2026-12-18",
-      "spot": 7.8304,
-      "change_pips": -48,
+      "as_of": "2026-12-22",
+      "prev_date": "2026-12-21",
+      "spot": 7.8343,
+      "change_pips": 39,
       "strong": 7.75,
       "weak": 7.85,
-      "pct_through_band": 80.40000000000032,
-      "pips_to_weak": 196,
-      "pips_to_strong": 804,
+      "pct_through_band": 84.30000000000013,
+      "pips_to_weak": 157,
+      "pips_to_strong": 843,
       "market_activities": [],
       "fx_forecast": [],
       "sessions_checked": 10,
@@ -377,12 +366,12 @@
       "available": true,
       "stale": false,
       "label": "1M HIBOR − 30-day average SOFR",
-      "hibor_1m": 4.01018,
-      "hibor_as_of": "2026-12-21",
-      "usd_rate": 4.03099,
+      "hibor_1m": 4.20798,
+      "hibor_as_of": "2026-12-22",
+      "usd_rate": 4.03936,
       "usd_label": "30-day average SOFR",
-      "usd_as_of": "2026-12-21",
-      "spread_bp": -2.1,
+      "usd_as_of": "2026-12-22",
+      "spread_bp": 16.9,
       "note": "US leg is the New York Fed 30-day compounded SOFR average, not CME Term SOFR.",
       "source": "HKMA; Federal Reserve Bank of New York"
     }
@@ -396,15 +385,48 @@
         "blurb": "Strategy, regulation, competition, virtual banks, HKMA and SFC, stablecoins and digital assets.",
         "items": [
           {
-            "point": "金管局與印尼央行實施印尼盾與離岸人民幣雙邊貨幣交易框架，並深化「轉數快x銀聯二維碼」跨境支付。",
-            "so_what": "這為數位銀行擴展東盟跨境支付與離岸人民幣結算業務提供了監管政策支持。",
+            "point": "Hazel Network, founded by Vantage Bank and Custodia Bank, has launched tokenized deposits into production on Ethereum for US member banks.",
+            "so_what": "Validates commercial appetite for multi-bank tokenized deposit rails and underscores the need for digital banks to monitor permissioned blockchain settlement architectures.",
             "sources": [
               {
-                "name": "RTHK 財經",
-                "url": "https://news.rthk.hk/rthk/ch/component/k2/1882363-20261221.htm"
+                "name": "Ledger Insights",
+                "url": "https://www.ledgerinsights.com/hazel-network-for-tokenized-deposits-goes-into-production/"
               }
             ],
-            "title": "金管局與印尼央行實施印尼盾與離岸人民幣雙邊貨幣交易框架"
+            "title": "Hazel Network for tokenized deposits goes into production"
+          },
+          {
+            "point": "HSBC is consolidating its Hong Kong asset management unit with Hang Seng Investment Management while maintaining Hang Seng Bank under an independent banking license.",
+            "so_what": "Signals aggressive group-level cost and product consolidation among incumbent leaders while keeping separate front-facing banking charters intact.",
+            "sources": [
+              {
+                "name": "Now 新聞",
+                "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16aWVsQVdNVEw1WGxseDd5c2dkNzFsekFXVm1ndkhhRjJtR1BkbHhVTllFT2N2OEhXVHp1LUN4bUduaXJfdW1IM0ExcGtUZkFENEVZREZCOTlHeS01NVhzTG5aeVI?oc=5"
+              },
+              {
+                "name": "Yahoo 財經",
+                "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxOckswRnRJWDhVM2Zyd1p0ejVlSDBjQ1lqNFBwQkt1XzQzYzFsMzQxXzNxVjVTeXlueGhJV1RtVTQ5ZXFPanhvRzI2ZXNHQ25lLTh3aGpGSFkxZnQ0d1FCellMR1Q0QmJDTXdLd1FHWkUtR2RJbm9qNDJ0azVMb2NkeThNVjI5a2g5X2g5YU5ySzdVOUQ3RXVOYUFNczR1UDJtYmZkVWFfbG91TEpQY0g4YlFuTTdHT2ZpcHJHZmNpOVFtZEZXbjltS0Q2bHVKRUE5TDlfeXJob3ZsaWJxTDJhY3hvSUNfWkgwcS1hZUNxNk9vcHZoRjJTV2tkRWlSaFJUbFV0U05KQUNxbVVNTFQtdno5YVFvR0Ytbm1IckxlUUVQZmJYNXoxdE1ocEhCLUdlUDRDSWRCbER0OUs0RHJSS1dMRm5NMjdNUmxsZ2poY3dlSE5FVktaNTNJellBMS1QNmJvcjk3ZFRYY0VRSVRUUUJoS3NKSmgyOXFBTGNkNHdQLVZqd3V4RXJUX0NJYi0xa2pMZDhGcmlPWjhLaE85bVREalBzSEYzbGtJTDVXN2gtT2wzU084UkxQV3RWVTNlX2tlREdsMVpxODVEdW4zeFF3QjA0ajZvb2xteVZmNWpoRnNUUmpVdUY2RXd4XzlBTXBjaHYxQTMwYkRsc0g3aTEzMjJiZXBJbWNnLWlxdw?oc=5"
+              }
+            ],
+            "title": "【滙豐】擬合併港資管業務 恒生銀行續獨立營運"
+          }
+        ]
+      },
+      {
+        "id": "business",
+        "label": "Business heads",
+        "blurb": "Product, customer and market moves by competitors.",
+        "items": [
+          {
+            "point": "Hong Kong retail banks are actively promoting 'Money Lock' tools requiring in-person branch visits to unlock customer balances.",
+            "so_what": "Presents a clear competitive angle for digital-only lenders to develop friction-managed, non-branch security solutions that deliver equal anti-fraud assurance.",
+            "sources": [
+              {
+                "name": "明報新聞網",
+                "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPNXJMblBJcEptaHZDWTQwQlBZNGR0NVBSTmNhWWV0S2poTW5qdTN1cVdCUVpBNnctczlZU3dNZHh3QXNwLWg2elZFTjM0MkVJb2ZoRWtxTllpelVZUTdSdWxkQktCNkhuc3FXTm50blNDWDdTWGtsNXZQUkxKS3doQTlsaGtHajdGel8tQ3NQXzVPSGt6clRsSDV4a29feVB0c2dTWEptRDNBMk1GRjhJNXZtQjFnQTBZMWxwcmZ3TXVfbE40Vi15cU1YZnAycnpfaWU3dTF0dWY0NDVGU3YxMDk2Rlo5Tnl3Yk9KaHJuLUFmN2xZa0dqOTM4ODE4RjRhZ0J0T2Zod1lscTJYOGEzdVlJUEVHc0dnMUlPaE5kSHNJbmctT2N6YmxpYWhlOHNvOWxPbFJZbHBRem4tMnFtOHdmRlFxWFd0SFFlTWtIX1EtUVlTVFQ4RjQweUdTUkJmbjZsX1l2U2o2aUdDWHkzazNwaEdTUFphQXY2bDI4dlVleHBURFpVVGZ2blQ5T1Zhdll0OHJOV0tjYjU3eDRIY1l5SnRRUQ?oc=5"
+              }
+            ],
+            "title": "智安存助「鎖住」存款防盜 不可轉錢 須親臨銀行解鎖 - 20261222 - 經濟"
           }
         ]
       },
@@ -414,26 +436,34 @@
         "blurb": "Rate moves, liquidity, deposit competition and promo trends.",
         "items": [
           {
-            "point": "1個月港元拆息（HIBOR）升破4.01厘，創下近20個月新高。",
-            "so_what": "同業拆借資金成本上升，財政部需重新評估短期負債成本及貸款定價策略。",
+            "point": "One-month HIBOR has climbed above 4.01% to hit a 20-month peak.",
+            "so_what": "Increases short-term interbank funding costs and puts immediate upward pressure on wholesale financing facilities.",
             "sources": [
               {
                 "name": "Yahoo 財經",
                 "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNmRkak5GWldRWk92X3Nnb2xpYjEzLVFFMXMzVnVkZ0RqVlNuZ1Y3UENqZG5uX293UXRtN0g3U0Nrbi04WElOYWVsMWJhdVgwTzhRNm8zaG5JSkZ5UHVFOG5aa0pzLXg3NTdoMVg4R1ZiVWpSMDNtaUw0ejVNTTFXZzg4MmlQY1k1LWRFWUI3YTlXTS1pMnNTdTVqMWxJR0QwdUlVMldCaFJaZTRjNnZRc0RrSHdqazRoOVl1T0VxaDBmYjd6bUYxS0puMEVLQ29zYVliTEZhXzR0UHc4d2dkcldhQXFOdGRnTGkyb25McGt3am16NGlwdUNHS0d0MEI2QnlSZHlIRGV2MzhUYXR2UzJGbmJSYnNHUW1RTS13dDdkZ2M?oc=5"
+              },
+              {
+                "name": "香港01",
+                "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPLW9SSXotdTM0bzFoTWZhRDN6ZHhEUVZvUVJEbmM1ZGE4ZWgxek9LTm9CNXRhUzdCclVGQnpBVUxXbWx5eWFKamdka1F5eC00dXBzUmZJcXlPRVp6c29GWnpxWXRzTFplLUUtOVRYVEY3aHdyZnRnODQ1VFFvREtUQk9GLWY3REsycS02cVptdndvVU1UUkE0cVk4b1JoZ3I4clp0MUlmakg3UzAxZ1RJcXE2Y292T0xCMEFyQVlodUlyVWhSTjRNbW5vWkFfNzVQNkF0RFQzY0hKajlYMjRHUXBGRnhTWVczbU1uSkVRZEhxcHRFN1kya2Ffcm1wa1hQbGlyOHhsc2ZGZTNfQjdjWWs1MzU3SlNISTVYSXRqT2R5aVpFdVNhWXlneVYyYUZm?oc=5"
               }
             ],
             "title": "《HIBOR》一個月港元拆息升至4.01厘 創近20個月新高"
           },
           {
-            "point": "華僑銀行推出一年期港元定期存款優惠，年利率達3.78厘。",
-            "so_what": "同業加大力道鎖定長期資金，數碼銀行在吸納零售存款時面臨更大的利率競爭壓力。",
+            "point": "Major retail lenders have lifted deposit yields, with HSBC offering up to 3.6% for select customers and OCBC pricing 12-month fixed deposits at 3.78%.",
+            "so_what": "Forces digital banks to evaluate their promotional time-deposit pricing to prevent deposit attrition against escalating peer campaigns.",
             "sources": [
               {
-                "name": "明報新聞網",
-                "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdXd3eG5DeU1tOHRxRGg3RmlQZXdaVFljNHdvbE5IMi15MlRYX2J1VzJhZUxDSFRPUnBIXzZHZndOVGIzU3hOQ1ZkNjhMbDJOdVlZLTlCaXk3d015X3c3OFMtUXh2VWRCQm1NNndjdlJkazZMc3BTNktPOEZSMnBrblBsZWFsUFRsaTY4aFRfQzJHREVCVmRMc2NaeDh5blIyc1FYSWltTWd6cjNVRjhGT2ZSYU9Jel9aVmpwVmhwaTBlSnpRSHVKV3oza1FzUDExT3VVN0NFekVEQTN2NVhrNGZUVTBDWG53TE9RY0NPQi1jM3N1ajZFNGdPLXBHbFZuekY0bmh5Z1ZwdVlRYXJVWjdwR08tdHIx?oc=5"
+                "name": "香港01",
+                "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxPRDRVSWhjTGxUUm9hQVR6ZWFDdEFMMVlFTzBKUWRGVUE2dElHTDE3ZHNuZEJhNGMwZERscHNYTGMzWC1McFg2UUY5a25YdWw4c3VkX3lCb2ZPRmpOWlN4cWJhMFhfcjRZSHBOS2lIRHlBNGk2R1k1RExCNGFSaGhSRFdaTUNQMXJCX1BuSFNvaE5JTkVCNFdJaXk1UTI3YWRrd2VVbk5xWDBMOTdzbWFRME12RUxURVN6OXdUTzdRSHFzMzRSSHk0djBfZndPd3ZWcXVROHoxd24xZ0VTOWFMYXZCSzEzeV9ybVpMR2hqLVhDNXBCbHdFZUdIN2cyZkx0Z2RCWmxTOENMelFDb0QyMnM2NVZEODlLUG1hMG1QZXdmb2l1NzNVSDdSZzVfSUJXS0MzMlRIdmN3NEp3SFhYZFJHc0xEVUROVlg5ZkdpMnZka2hyb21YMEtKVVVQZWFLQTg4SF9KZk90QldKYlphbFdEeXhadlFULXVPTHlaaVlQenZFNHQ2bkZjVXVzNGlQZWpVZ1RTUXJEbHlueGVtTnBDaw?oc=5"
+              },
+              {
+                "name": "明報財經網",
+                "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNMC1iaUdXaGJEOE9EaHZ0d2szQXNGT0VCMjd1SVBBY245enR4LVJpUFFMSGs3RFB0TWtXcUtFWHVoZEpwREhyV2czUGR1b3RobzBSWVpfVkktN0RMWnNtOUNyNmhETnQ0TGpmRS1aempNYjVOcnlwczRueFptUkgxcFZmZDJqSmhQY3k3NEgxWk9UMkx5cEp1UDJiUTdKODRjZExRdjBFUnh6UHp3ZlBPUGpDSl9UMGg4S2R2RHNfQlhBX2JYb2JkRFBwR29UcFJYVjAyem9kMjU0RkR2S3IzSVFGUDN6SUNyTXYzNno4YXg1OUJhUFFlemFidUs4THZRUTZiekk4ck9EUWRyYTVaRUdnc0MyajQ0NEZyN0FMTktmUQ?oc=5"
               }
             ],
-            "title": "華僑銀行港元一年存息3.78厘 - 20261221 - 經濟"
+            "title": "定期存款"
           }
         ]
       }
@@ -683,264 +713,209 @@
     "work": [
       {
         "zh": [
-          "金管局與印尼央行實施貨幣交易框架",
-          "特許做市商提供印尼盾與離岸人民幣兌換",
-          "同場深化「轉數快x銀聯二維碼」跨境支付"
+          "Vantage與Custodia創立代幣化存款網絡",
+          "Hazel Network完成試點後向全美銀行開放",
+          "存款代幣於以太坊成員銀行間結算轉移"
         ],
-        "en": "The Hong Kong Monetary Authority and Bank Indonesia have launched a bilateral currency trading framework for the Indonesian rupiah and offshore RMB. Designated market-making banks will provide direct exchange and settlement services to facilitate cross-border trade and investment. The two central banks also enhanced cross-border payment connectivity following the rollout of FPS and UnionPay QR code services.",
+        "en": "Hazel Network, a blockchain payment solution founded by Vantage Bank and Custodia Bank, has launched into production and opened to all US banks following pilot runs. The network enables tokenized deposits to move between member institutions on the Ethereum blockchain.",
         "sources": [
           {
-            "name": "RTHK 財經",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882363-20261221.htm"
+            "name": "Ledger Insights",
+            "url": "https://www.ledgerinsights.com/hazel-network-for-tokenized-deposits-goes-into-production/"
           }
         ],
-        "title": "金管局與印尼央行實施印尼盾與離岸人民幣雙邊貨幣交易框架"
+        "title": "Hazel Network for tokenized deposits goes into production"
       },
       {
         "zh": [
-          "滙豐擬合併香港資產管理業務",
-          "滙豐投資管理香港與恒生投資預計明年整合",
-          "恒生銀行將繼續保持獨立牌照營運"
+          "滙豐擬合併香港投資管理與恒生投資業務",
+          "預計整項資產管理業務整合於明年完成",
+          "恒生銀行確認將繼續維持獨立牌照營運"
         ],
-        "en": "HSBC plans to combine its asset management business in Hong Kong by merging HSBC Asset Management Hong Kong with Hang Seng Investment Management. The merger is expected to complete next year. Hang Seng Bank will continue to operate independently under its own banking license.",
+        "en": "HSBC plans to merge HSBC Global Asset Management Hong Kong with Hang Seng Investment Management, with completion expected next year. Hang Seng Bank will continue to operate as an independently licensed bank.",
         "sources": [
+          {
+            "name": "Now 新聞",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16aWVsQVdNVEw1WGxseDd5c2dkNzFsekFXVm1ndkhhRjJtR1BkbHhVTllFT2N2OEhXVHp1LUN4bUduaXJfdW1IM0ExcGtUZkFENEVZREZCOTlHeS01NVhzTG5aeVI?oc=5"
+          },
           {
             "name": "Yahoo 財經",
-            "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNckswRnRJWDhVM2Zyd1p0ejVlSDBjQ1lqNFBwQkt1XzQzYzFsMzQxXzNxVjVTeXlueGhJV1RtVTQ5ZXFPanhvRzI2ZXNHQ25lLTh3aGpGSFkxZnQ0d1FCellMR1Q0QmJDTXdLd1FHWkUtR2RJbm9qNDJ0azVMb2NkeThNVjI5a2g5X2g5YU5ySzdVOUQ3RXVOYUFNczR1UDJtYmZkVWFfbG91TEpQY0g4YlFuTTdHT2ZpcHJHZmNpOVFtZEZXbjltS0Q2bHVKRUE5TDlfeXJob3ZsaWJxTDJhY3hvSUNfWkgwcS1hZUNxNk9vcHZoRjJTV2tkRWlSaFJUbFV0U05KQUNxbVVNTFQtdno5YVFvR0Ytbm1IckxlUUVQZmJYNXoxdE1ocEhCLUdlUDRDSWRCbER0OUs0RHJSS1dMRm5NMjdNUmxsZ2poY3dlSE5FVktaNTNJellBMS1QNmJvcjk3ZFRYY0VRSVRUUUJoS3NKSmgyOXFBTGNkNHdQLVZqd3V4RXJUX0NJYi0xa2pMZDhGcmlPWjhLaE85bVREalBzSEYzbGtJTDVXN2gtT2wzU084UkxQV3RWVTNlX2tlREdsMVpxODVEdW4zeFF3QjA0ajZvb2xteVZmNWpoRnNUUmpVdUY2RXd4XzlBTXBjaHYxQTMwYkRsc0g3aTEzMjJiZXBJbWNnLWlxdw?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxOckswRnRJWDhVM2Zyd1p0ejVlSDBjQ1lqNFBwQkt1XzQzYzFsMzQxXzNxVjVTeXlueGhJV1RtVTQ5ZXFPanhvRzI2ZXNHQ25lLTh3aGpGSFkxZnQ0d1FCellMR1Q0QmJDTXdLd1FHWkUtR2RJbm9qNDJ0azVMb2NkeThNVjI5a2g5X2g5YU5ySzdVOUQ3RXVOYUFNczR1UDJtYmZkVWFfbG91TEpQY0g4YlFuTTdHT2ZpcHJHZmNpOVFtZEZXbjltS0Q2bHVKRUE5TDlfeXJob3ZsaWJxTDJhY3hvSUNfWkgwcS1hZUNxNk9vcHZoRjJTV2tkRWlSaFJUbFV0U05KQUNxbVVNTFQtdno5YVFvR0Ytbm1IckxlUUVQZmJYNXoxdE1ocEhCLUdlUDRDSWRCbER0OUs0RHJSS1dMRm5NMjdNUmxsZ2poY3dlSE5FVktaNTNJellBMS1QNmJvcjk3ZFRYY0VRSVRUUUJoS3NKSmgyOXFBTGNkNHdQLVZqd3V4RXJUX0NJYi0xa2pMZDhGcmlPWjhLaE85bVREalBzSEYzbGtJTDVXN2gtT2wzU084UkxQV3RWVTNlX2tlREdsMVpxODVEdW4zeFF3QjA0ajZvb2xteVZmNWpoRnNUUmpVdUY2RXd4XzlBTXBjaHYxQTMwYkRsc0g3aTEzMjJiZXBJbWNnLWlxdw?oc=5"
           }
-        ]
+        ],
+        "title": "【滙豐】擬合併港資管業務 恒生銀行續獨立營運"
       },
       {
         "zh": [
-          "金管局成立量子金融專家小組",
-          "旨在提升香港金融業量子網絡安全準備度",
-          "螞蟻集團及銀行公會已表態支持或加入"
+          "港元一個月拆息升穿4厘創近20個月高",
+          "滙豐上調定存息特選客戶最高達3.6厘",
+          "華僑銀行12個月定存息率高達3.78厘"
         ],
-        "en": "The HKMA has established a Quantum Financial Expert Group to help Hong Kong's banking and financial sectors prepare for cybersecurity threats linked to quantum computing. The Hong Kong Association of Banks welcomed the move, and Ant Group has joined the expert panel.",
-        "sources": [
-          {
-            "name": "信報網站",
-            "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPX01TRjJHcjFmcHE2alZMNHZwaEt3ay00U2RndWs5TUZLYTNSMXJDeHAyeFBSb0kwcWU3WElQRUpOVXd4YmhGWWYwejJWRlUzRDVWSnJDN0wxVUQ4cllPeFo4clh4bUVOOTdEdm56d0pZdW9VbUN2YU9laHRkNDRUczE1elE4dHFiUGd0X2xLbWM1OEVHYzlpQmhIQV9uTUN4OEhQS3lrY0ZoVnZNNmdUZm9HMnUzcUpCZGlxN29SY1pFcEJSQUxIOU5YcnRYX3VoNnhNTDI1aC1OWWlwbHpFX3U5SlFrZ0JqdGJpYUdXM0gwZGt2a0JaVG51OHVYcmRjZ25PaERBLTV2WE9GVmhzTXQ0elFXYmZxZ3V2SDdsVWtuSEpSbmY3WmpQUWFaM243UFhkdlRn?oc=5"
-          }
-        ]
-      },
-      {
-        "zh": [
-          "華僑銀行上調港元定期存款利率",
-          "一年期港元定期存款年利率達3.78厘",
-          "反映本地銀行爭奪中長期資金"
-        ],
-        "en": "OCBC Bank has set its one-year Hong Kong dollar time deposit interest rate at 3.78%. The competitive offer highlights ongoing efforts by retail banks in Hong Kong to lock in longer-term local currency liquidity.",
-        "sources": [
-          {
-            "name": "明報新聞網",
-            "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdXd3eG5DeU1tOHRxRGg3RmlQZXdaVFljNHdvbE5IMi15MlRYX2J1VzJhZUxDSFRPUnBIXzZHZndOVGIzU3hOQ1ZkNjhMbDJOdVlZLTlCaXk3d015X3c3OFMtUXh2VWRCQm1NNndjdlJkazZMc3BTNktPOEZSMnBrblBsZWFsUFRsaTY4aFRfQzJHREVCVmRMc2NaeDh5blIyc1FYSWltTWd6cjNVRjhGT2ZSYU9Jel9aVmpwVmhwaTBlSnpRSHVKV3oza1FzUDExT3VVN0NFekVEQTN2NVhrNGZUVTBDWG53TE9RY0NPQi1jM3N1ajZFNGdPLXBHbFZuekY0bmh5Z1ZwdVlRYXJVWjdwR08tdHIx?oc=5"
-          }
-        ],
-        "title": "華僑銀行港元一年存息3.78厘 - 20261221 - 經濟"
-      },
-      {
-        "zh": [
-          "一個月港元拆息升破4.01厘",
-          "HIBOR創近20個月以來新高",
-          "反映歲晚及市場資金面持續緊絀"
-        ],
-        "en": "The one-month Hong Kong Interbank Offered Rate (HIBOR) climbed past 4.01%, reaching its highest level in nearly 20 months. The surge underscores tightening liquidity pressures in the local interbank market ahead of year-end.",
+        "en": "Hong Kong's one-month HIBOR surpassed 4.01%, hitting a near 20-month high amid tight year-end funding. In response, retail lenders including HSBC and OCBC have lifted fixed deposit rates, with select tiers offering up to 3.78%.",
         "sources": [
           {
             "name": "Yahoo 財經",
             "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNmRkak5GWldRWk92X3Nnb2xpYjEzLVFFMXMzVnVkZ0RqVlNuZ1Y3UENqZG5uX293UXRtN0g3U0Nrbi04WElOYWVsMWJhdVgwTzhRNm8zaG5JSkZ5UHVFOG5aa0pzLXg3NTdoMVg4R1ZiVWpSMDNtaUw0ejVNTTFXZzg4MmlQY1k1LWRFWUI3YTlXTS1pMnNTdTVqMWxJR0QwdUlVMldCaFJaZTRjNnZRc0RrSHdqazRoOVl1T0VxaDBmYjd6bUYxS0puMEVLQ29zYVliTEZhXzR0UHc4d2dkcldhQXFOdGRnTGkyb25McGt3am16NGlwdUNHS0d0MEI2QnlSZHlIRGV2MzhUYXR2UzJGbmJSYnNHUW1RTS13dDdkZ2M?oc=5"
+          },
+          {
+            "name": "香港01",
+            "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxPRDRVSWhjTGxUUm9hQVR6ZWFDdEFMMVlFTzBKUWRGVUE2dElHTDE3ZHNuZEJhNGMwZERscHNYTGMzWC1McFg2UUY5a25YdWw4c3VkX3lCb2ZPRmpOWlN4cWJhMFhfcjRZSHBOS2lIRHlBNGk2R1k1RExCNGFSaGhSRFdaTUNQMXJCX1BuSFNvaE5JTkVCNFdJaXk1UTI3YWRrd2VVbk5xWDBMOTdzbWFRME12RUxURVN6OXdUTzdRSHFzMzRSSHk0djBfZndPd3ZWcXVROHoxd24xZ0VTOWFMYXZCSzEzeV9ybVpMR2hqLVhDNXBCbHdFZUdIN2cyZkx0Z2RCWmxTOENMelFDb0QyMnM2NVZEODlLUG1hMG1QZXdmb2l1NzNVSDdSZzVfSUJXS0MzMlRIdmN3NEp3SFhYZFJHc0xEVUROVlg5ZkdpMnZka2hyb21YMEtKVVVQZWFLQTg4SF9KZk90QldKYlphbFdEeXhadlFULXVPTHlaaVlQenZFNHQ2bkZjVXVzNGlQZWpVZ1RTUXJEbHlueGVtTnBDaw?oc=5"
+          },
+          {
+            "name": "明報財經網",
+            "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNMC1iaUdXaGJEOE9EaHZ0d2szQXNGT0VCMjd1SVBBY245enR4LVJpUFFMSGs3RFB0TWtXcUtFWHVoZEpwREhyV2czUGR1b3RobzBSWVpfVkktN0RMWnNtOUNyNmhETnQ0TGpmRS1aempNYjVOcnlwczRueFptUkgxcFZmZDJqSmhQY3k3NEgxWk9UMkx5cEp1UDJiUTdKODRjZExRdjBFUnh6UHp3ZlBPUGpDSl9UMGg4S2R2RHNfQlhBX2JYb2JkRFBwR29UcFJYVjAyem9kMjU0RkR2S3IzSVFGUDN6SUNyTXYzNno4YXg1OUJhUFFlemFidUs4THZRUTZiekk4ck9EUWRyYTVaRUdnc0MyajQ0NEZyN0FMTktmUQ?oc=5"
           }
         ],
         "title": "《HIBOR》一個月港元拆息升至4.01厘 創近20個月新高"
+      },
+      {
+        "zh": [
+          "智安存機制助客戶鎖住指定存款防盜",
+          "被鎖定資金將受限制不可直接轉賬",
+          "客戶若需解鎖存款必須親臨銀行辦理"
+        ],
+        "en": "Banks are highlighting 'Money Lock' anti-scam features that allow retail depositors to securely lock away designated funds. Once locked, the funds cannot be transferred digitally and require customers to verify their identity in person at a branch to unlock.",
+        "sources": [
+          {
+            "name": "明報新聞網",
+            "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPNXJMblBJcEptaHZDWTQwQlBZNGR0NVBSTmNhWWV0S2poTW5qdTN1cVdCUVpBNnctczlZU3dNZHh3QXNwLWg2elZFTjM0MkVJb2ZoRWtxTllpelVZUTdSdWxkQktCNkhuc3FXTm50blNDWDdTWGtsNXZQUkxKS3doQTlsaGtHajdGel8tQ3NQXzVPSGt6clRsSDV4a29feVB0c2dTWEptRDNBMk1GRjhJNXZtQjFnQTBZMWxwcmZ3TXVfbE40Vi15cU1YZnAycnpfaWU3dTF0dWY0NDVGU3YxMDk2Rlo5Tnl3Yk9KaHJuLUFmN2xZa0dqOTM4ODE4RjRhZ0J0T2Zod1lscTJYOGEzdVlJUEVHc0dnMUlPaE5kSHNJbmctT2N6YmxpYWhlOHNvOWxPbFJZbHBRem4tMnFtOHdmRlFxWFd0SFFlTWtIX1EtUVlTVFQ4RjQweUdTUkJmbjZsX1l2U2o2aUdDWHkzazNwaEdTUFphQXY2bDI4dlVleHBURFpVVGZ2blQ5T1Zhdll0OHJOV0tjYjU3eDRIY1l5SnRRUQ?oc=5"
+          }
+        ],
+        "title": "智安存助「鎖住」存款防盜 不可轉錢 須親臨銀行解鎖 - 20261222 - 經濟"
+      },
+      {
+        "zh": [
+          "中信証券發表最新內銀板塊研究報告",
+          "預料內地上市銀行淨息差將持續承壓",
+          "估計至2027年板塊淨息差或再收窄4基點"
+        ],
+        "en": "CITIC Securities forecasts that the net interest margins (NIM) of listed mainland banks will remain under downward pressure. The brokerage expects industry NIM to narrow by approximately 4 basis points by 2027.",
+        "sources": [
+          {
+            "name": "AASTOCKS.com",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZVWZSY0p5aHJVQ2pSQXFrZy11UmpRekJjaWlxOGRaLW96dGN3YkluZEljLXI2MENYSWpGSFFPTU0wZnozLTNWU2VHbGZOZTk3QlJrSDFCTTVIV095WWZKc2tVRURlS3RnZlJSNzZZT3BvYUk?oc=5"
+          }
+        ],
+        "title": "中信証券料內地上市銀行2027年淨息差收窄4個基點"
+      },
+      {
+        "zh": [
+          "11月本港綜合消費物價指數按年升2.2%",
+          "整體通脹率與10月份公布水平持平",
+          "政府統計處指基本通脹率錄得輕微上升"
+        ],
+        "en": "Hong Kong's composite consumer price index rose 2.2% year-on-year in November, matching the rate recorded in October. According to the Census and Statistics Department, overall consumer inflation held steady while underlying inflation edged up slightly.",
+        "sources": [
+          {
+            "name": "RTHK finance",
+            "url": "https://news.rthk.hk/rthk/en/component/k2/1882335-20261221.htm"
+          }
+        ],
+        "title": "Inflation holds steady in November"
+      },
+      {
+        "zh": [
+          "內地經紀機構無憂傳媒完成Pre-IPO輪",
+          "傳融資估值約65億元人民幣擬赴港上市",
+          "公司回應指一切以官方公開信息為準"
+        ],
+        "en": "Mainland MCN firm Wuyou Media reportedly completed a Pre-IPO financing round at a valuation of RMB 6.5 billion, with plans for a Hong Kong IPO in the first half of next year. The company stated that all developments should be referenced from official disclosures.",
+        "sources": [
+          {
+            "name": "etnet 經濟通",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RUHAyc0gtT1RKRTdmbGpySlFhejk3bUJfVzMwa25nb2o4c1VLamEyU0FEbFZ0RThqUzlVQUFrNzY0YWxPZkVBb2htcVNxdGNrdVlEMjBjbGlYc1gwS0dxNjhNSy13WTZLUmFmRmp2VTNoTUZBdndxdWZuMlg?oc=5"
+          },
+          {
+            "name": "AASTOCKS.com",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHRucXl5dmVCZlJlUWFBRG8tcTUza2hmMEJGRThkdlpobWhxa0U3ZmozalJJNDE4VTE1bnJnVDEyLVZjcnczQmJScS1XNWJqTC0teGJsSWgyOHRjNkt6MUdhRExIS0tadUt3YTBSQWwtREJGRUJ3Mk9pWWkyb1RXQzBLcw?oc=5"
+          }
+        ],
+        "title": "【新股上市】無憂傳媒據報以65億人幣估值完成Pre-IPO輪融資，傳明年上半年赴港上市- 新聞-ET Net Mobile (Popup News)"
       }
     ],
     "smalltalk_hk": [
       {
-        "headline": "BYD plans to acquire F1 team and join grid by 2030",
-        "body": "BYD is planning to acquire the \"Toro Rosso\" (RB) Formula 1 team. The Chinese EV manufacturer aims to officially enter the F1 racing scene by 2030.",
+        "headline": "Hong Kong Waste Disposal Falls for Fourth Year",
+        "body": "Municipal solid waste disposal in Hong Kong dropped for the fourth consecutive year in 2025, according to the Environmental Protection Department. The overall recovery rate also climbed for a fifth straight year.",
         "sources": [
           {
-            "name": "信報網站",
-            "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNa2czUDQ3R0ozX2J6ckM1b1N2aDYxTDVoV2lyNzRJRlppbVliUEtiY2w3a2dOaHk1Wmo2STVlc1FYT2ZyYkJUcXRFc0VuUUFXU0NUcGxSY196VF84Vnp6bDd0dHkycFpHNlQtd0pvczA4THNicHRFNU9QSnpEb0xlelI5MVVLdFRnUlNiS3FCUHlMYVkzWFJnaWlYaGl5MjJUblJ1WkRnemRxRXhxcGU5Ql9pYklxVHFkc3dXUWg1TU8teFlMcG1MZmFJa2tVRkF1QnNmcjQ5c2hUTE5FeE1CRkVaREItaFZHZDJYclZqNWhKUTJmX01UajR6cDh5U0ZxX1R1Vmp6T2VINjg?oc=5"
+            "name": "news.gov.hk",
+            "url": "https://www.news.gov.hk/eng/2026/12/20261222/20261222_123401_708.html"
           }
         ],
-        "title": "比亞迪擬收購「小紅牛」 2030進軍F1"
+        "title": "HK waste disposal down for 4th year"
       },
       {
-        "headline": "DuPont acquires Nelipak for $1.63 billion",
-        "body": "DuPont has agreed to acquire healthcare packaging firm Nelipak for $1.63 billion. The transaction is intended to expand DuPont's existing healthcare business offerings.",
+        "headline": "Hong Kong Issues 2026 Bond Allocation Reports",
+        "body": "The government released the Infrastructure Bond Report 2026 and Green Bond Report 2026 detailing the deployment of bond proceeds. The funds support ongoing public infrastructure and sustainability initiatives.",
         "sources": [
           {
-            "name": "Yahoo 財經",
-            "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPYlJYWlBrMW5DWFhuVVJ2dWJsWDFvQWJLMV9vUC10QnJkUl82dFZiR2hIbkJOOURvUy1fVEc4ellRNlVPRVNRblZQNEhlWmJ4TTZIV3QzUFhfb3ZabFZtLUpvMmNrMko1Zl90ZHE2cGNpME5OSEl0Rm5KYlNNcXRuc3NiQi13NG14aFFCcGRWOWpaT0lhckVaZDZzRHlNNkFsOEhjV0ZHYjBPazVsa3I2UjRSNDZQZVpQSnVWWktfRzlscU9uY09pY29lTVlkOTI1Q1NURVU3aDh0NWQ1MGFUYk14aU41NGlTampwTV9RelhoekNNSTN6eDNtaXJfTFVJRFR3X2t4a2hkNWtpY29xY01sMUp6NTRaSm9fNXJIaVhxMUUtckdScnNhMEZobVR5eXRHODVkZy1Gd1pwZEpueHE5VjJ1UXhGcTVDa3I5TmdDQQ?oc=5"
+            "name": "news.gov.hk",
+            "url": "https://www.news.gov.hk/eng/2026/12/20261222/20261222_114829_905.html"
           }
         ],
-        "title": "杜邦斥16.3億美元收購Nelipak 以加強醫療保健業務組合"
+        "title": "Two bond reports released"
       },
       {
-        "headline": "Capital One buys Cars.com for $993 million",
-        "body": "Capital One Financial announced an agreement to buy Cars.com in a deal valued at $993 million.",
+        "headline": "Watsons China Probes Staff Self-Purchase Mandates",
+        "body": "Watsons China has launched an investigation into allegations that retail employees were pressured to pay out-of-pocket for products to hit sales targets.",
         "sources": [
           {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObVYtVGZKODFGUmFGcXAtWnJobC1LN25ObmNZTERRblVHLV9Zc3NrTG1KT1E2SXN3aWJWY2lQWktHQXpFOGp3d200dm10S2NERmdtSHBteHdlTnIyNi1fbkxPcmxMWXh4RDNKVVdVcmFOWG56VkVfdUFqX3hnVVhqd2NVRk1KdHpqb09v?oc=5"
+            "name": "明報新聞網",
+            "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPT3BuREcwakQtUm1VV1RZXy1VZDJTZ29MNFk2aHBnemNDdkNUSjhjVGI4eUVkYUo0ZkNVTVFCMzhZZHFKdklHc2xOcUR3VnpzQTVrQnNlY1VLOU5CQk96aWQtaHpQWDI1cTlScjRhSEhDTTZwV18yZVBuTjZ0Ynpfd3pZTHBTQjF2SmllakV5d2NVc09rcW1OMjd5NlNwSlMzMl9La0dsRWdhTDVQX3JjY3RZTzBGY2pZRE9rRDdQUUlDTGx1TExRR2psa2NiaGVpVjZLYnQtWEZJUlRUQWNDQWFNQlRNX283T1JXcjduRUFpc2UtbGVhbVBxRUFtc2JrRlBYUUNIUmRLazdJWUR4QVJjQllNRWppdnQ0N0p1MjdtSnVfZHJXblU3RmprTy1CeFFlNUNieTFCS2NkVy1kWkFxM3lRRjVweGI2V2hNcDdJVEpEM1V4SXhXeHFkUQ?oc=5"
           }
         ],
-        "title": "Capital One Financial將以9.93億美元收購Cars.com美股 US Stocks Quote - 外圍新聞內容Golbal News Content"
+        "title": "逼員工自費谷業績 屈臣氏中國：已啟調查 - 20261223 - 中國"
       },
       {
-        "headline": "Sony drops takeover bid for Tamron",
-        "body": "Sony has abandoned its planned acquisition of camera lens manufacturer Tamron. The move comes as consumer electronics companies face growing market volatility.",
+        "headline": "Gushengtang Acquires Singapore Wellness Firm",
+        "body": "Healthcare provider Gushengtang has acquired a Singapore-based wellness and health services company to broaden its physical offline footprint in the country.",
         "sources": [
           {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUnBQYldMM2lfZWhiMlo2Q3hUYXhid2o3YWhsV0F6YTJJMXRzWngxcmJWSFpKYlhFdWVVUFBXMWE2NW5ZSWRybklPeUZuemNOekVaNmYwbG9zcGJadzFGRHl0TWFfTG9CTC1xbUwzSFMyQ21ud2w0LUlTUmtvT2NJY1hCX3ZyZW85b3c?oc=5"
+            "name": "明報財經網",
+            "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNa3JNU2tjRURCZlJJM2hyTVFNc3NQZEczOFdCTVNlMDQyRmVGRXliaHVsT3Q4SDhVaXd2czgxTlV0cThZX1AwYm1lZVZscWE2V3NobVVpaXFoUDVjZS1zM3JJWGtVcFJqMjFjV2xkM2ZaREhRbEIxaWlYQUFnTTh5MmZiYUl4NUltMTBNdnVPVlpEdUY3Tk02RjZ3T055Mm81dkVqM2JaN0J6OTZCRGNPTFI1Vk03d0dKT2VISDVveGFnRWZJdWVSc0xUSzhUSE5uR1QyTlo5VE9GU3ZsZWQwaXY3UEpFVkRvSjl2VVB3VUxibEJsOUM0aDJVX3VkdW56clV4UW5YUGpmV1A1X1VsVk1mdlRlYlNpT1RZcVRhZG1IOGlNaE40S1RJOGRBS3lMcEV6YTdDSmxqZ1J1RFVZOXItVlpHcERGRlhYWWMtakpXOGJXNldXNXFBbWFUTHEyZzVHUXNqajE4SkFyNlhUX2dHRnBPSE5pSm1zbDFUczRBSHUwZWxn?oc=5"
           }
         ],
-        "title": "索尼放棄收購鏡頭製造商騰龍，消費電子業務面臨市場波動美股US Stocks Quote - 外圍新聞內容Golbal News Content"
+        "title": "固生堂收購新加坡養生保健服務公司 拓當地線下網絡 (13:00) - 20261222 - 即時財經新聞"
       },
       {
+        "headline": "Secret Hong Kong Letters Reveal Rescue of Cultural Treasures",
+        "body": "Four historical letters have surfaced detailing the covert operations of a Hong Kong group tasked with purchasing and preserving national relics in decades past.",
         "sources": [
           {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ2hPQjNiZ1doLTQwTmNvelVBcHdQRjV2ZHFlalA0TVg1YWZiNllvclJja0ZYS3NsYkVGODdRcElLMi1mZlZ3dmVYTlRULWs3ZHBvbTFpZTM3TUVlUzVUVDBHTG1CTHJERFhVbi1MMG13cTZzNENoa3JzYkY0QWdQTmxhc2M?oc=5"
+            "name": "香港文匯報",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kSHd6azljRGxKZDhhRVQ2cFFRRkxkRVhxTVFtcFc5ZTJncUp6cFdhU2RtWnAzeFNxTzd3Y1NMY2psMXJzT1lyMFFxR0poSExIeGR4TUx6d3psNlhGMEhpbWpNYnVma2pGNVVvSlJkXzBhOUEyX01z?oc=5"
           }
         ],
-        "title": "劍橋科技：調整收購蘇州鼎芯20%股權方案 業績考核期延長至2028年",
-        "headline": "劍橋科技：調整收購蘇州鼎芯20%股權方案 業績考核期延長至2028年",
-        "body": ""
+        "title": "【特稿】四封書信見證「香港秘密收購文物小組」搶救國寶- 內地"
       }
     ],
     "smalltalk_sg": [
       {
-        "headline": "Singapore expands probe into Megaspeed and three other firms over Nvidia chips",
-        "body": "Singapore authorities have widened their investigation into Megaspeed and three associated companies over the suspected illegal diversion of Nvidia AI chips. A veteran inspector has been appointed under the Companies Act to lead the probe.",
-        "sources": [
-          {
-            "name": "The Business Times",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORmx5VzYteXBEbk91d1JEQkVrVnc2WVAtS2ttYXFDWFhEb0V5ZFVDQVdvZ011STYxYXZtTFVwY2JlX2NwdzMzSWNSQmpDV1F2Ri16VlhPd1BjYTRiNXlZSWZjNmFqZWRqRlhtbUoyMmI5Y2w3bUFIWk1YWWV0aGY4d0YzM1VTUW1qRXd6V2J1STRfS0V2cnVnRFZ3ZEJIZXVES2k0ZTAxNk1ZVTdfc29wenFSU0JrV25tZW9QenJVUkF4dE00dEltNg?oc=5"
-          }
-        ],
-        "title": "Singapore appoints veteran liquidator Nicky Tan to lead probe into Megaspeed, three other firms"
-      },
-      {
-        "headline": "Security firm Eagle I probed for salary claims and employment breaches",
-        "body": "Singapore security agency Eagle I is under investigation by the Ministry of Manpower following 23 salary-related claims filed against the company.",
-        "sources": [
-          {
-            "name": "The Straits Times",
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZkFfcDdtZ1pZS1JTOXhSN0RxRVVJY2ktdHgxZjd1UjNBckZuYVpyaXV0RlRtbng3WktQSnY5TkVsbWpkQ1dQOVk2aUo0YlM0UjNNb1VYWmJOaGs5Ni1ab1cwOWEyMlhPMFllWkRwVTdjNno3eFF1S2ZDTTJCcWoxZk5ybmFVbDhUalFKMmQyRkQtZXljSXVmaDJDRUlHbW40VVJraDF1a1pRekJWUUhtWVRwWUdKYlNOWnFqNkYzTWdKcmpFQlc5U2NSV2hhdw?oc=5"
-          }
-        ],
-        "title": "S’pore security firm Eagle I under probe for possible MOM breaches; 23 salary-related claims filed"
-      },
-      {
-        "headline": "UOB reports 11,123 stolen credit card records recovered",
-        "body": "A security notice reported that 11,123 stolen credit card records associated with United Overseas Bank have been recovered.",
-        "sources": [
-          {
-            "name": "SOCRadar",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcDJ5NVFuWS1nTHNrZ0VlRGU5ZHBlSEVXbjJ1a1JBZXB6Q2dkQ0Y0a2NkWG9xdTdNTHZncUNrdWY3aHdiYVlJS0Zrb3N2NklmTG9Bc2lzWnh2RTVuc2ZackVvUW83OE5pLW1uNFdYSUJoWkhCNXY2MnJwRjVVOGFtcA?oc=5"
-          }
-        ],
-        "title": "United Overseas Bank, Ltd. Stolen Credit Cards: 11,123 Recovered"
-      },
-      {
+        "headline": "Singapore Warns of Video-Call BTS Ticket Scams",
+        "body": "Police reported at least five cases since early December where fraudsters posing as buyers stole BTS tickets by having sellers screen-share via video call. Total losses have exceeded S$5,000.",
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/ousted-philippine-vp-sara-duterte-says-she-accepts-the-verdict-asked-about-ph-president-marcos-she-raises-her-middle-finger"
+            "url": "https://theindependent.sg/scammers-posing-as-buyers-steal-bts-tickets-by-asking-sellers-to-share-their-screens-on-video-calls"
           }
         ],
-        "title": "Ousted Philippine VP Sara Duterte says she accepts the verdict. Asked about PH President Marcos, she raises her middle finger",
-        "headline": "Ousted Philippine VP Sara Duterte says she accepts the verdict. Asked about PH President Marcos, she raises her middle finger",
-        "body": "PHILIPPINES: A day after the Philippine Senate removed her f rom office,"
+        "title": "Scammers posing as buyers steal BTS tickets by asking sellers to share their screens on video calls"
       },
       {
+        "headline": "PM Lawrence Wong Reflects on AI Governance",
+        "body": "In an 'Ask Me Anything' video session, Prime Minister Lawrence Wong addressed whether AI could ever replace political leaders. He emphasized that human judgment and compassion must always outweigh machines in governance.",
         "sources": [
           {
-            "name": "Longbridge",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJVzI1OFJ5Q3FET2V5RFpQa2xkQ3RsTThnVGJjVTNRS0Rna2VjQkhrUFZpOHhFTEZ6QkJ1ZUxraTZmcm9PZV9RUnBsenFUZG5laHctWmhVcDQ?oc=5"
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/singapore-prime-minister-lawrence-wong-on-ai-humans-will-always-matter-more-than-machines"
           }
         ],
-        "title": "Ho, Ho, Hold! Singapore Banks Bounce Back For Christmas & Lessons I Learnt From Investing In DBS",
-        "headline": "Ho, Ho, Hold! Singapore Banks Bounce Back For Christmas & Lessons I Learnt From Investing In DBS",
-        "body": ""
-      }
-    ],
-    "personal_hk": [
-      {
-        "headline": "半山有私家車翻側起火 司機被困不治",
-        "body": "羅便臣道與舊山頂道交界私家車翻側起火\n司機被困車內送院前證實死亡",
-        "sources": [
-          {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882413-20261222.htm"
-          }
-        ],
-        "title": "半山有私家車翻側起火 司機被困不治"
+        "title": "Singapore Prime Minister Lawrence Wong on AI: Humans will always matter more than machines"
       },
       {
-        "headline": "李家超稱將有過千項慶祝回歸30周年活動涵蓋文化藝術體育盛事等",
-        "body": "政府規劃貫穿2027全年超過一千項慶祝活動\n將向逾30萬戶長者及弱勢社群派發禮物包",
-        "sources": [
-          {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882371-20261221.htm"
-          }
-        ],
-        "title": "李家超稱將有過千項慶祝回歸30周年活動涵蓋文化藝術體育盛事等"
-      },
-      {
-        "headline": "香港跨年倒數2027",
-        "body": "維港將舉行大規模跨年煙花匯演迎2027",
-        "sources": [
-          {
-            "name": "香港 wide",
-            "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOOC1vWEROZ2RSQ0xQM2w3djdTc1A4OXBCZkFybjZaVGgxRWFGc3czNVdxaHhjZmZ1UDZmQ0hnZ3JveW9XZVdzZmlpOFVwWV9uMGxqY2UzblItX3Q5LWRkTmR4VEw4TU5uRjBiR2lFWmdXN0NTQV9xRXVJNnd5X0N1eGVVNWJIbU1LRkxKX2YzMFUyYzd2VjJhVlh2WWx0bE05b3E2TE1kLWprUmxQWGQwVEt6c2NqTkVrYXBEV0o2TWxIWmtCbTkwUnI2Z29fV3N6VENBN3BkQlZUd0ZMay1NN2NjRi10RXNEVF91YnMtRzFiTnRnSTl4OURaQXNlSVFBNXl5N19nQVhrR1NNdWZhZ0h6N1Y4aGswWUtGOXNQT05jR1Z0b2NacEJmQzRyQk1TaUNJTVJPSXpReWlDTm04OFF6b29MZ0NGWnUxSWhWbnRTVGV2aExLTVlYRjhFWTFmNVY1aG9QeVRFSXNBT2lIbHdDT0NSbGJIcXFrZDYtRXNYVFVFOWtsRHFVdU1naG5sblplX2RzbVEzWVF4c2pV?oc=5"
-          }
-        ],
-        "title": "香港跨年倒數2027"
-      },
-      {
-        "headline": "魚肉漲價三成無損市民做節興致- 香港",
-        "body": "冬至街市魚肉檔價格上漲約三成\n市民做節買餸意欲不減",
-        "sources": [
-          {
-            "name": "香港文匯報",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzbHBpZnRjVEpnVXZQX183T1c3SEw2Y29zRWVOOTR1WV8yNlZBRkJjWXZwT0d5T1NIY2RQeEJNSEY1RnFUVm5aOGdDbnhObERoejV0VExKS3VVT3VYVjZWSTZrTm9rZVRlTC1jVGlNNUxDQ1NHMGF3?oc=5"
-          }
-        ],
-        "title": "魚肉漲價三成無損市民做節興致- 香港"
-      },
-      {
-        "sources": [
-          {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882417-20261222.htm"
-          }
-        ],
-        "title": "李家超祝願市民冬至快樂 放慢腳步珍惜與親友相聚時光",
-        "headline": "李家超祝願市民冬至快樂 放慢腳步珍惜與親友相聚時光",
-        "body": "今天是冬至，行政長官李家超祝願大家冬至快樂。 李家超在社交專頁說，俗語「冬大過年」，這幾天自己剛在北京工作，今早吃了一頓熱騰騰的餃子，份外感受到濃濃的節日氣氛。"
-      }
-    ],
-    "personal_sg": [
-      {
-        "headline": "Burhan Gafoor appointed Singapore's next ambassador to US",
-        "body": "Veteran Singaporean diplomat Burhan Gafoor has been officially appointed as the nation's next ambassador to the United States.",
-        "sources": [
-          {
-            "name": "Mothership",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaZldVcWRlSUM1RGlSZk8tNFFqVC1DMExXRlR4WXlRMUNha3JUUlQ2bXdIUEJaNEtpWVRUQUVxaUZrVHBDbS1Gc1g0enZTZkJQbGNFTVY4MHBueDl0YTRMclZUdnBxTUNZb1Y1TDdPbVBQS05GRTdMRw?oc=5"
-          }
-        ],
-        "title": "Burhan Gafoor appointed S'pore's next ambassador to U.S."
-      },
-      {
-        "headline": "WP MP Louis Chua highlights BCRS return machines at Changi Airport",
-        "body": "Workers' Party MP Louis Chua confirmed that Beverage Container Return Scheme machines are now set up in Changi Airport transit areas.",
+        "headline": "Beverage Return Scheme Machines Reach Changi Airport",
+        "body": "Workers' Party MP Louis Chua confirmed that reverse vending machines for the Beverage Container Return Scheme are now operational within Changi Airport's transit zones.",
         "sources": [
           {
             "name": "The Independent SG",
@@ -950,8 +925,8 @@
         "title": "'Don’t have to bring your bottle on a holiday anymore' — BCRS machines now available at Changi Airport transit areas, says WP MP"
       },
       {
-        "headline": "WP MP Kenneth Tiong promises lift upgrades for Serangoon bridges",
-        "body": "Workers' Party MP Kenneth Tiong announced that two barrier-free lifts are completed and three more are planned for Serangoon overhead bridges.",
+        "headline": "Overhead Bridge Lift Upgrades Progress in Serangoon",
+        "body": "Workers' Party MP Kenneth Tiong updated residents that two overhead bridge lifts are complete, three are planned, and one is currently under construction in his ward.",
         "sources": [
           {
             "name": "The Independent SG",
@@ -959,6 +934,120 @@
           }
         ],
         "title": "'I'll keep pushing so everyone in Serangoon can cross safely,' promises Workers' Party MP Kenneth Tiong"
+      },
+      {
+        "headline": "Johor and Selangor Align on Cross-Border Investments",
+        "body": "Officials from Invest Selangor met counterparts at the Invest Malaysia Facilitation Centre in Forest City, Johor, to coordinate regional investment promotion strategies.",
+        "sources": [
+          {
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/johor-and-selangor-share-investment-strategies-during-invest-selangor-s-visit-to-imfc-j-at-forest-city"
+          }
+        ],
+        "title": "Johor and Selangor share investment strategies during Invest Selangor's visit to IMFC-J at Forest City"
+      }
+    ],
+    "personal_hk": [
+      {
+        "headline": "私家車舊山頂道停車場失控撞圍牆墮下至羅便臣道 警方籲提供資料",
+        "body": "一名62歲外籍男子於舊山頂道停車場駕車失控撞牆墮下羅便臣道起火，當場證實死亡。\n涉事私家車墮地後曾撞及一輛西行小巴，小巴司機無受傷，警方正調查意外原因。",
+        "sources": [
+          {
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882482-20261222.htm"
+          }
+        ],
+        "title": "私家車舊山頂道停車場失控撞圍牆墮下至羅便臣道 警方籲提供資料"
+      },
+      {
+        "headline": "東涌道一死五傷車禍 輕型貨車司機涉危駕引致他人死亡被捕",
+        "body": "大嶼山東涌道輕型貨車與私家車相撞導致一死5傷，包括一名6歲男童受傷。\n貨車上一名59歲女乘客送院後不治，76歲貨車男司機涉嫌危險駕駛引致他人死亡被捕。",
+        "sources": [
+          {
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882496-20261222.htm"
+          }
+        ],
+        "title": "東涌道一死五傷車禍 輕型貨車司機涉危駕引致他人死亡被捕"
+      },
+      {
+        "headline": "食環署在南山邨一間新鮮糧食店搜獲19隻過夜活家禽 持牌人被捕",
+        "body": "食環署於南山商場一間新鮮糧食店搜獲19隻違規過夜活雞，拘捕67歲持牌負責人。\n規例要求活家禽處所每晚8時至翌晨5時不得存有活禽，案件將於1月6日提堂。",
+        "sources": [
+          {
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882492-20261222.htm"
+          }
+        ],
+        "title": "食環署在南山邨一間新鮮糧食店搜獲19隻過夜活家禽 持牌人被捕"
+      },
+      {
+        "headline": "3歲女童染甲型流感併發急性壞死性腦病變 情況危殆",
+        "body": "一名未接種流感疫苗的3歲女童確診甲流並併發急性壞死性腦病變，留醫威院兒童ICU。\n女童潛伏期內無外遊，家人曾快測陽性及有呼吸道病徵，當局籲及早接種疫苗。",
+        "sources": [
+          {
+            "name": "RTHK 本地",
+            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882473-20261222.htm"
+          }
+        ],
+        "title": "3歲女童染甲型流感併發急性壞死性腦病變 情況危殆"
+      },
+      {
+        "headline": "中銀集團保險發起「香港黃金及貴重物品共保池」 下月起正式運作",
+        "body": "中銀集團保險牽頭成立本港首個黃金及貴重物品共保池，為貴重品產業鏈提供承保方案。\n該共保機制預計於下月正式投入運作，以提升本地貴金屬倉儲與交易的保險支援。",
+        "sources": [
+          {
+            "name": "香港電台新聞網",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9seGswOUV2MWpHWG1OVkdKdTU4ODJ6TzZpTElDcHZxLXE3SGVMTWRTclk4VEhXdXotdU4xZWg1ckdndm55QkczZEU1dERlbjUwTDFVd01lczJWTnU3VUdVeDVfVk1fQ3Bmcld2X0F5Yw?oc=5"
+          }
+        ],
+        "title": "中銀集團保險發起「香港黃金及貴重物品共保池」 下月起正式運作"
+      },
+      {
+        "headline": "政府料12月27日周日為回港人流高峰 籲市民預留充裕交通時間",
+        "body": "政府預計假期結束前夕的12月27日將迎來入境高峰，呼籲回港市民預留充裕交通時間。",
+        "sources": [
+          {
+            "name": "香港電台新聞網",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SbGR3Mm1JVVM5cXdiY2RoUmdaa25icFJFQkk2czE0cEhwU1ZQbDJHeFdLaVd0UWI1dGVteUNockIydUlVQ25LYWFWckVoSE11Vm9QUXBTbm56UTFYcTRlaWwxcVQ5NEdQdWlyTVdZcw?oc=5"
+          }
+        ],
+        "title": "政府料12月27日周日為回港人流高峰 籲市民預留充裕交通時間"
+      }
+    ],
+    "personal_sg": [
+      {
+        "headline": "Burhan Gafoor Appointed Singapore's Next Ambassador to US",
+        "body": "The Ministry of Foreign Affairs named veteran diplomat and former UN Permanent Representative Burhan Gafoor as Singapore's new Ambassador to the United States.",
+        "sources": [
+          {
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/burhan-gafoor-singapore-s-former-permanent-representative-to-the-un-appointed-as-new-ambassador-to-the-us"
+          }
+        ],
+        "title": "Burhan Gafoor, Singapore’s former Permanent Representative to the UN, appointed as new Ambassador to the US"
+      },
+      {
+        "headline": "PM Wong Conveys Condolences Over Passing of Former Thai PM",
+        "body": "Prime Minister Lawrence Wong conveyed Singapore's official condolences to Thailand following the death of former Thai prime minister Chavalit Yongchaiyudh.",
+        "sources": [
+          {
+            "name": "Yahoo News Singapore",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTllyRWhJZE1nQzYzeDdyR2MzT2ZoSVZvdHNwZ0l5c0hHVGppVUE4MXlKbDV5TG1DOXVCckZHaXNXYkpQYktrZmZoWUhvdlRZVGMxSC1ob1NRdy0ybjgyUzdGdVB0ZVBtd2YyNjZ4cUZhb2RuWmY4UlRIc3c2eEpCaw?oc=5"
+          }
+        ],
+        "title": "PM Wong sends condolences to Thailand over death of former prime minister Chavalit Yongchaiyudh"
+      },
+      {
+        "headline": "Workers' Party Leaders Celebrate Football Icon's 95th Birthday",
+        "body": "Workers' Party chair Sylvia Lim and former national footballer Quah Kim Song attended the 95th birthday celebration of Singapore football veteran Justin Morais.",
+        "sources": [
+          {
+            "name": "The Independent SG",
+            "url": "https://theindependent.sg/most-humble-and-professional-person-workers-party-chair-sylvia-lim-husband-quah-kim-song-attend-95th-birthday-of-singapore-football-hero-justin-morais"
+          }
+        ],
+        "title": "'Most humble and professional person' — Workers' Party chair Sylvia Lim & husband Quah Kim Song attend 95th birthday of Singapore football hero Justin Morais"
       },
       {
         "sources": [
@@ -975,78 +1064,112 @@
         "sources": [
           {
             "name": "The Independent SG",
-            "url": "https://theindependent.sg/ousted-philippine-vp-sara-duterte-says-she-accepts-the-verdict-asked-about-ph-president-marcos-she-raises-her-middle-finger"
+            "url": "https://theindependent.sg/burhan-gafoor-singapore-s-former-permanent-representative-to-the-un-appointed-as-new-ambassador-to-the-us"
           }
         ],
-        "title": "Ousted Philippine VP Sara Duterte says she accepts the verdict. Asked about PH President Marcos, she raises her middle finger",
-        "headline": "Ousted Philippine VP Sara Duterte says she accepts the verdict. Asked about PH President Marcos, she raises her middle finger",
-        "body": "PHILIPPINES: A day after the Philippine Senate removed her f rom office,"
+        "title": "Burhan Gafoor, Singapore’s former Permanent Representative to the UN, appointed as new Ambassador to the US",
+        "headline": "Burhan Gafoor, Singapore’s former Permanent Representative to the UN, appointed as new Ambassador to the US",
+        "body": "SINGAPORE: On Monday (Dec 21), the Ministry of Foreign Affairs (MFA) announced that Burhan"
       }
     ],
     "juicy_hk": [
       {
-        "headline": "強積金實施「全自由行」 意見調查指近三成僱員擬立即轉會",
-        "body": "強積金準備分階段推行全自由行，調查顯示近30%合資格僱員有意即時轉會。受託人呼籲市民管理資產時切勿倉卒決定。",
+        "headline": "香港券商遭黑客入侵盜用買股 入稟法院追討賠償",
+        "body": "本港多家證券行近期疑遭網絡攻擊，有券商因系統被黑客侵入並擅自下單買入股票而入稟法庭索償。監管機構已向業界發出緊急安全警示，防範黑客盗用賬戶資金。",
+        "tag": "醜聞",
+        "raise": true,
+        "sources": [
+          {
+            "name": "www.hkcna.hk",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lRHZBNGlGZ3FCcDhPbTliOTZtZXNXQk1aeEU3eTlXU05CcDZ2OGxKOUsyakVjUUw4Q2pocldYd1NncHlNalJUcUNMdlJYXzZDYnZqb29Eb0gyNktDOU1TVUZUc3J1R0wybURMYmJnSQ?oc=5"
+          },
+          {
+            "name": "RFI",
+            "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNbjZ0ek85MHhMOGhWTEM3a25Ed0tWVFdHcWZ4VDhUYWNIa3ZEQjVSNDhaLUo2cmlvOTFaNkhkSXVaU3JfY1FvN3dISUlTQ0ltbWdXVFFfQm0yVWUxMnBVTWE0R0JPZEE2OUoydk00SmdMVnRrekQ2cFdyd2pndG9LZ2J5Mlh2WWREbGl1anJiYnRSb0NWSE0xZ1FyVjdRLUR5SXF1UElqZmo4Q1g1bVhxSDkxN2lGOGtVUi15Y05jdXU0dnBBTFVKNUVobGFfamx2RjVhallLYk5WWU9OREY3QXl1bkhycG12M2ljN0ZOXzRUcVFVSlRaSWtoRFNzYklvWG01eTVNVmdsQWpDODE4OGNXRHR6UU5qSTMtYjZMa1VDdjVSTVhfRGdRUDNSeHAzcUpOZUh1cnE1STA5Wl8xMGJuQWdERV9CTXJrTVJxZG4?oc=5"
+          }
+        ],
+        "title": "香港券商被黑客入侵買入股票 入稟法院追賠"
+      },
+      {
+        "headline": "強積金「全自由行」落實在即 調查指三成僱員擬即刻轉會",
+        "body": "強積金全自由行即將分階段推行，最新調查顯示有近三成合資格僱員有意立即轉會。受託人呼籲打工仔轉移資產前應審慎評估，切勿倉卒決定。",
         "tag": "實用",
         "raise": true,
         "sources": [
           {
             "name": "港聞 GN2",
             "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wN3VLcHpWaDRsYThLRWdTWk1qNmphN004N09VdGVNR3VJakxnNnUxOVhnWmlycUstazhWWGlLcE5uSmFNTlJiSklQT2VKVTkyZVJud25sZ3MwMDhscDBKNjRR?oc=5"
+          },
+          {
+            "name": "am730",
+            "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRTNldk5CaHVfcGJUYXZWSkl5ZGYzdEhNS1RiLUFfY0dYRnFrclFiQ01ZbnNiaDJrYlZnMHhQSWtmRnVuekxJbUVTZ0R1Nnp3UzNjQlEtVnhFVlRqenBwVTJMNHczNV84OGtqVE0yU0RCTzc3WHAwdmxzMEpQQ3otXzNrM1J2Ym1wYndmb1dLMHBZZ1p0bzlkOVlLS0p3UV9rLXdHUk5ZdEVxOXRYYWZCZFRkQ2ZfeF9RR1BfNHVDS0U3N3Z6WVVzSlVOZldKdjVXc05ydEtLdDlTaFg0LTB6YnhGcU44OXRLZ0Z4Z1ZMcDZseGdYRUlWNVYxc2FLZw?oc=5"
           }
         ],
         "title": "強積金全自由行"
       },
       {
-        "headline": "黃仁勳發信向英偉達員工致歉 承諾重新贏回信任",
-        "body": "英偉達執行長黃仁勳向全體員工發出內部信件，就近期事件表達歉意並承諾全力尋求挽回信任。",
-        "tag": "醜聞",
+        "headline": "中銀保險成立黃金貴重品共保池 下月起正式運作",
+        "body": "中銀集團保險聯合業界發起全港首個「香港黃金及貴重物品共保池」，落實明年初正式運作。項目旨在集中本地保險業承保能力，支援貴重金屬市場交易保障。",
+        "tag": "行業線",
         "raise": true,
         "sources": [
           {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMWVxVlZ3elBGOUVHNXlUbmdFMGU1OHg0M1gtQkY1SWMzeGI2OGtVUEF3alpYSXV1V0NnZWtuN2dUY1VSbUxJZkdZb3V5SWFfZzVoczFlV3F3elJ2dTRxNkNjSUtuSVhKSmNWcVNQUkM2dnNoNTc4QngzODJxMFplMUZMdkhVcko2TTc4?oc=5"
+            "name": "香港電台新聞網",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9seGswOUV2MWpHWG1OVkdKdTU4ODJ6TzZpTElDcHZxLXE3SGVMTWRTclk4VEhXdXotdU4xZWg1ckdndm55QkczZEU1dERlbjUwTDFVd01lczJWTnU3VUdVeDVfVk1fQ3Bmcld2X0F5Yw?oc=5"
           }
-        ]
+        ],
+        "title": "中銀集團保險發起「香港黃金及貴重物品共保池」 下月起正式運作"
+      },
+      {
+        "headline": "國家安全展覽廳12月28日起閉館擴建 明年第二季重新開放",
+        "body": "位於尖沙咀的國家安全展覽廳將於12月28日起暫停對外開放以展開擴建工程。展館配合施政報告指示豐富展覽內容，預計於明年第二季重新啟用。",
+        "tag": "敏感",
+        "raise": false,
+        "sources": [
+          {
+            "name": "am730",
+            "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPaE9SY0VyUUFWMXJoT1ZLczRSMGdQeUNsS2w3SUZLVDU5YmxMV3o3UDFwalJSRjU3NXprOU1VRmlnY29QWUNyeENyWE1aNnNxbHNDTHVnNmtXWDB5NTdEQTBZcUczUW9ITnNEc3JJUDU2akRxOWwxRFdyS3ZqbkR0RDUzaGdCNV9fTjZGS1BLcVNINC1zdC1NSHJwTFMzS3FrOXRrTGs5b2NpaHd1RzM3TWhHdzcxREUyT1h1Mm50QlBCTjRQVi1CZUFRR00zM0c0UVhDcHhLVmdrMGdYR2tOYnlib0FxT3g0Sm8tOGNJTG50eTJFdXNuVkVhc0g5OG5FNnp2UktRRy15QzZGVG9PelAwVnpGeDdhSjh5azBoYXdKZUJId3h4Q0IzdGpPdVhFMlQ0U3U1eTBmQkN4NFdsQmZTb0tBOFFOOHRqZnJaSnY1aUdaTS1YREduTzY4XzNYTkJ1MDlpUzZjTEc1dkNHcEVzR0VnQldBTm05bThR?oc=5"
+          }
+        ],
+        "title": "國家安全展覽廳12.28起暫停開放擴建 明年第二季重新啓用"
       },
       {
         "sources": [
           {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmp4a3hQRzBTcG1aY3RxZlk2ckhXMThVb2M5UDlWdGhMT1lzRFZDeHdHYnFvRXQ5UFRHdWRwNmJyTS1fYXhVN1dpVkhvc19fTFk2NDR5bXRpdE5saWJXMExfXzJuQWR2X1R4WGVEcTN4LTZoTm1Wd2pQY0dSc2hoOHpB?oc=5"
+            "name": "AASTOCKS.com",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQm1MbzhrS2hFSlZfT2UyMG13TlRWcHZWQ1lFY2lKTlVFMV9zaW1GQkU5dEQtQ2lrcDNUazhvWUp4OW1tanZPUVRHaWVqRVF2MUkwNEtCUk40ZDN2V1dEdHNNWkFKX3hrU0F5QXZGWERESTFTRmhNMHBWWV92XzBFQWExWQ?oc=5"
           }
         ],
-        "title": "AASTOCKS 財經新聞- 大行報告",
-        "headline": "AASTOCKS 財經新聞- 大行報告",
+        "title": "AASTOCKS 財經新聞- 熱門新聞",
+        "headline": "AASTOCKS 財經新聞- 熱門新聞",
         "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "AAstocks",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdjMzQWVLQ05WbUhyVmE5akI2dDI0dVV3Ynd1a3ZGWE5xQ29ieE01RWREWkFGVkxjWUlXZ3E4SE8wcVpyR3VXSHVYa0pvUFJxbGI2ZzAzVG9VOFItR3I0SG1BSHlIWVZ3RTc0LWtMZjFIZW5xaWc4NlNqd1dhX184bzZwS3VYQQ?oc=5"
-          }
-        ],
-        "title": "Momenta(06880.HK)昨回購8.12萬股涉資1,307萬元財經新聞Financial News",
-        "headline": "Momenta(06880.HK)昨回購8.12萬股涉資1,307萬元財經新聞Financial News",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "RTHK 本地",
-            "url": "https://news.rthk.hk/rthk/ch/component/k2/1882415-20261222.htm"
-          }
-        ],
-        "title": "【重溫】2026年12月22日《社評摘要》",
-        "headline": "【重溫】2026年12月22日《社評摘要》",
-        "body": "匯集各大報章社論及評論精華，多角度呈現各方觀點。"
       }
     ],
     "juicy_sg": [
       {
-        "headline": "Singapore Security Firm Eagle I Investigated Over unpaid Salaries",
-        "body": "Local security agency Eagle I faces an official probe by the Ministry of Manpower after 23 salary-related claims were lodged by employees.",
+        "headline": "Singapore Widens Megaspeed Nvidia Probe, Appoints Corporate Inspector",
+        "body": "Singapore authorities have widened their investigation into Megaspeed and three connected companies over alleged illicit Nvidia AI chip diversions. Minister K. Shanmugam confirmed the appointment of veteran corporate liquidator Nicky Tan under the Companies Act to lead the probe.",
+        "tag": "scandal",
+        "raise": false,
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXRmYllCNkxUMVZBZjBuSTQ5cGMzWU5sNHZpV3hmSzZ6RURDRmIyc1ctNFpkMFpkMXRYRVlLRjVxdWVQVExEbnZEY3NDY3l5UkxYLXE3TUF4ek5VTmFzRF9EQTB0ckNvNzFzNkI4LVljTHdzZGJoNWo4MmY3bDhoQWhtY240czVnTjhSLURLR0p3bzFJVkpXREE5QmdJbHRlTlBCLVBCLVpsME9KSTh5QVVzVDRNZ3dr?oc=5"
+          },
+          {
+            "name": "The Business Times",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORmx5VzYteXBEbk91d1JEQkVrVnc2WVAtS2ttYXFDWFhEb0V5ZFVDQVdvZ011STYxYXZtTFVwY2JlX2NwdzMzSWNSQmpDV1F2Ri16VlhPd1BjYTRiNXlZSWZjNmFqZWRqRlhtbUoyMmI5Y2w3bUFIWk1YWWV0aGY4d0YzM1VTUW1qRXd6V2J1STRfS0V2cnVnRFZ3ZEJIZXVES2k0ZTAxNk1ZVTdfc29wenFSU0JrV25tZW9QenJVUkF4dE00dEltNg?oc=5"
+          },
+          {
+            "name": "CNA",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNa0xKQ1QtYU9wTnNLVWsta0w4NFVXTVFNcmtfUkFDZjI3akN3UFlGMUR5LU1URUhZb2oxcGlkZEhObWwtenFEWTBOdFVpck1fOU8ya3ZQcU9nX1piU2labFd5ZzFyTG5iMEM3Y1k2ZllFdTN4SGJyUkptNlJUOXBQdk9VZkhIRmJ6UG5BNTFmazBuQkk?oc=5"
+          }
+        ],
+        "title": "Singapore widens Megaspeed probe to three more companies"
+      },
+      {
+        "headline": "Security Firm Eagle I Probed Over Wage Arrears and MOM Breaches",
+        "body": "Singapore security agency Eagle I is under investigation by the Ministry of Manpower after 23 salary-related claims were lodged by employees. The probe focuses on potential employment violations and unpaid staff wages.",
         "tag": "scandal",
         "raise": true,
         "sources": [
@@ -1058,54 +1181,26 @@
         "title": "S’pore security firm Eagle I under probe for possible MOM breaches; 23 salary-related claims filed"
       },
       {
-        "headline": "Singapore Appoints Companies Act Inspector to Investigate Megaspeed and Three Affiliated Companies",
-        "body": "Singapore authorities have widened their probe into Nvidia chip smuggling allegations by assigning senior liquidator Nicky Tan to inspect Megaspeed and three linked entities.",
-        "tag": "scandal",
-        "raise": true,
         "sources": [
           {
-            "name": "The Business Times",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORmx5VzYteXBEbk91d1JEQkVrVnc2WVAtS2ttYXFDWFhEb0V5ZFVDQVdvZ011STYxYXZtTFVwY2JlX2NwdzMzSWNSQmpDV1F2Ri16VlhPd1BjYTRiNXlZSWZjNmFqZWRqRlhtbUoyMmI5Y2w3bUFIWk1YWWV0aGY4d0YzM1VTUW1qRXd6V2J1STRfS0V2cnVnRFZ3ZEJIZXVES2k0ZTAxNk1ZVTdfc29wenFSU0JrV25tZW9QenJVUkF4dE00dEltNg?oc=5"
-          }
-        ],
-        "title": "Singapore appoints veteran liquidator Nicky Tan to lead probe into Megaspeed, three other firms"
-      },
-      {
-        "sources": [
-          {
-            "name": "Malay Mail",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnIxUWs4SDF6VTNMYXAzc2paT1ItTmNCZzc1SS0tMTkxS2ZpZjlDMks0VHZ5bm9oQldDT2tibXdsdVJ1R0VSdFNQODY4aWFJNjVoaUZmVm5IZ3doWS1qaVEySTZOd0N1SFo0WWxHVU03YnQxbURyX3FJdnl2TlNvcm9JeXE1YlVEamZIVWsydDd6TWRXWUdhdTVWTjRpTHdMdmlIUG9heFBhU2NJS3R1QU9ZSkRhZXY4VDIyTGE2M1l3VVhyb0hrcmR4RTFvbU1nV3M0VHdqZU_SAd4BQVVfeXFMT2hPUWxRbS1pdnU4bzRKb0RKUzlYYkpudFpENzk4U21SYURCR0k4OThmdW5zQ2UtR0FUMWJEbzhqUmx1YUl6YkhJUWgyVnZqRVBGUEc0TEd4amZGWVMwSlpJSU5DT3k0OUMyZi1acEwzb05FMDRJSS1pd2dTeTZWWmZSZDdrLVAyOHpnamJqR3VPa09qWUduWkpncVZlY0t3SkNka3BQRkxUYVVxYnRIU3h2VmdDcnRmdC1EaUZfUkg0MmpKcFg3TllKV1ZQVllNanQtQVNVTmFzalctOWF3?oc=5"
+            "name": "The Straits Times",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWUJpdHpjNEQxSGtpLWxNUjcybmw0eDV2aEZkXzI3MEZob3gwNlZoN2FDV1FHc3JaeUhuY1pGOW83VlhCN0poMWlER1BwSlFIR25PVmJiY0hCeWZHQXVIZThSMWMzM2xUUjZ2dkdKQzNGejVBcTg4TS0tcmwzN2tOY1VaYTJ0WUZLcnUwMzlRNlJSbExHdnZlNm8yMWJ3TTYxcE5KckM5VGxyY3hpdGtwZkVYMVcyV1d1X2c?oc=5"
           },
           {
-            "name": "marketscreener.com",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORFE4bkNmNm1jVVNLenlmRmFCNEEwTmVjaUJ3LUIxNGg5YkhrLXlsRk5rQkJKM0hxc19EUWhjczdwbzdMaGZ0X3JrdW5CbFEzV0xWamhPWlRSSi1WT19oUEhGR3NnTk9QeFAxRGs2MU9UblE4M05mMmxYZno0Y2hHcW56RDFrdEd2LUUwM3F2cnd5bjdNYVVmaEp5d1hDVEI2V19TSHdTTEY2MGRXU2kyMUxwU0pTX3Z5NFE?oc=5"
-          },
-          {
-            "name": "Ahram Online",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93Tkc2bHFaMnVEV185N3FEZ0laZG9obkpJMGdBUkhiVGNmakFVYmQxSDBuQWJoaUxXZ0x1aG1KQ2s5ZmR0UXJlNld3SUVGc3pyV193ZFRSOEE?oc=5"
+            "name": "MLQ.ai",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXY0UDhnS3FwVTNKeEtoOFN5MjdxMWdOWEFXRzdqWDhXOVdxbWV5WGJTM01ZcGQwdEl1WldFUnBqVTBKVm95azd4YjhiMFhQdkxkRjlfRmg4TTVldE80S3otMGNzMzVvUHBXVGtJcGFvTnpDMXVvckRGZlhDOVZmQnpuMTkzZE41SExHQUpuZ19QQTFkendRSjFR?oc=5"
           },
           {
             "name": "Anadolu Ajansı",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUdYZk5kajZsTG9adWpJcHEzVzBPWDlFLUpwWUVhbk90OVp6SF80Vi1tZTRZMnZUSGdZbFJnWXJVLV9CYkZLazNHazBsempseGpfVS14X0w4ZDRTb25xOFlqbklkR2NFQWI5VW13Z2VUSHNmVFR2SkhWUDZTOWdNNk16TFNPR0VZXzhEandJdWVtQXFLdFF6REl6NA?oc=5"
-          }
-        ],
-        "title": "Singapore appoints inspector to probe Megaspeed, three firms in Nvidia chip scandal",
-        "headline": "Singapore appoints inspector to probe Megaspeed, three firms in Nvidia chip scandal",
-        "body": ""
-      },
-      {
-        "sources": [
-          {
-            "name": "Mothership",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaZldVcWRlSUM1RGlSZk8tNFFqVC1DMExXRlR4WXlRMUNha3JUUlQ2bXdIUEJaNEtpWVRUQUVxaUZrVHBDbS1Gc1g0enZTZkJQbGNFTVY4MHBueDl0YTRMclZUdnBxTUNZb1Y1TDdPbVBQS05GRTdMRw?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcWpTTG5WZUltZWZkeHl1Z2dQZHBFTjZWdi01WWkwRXV2V3dvUWxTbHdQczFLR1ZVS2NCWXR4N2hmeDlrcVFEWGd4dU5JSmdQbnRLeTJ6QW5MMVNVekRsQXh2ckFfOVdLdWM3Nl9ZUjJManM3Q1gxUzNMYXhaVnF2X3NKdmtMX05Tc3FCeF9WRVZvQlFFdHFxUkFPM2Nady1k?oc=5"
           },
           {
-            "name": "The Straits Times",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSE04MlZPV2tYb3YtODJpQlFrUVZOaTZCd0hFREIzZ2tkTzdQaEJYTVZ0UlR5RFlicTBxa01kRmdYbGlQX1BjdldiTklzakpfVDFnSTFmWHNBMkdrODh0MDEzaElkclBwTWk5RmZKZFBocWxRb3VxTDVzUFpBWjRZRUhXbkxGRndxNXdra1Bwc1JVZTFvSHUxZW9qTHRSNmhhZl80RUd2TkoydDA?oc=5"
+            "name": "https://www.tabla.com.sg/",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcW1LYm9vSEoyUUhld1ZDVDhoeE1ES0UyenYxclpUMWhCM1pvN1lJYUV1YUt3enVmZHdIeWQ1cVo5Nl9DWUNHUS1XMHNJSm83eFVncVlNUGNyeHpfZEhpLXpJaW9Pd0RYN3h5dXNzTF9vb2V3Rlh4dXM3NHMyVEpzX1lLRXNSZE1SS1JkU1h1VF9wTFptWEJkdkFNb1NpZ1E?oc=5"
           }
         ],
-        "title": "Burhan Gafoor appointed S'pore's next ambassador to U.S.",
-        "headline": "Burhan Gafoor appointed S'pore's next ambassador to U.S.",
+        "title": "Singapore appoints inspector to investigate Megaspeed and related companies under Companies Act",
+        "headline": "Singapore appoints inspector to investigate Megaspeed and related companies under Companies Act",
         "body": ""
       },
       {
@@ -1117,10 +1212,33 @@
           {
             "name": "Quartz",
             "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3Z0RvUkZxZmRUMG1VSnJ3TmdHV1Z5RDdzOE9aWDVCdnNmVnhCYy1iNG1pWXBLZERnQlYybjY4R2NmZnpZRmtlZWhuZGwxU1ZkNmxXTml5U2xESy1hSXJHb2VMR1RHbXpZZTM1Wl9pU3ZuSlowUWJEZE9yaw?oc=5"
+          },
+          {
+            "name": "The Times of India",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNHh4TVdpbE45NG1oQzNWOEFwS0poZlNmNmlDdlN0MlpueE1saG5aRmR2Vmp2eFhhX1U0LVpvbV9UUWxjdDZXTTlxa3RRR3E5U0NaVHRGdHozQTJHV2RiN2duOUJwcXdiYTA4ajJoN0JBNVl2Um1pcmZnUE5lMTdKUjhIa0VvdlpaWklua2xLeW9XUWR5N0pPMldiUGFkNHBxYVYzRHo4bXFmQlFpQVVNQTh2VEgtQ1VQYWNXVXMySzZmWG5vMWFlZUduU0JwWVNKU01nMDN4eVdVTngtaVVvWXROVdIB6AFBVV95cUxOU1hYS1BxNDBIZnlOYlVEMGxXNXhYZ05pR1JBa1dOWDhHbGxvQVJkLWJVbmRPRFJaeFVBY01wRGZkNmhkNFNUYmNsR1VPTjRhSnM1eVNBRkxzNmUzQUIydS1aLTRMcUtWcUJvOW5UQ0lZc3Q4bXZBYXoybFQ3VjRQZENGQW0xd2lTTEY0RzgwWkpFVjNMQlBraWsyNHpuRm1SZzltQ1E4amVKMEZaNERDQU5GSmc3V1ZOcnhPTDJZNThhdXVuMjVJSUhFdkFCR1RlNjYxdkd1RVVZVzdmZ3J3UndyQWRwQnNM?oc=5"
           }
         ],
         "title": "Singapore widens Megaspeed probe to three more companies",
         "headline": "Singapore widens Megaspeed probe to three more companies",
+        "body": ""
+      },
+      {
+        "sources": [
+          {
+            "name": "WSJ",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0dtWEQ1VXZBZFdZV0FwQXl4NjYxZWNWSmFCNjVOR2J5S0RiSGZKa3k1R3NJLTh1MEZIbDctU04wUDZhUHNDMFQtd1hmM2lGZ2x4MWthbm8tVHc2NGhaOEtNS1Jqc0dwSFJPLWRmNERYRXptT0pxNjNvdkhVR1g2cDZnb2c4RVZnQmE5THB6MEZVUDJTYjdvaw?oc=5"
+          },
+          {
+            "name": "Silicon UK",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13eHRVNUJwYU1yY21pbHJiTUdPb0tIYmZFN05CSkE3QmpYLVlESUxXSlFvZFYySllmbk1EN0wtMFJ5dEdhVGFmUVpabGs1Q2pQVWRqeEdyeFNhcUV3Y3ZBMEhuT1JYT1FiTm5sNGI1M3ExcDRmWENiMldBVQ?oc=5"
+          },
+          {
+            "name": "Chosunbiz",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNak1sOThZR0ZRZFdaM2hDQmJNT3hWODFkS3pIeEllNjhWNGg1V0h0N2wxVVVGQnJaNjBrMHlubTB6Nzdab1lqTjdXZ3JfcXp4QlVUQ0R6anNHai1YdEdCNHpjdWQ1QXpURjNDU1hOZHZ5VVk3QU4wYVNtQjJtMGVFY2FmNmJiX1la0gGcAUFVX3lxTE5GMXdQX2pDZHBWb3BOSzhqc2lKUVJCUkpuaFN3QVFVZjA3OHVzME5zcURzODMyQlp4aVAxNmRQa1oyOUVIdktuVHpHb1dMWWQ4N1ZRLVpNUVpTSEZmU0o0TkFWeUhYX2YtaFJFcnl6b0oxbkk5aDA5Slc2RDNtX0ZsbWlTbFg5VFp1S0xyS2JoeUdQOGFOblloVGhkTA?oc=5"
+          }
+        ],
+        "title": "Singapore Opens Probe Into Megaspeed Over Chip Smuggling",
+        "headline": "Singapore Opens Probe Into Megaspeed Over Chip Smuggling",
         "body": ""
       }
     ]
